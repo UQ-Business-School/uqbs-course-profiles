@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3450-60634-7560",
-  "scraped_at": "2026-11-22T11:11:12.867436+00:00",
+  "scraped_at": "2026-11-29T11:10:34.858011+00:00",
   "course_code": "ECON3450",
   "class_code": "60634",
   "semester_code": "7560",
@@ -76,7 +76,7 @@
       "due_date": "12/09/2025 4:00 pm"
     },
     {
-      "category": "Essay/ Critique, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Problem set",
       "title": "In-Class Quiz",
       "weight": "10%",
       "due_date": "30/10/2025 8:00 am",
@@ -114,7 +114,7 @@
       "id": "assessment-detail-1",
       "title": "In-Class Quiz",
       "mode": "Written",
-      "category": "Essay/ Critique, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Problem set",
       "weight": "10%",
       "due_date": "30/10/2025 8:00 am",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

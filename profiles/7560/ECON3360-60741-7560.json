@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3360-60741-7560",
-  "scraped_at": "2026-11-22T11:11:01.460651+00:00",
+  "scraped_at": "2026-11-29T11:10:24.451996+00:00",
   "course_code": "ECON3360",
   "class_code": "60741",
   "semester_code": "7560",
@@ -91,13 +91,13 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Article review and research idea",
       "weight": "30%",
       "due_date": "10/10/2025 2:00 pm"
     },
     {
-      "category": "Computer Code, Tutorial/ Problem Set",
+      "category": "Computer Code, Problem set",
       "title": "Problem set in Stata",
       "weight": "30%",
       "due_date": "31/10/2025 2:00 pm"
@@ -126,7 +126,7 @@
       "id": "assessment-detail-1",
       "title": "Article review and research idea",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "10/10/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",
@@ -140,7 +140,7 @@
       "id": "assessment-detail-2",
       "title": "Problem set in Stata",
       "mode": "Written",
-      "category": "Computer Code, Tutorial/ Problem Set",
+      "category": "Computer Code, Problem set",
       "weight": "30%",
       "due_date": "31/10/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",

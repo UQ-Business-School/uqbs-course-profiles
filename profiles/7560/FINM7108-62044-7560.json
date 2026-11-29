@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM7108-62044-7560",
-  "scraped_at": "2026-11-22T11:15:38.435073+00:00",
+  "scraped_at": "2026-11-29T11:14:47.293543+00:00",
   "course_code": "FINM7108",
   "class_code": "62044",
   "semester_code": "7560",
@@ -58,7 +58,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Project plan",
       "weight": "20%",
       "due_date": "1/09/2025 5:00 pm"
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Written report",
       "weight": "40%",
       "due_date": "27/10/2025 5:00 pm"
@@ -90,7 +90,7 @@
       "id": "assessment-detail-0",
       "title": "Project plan",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "1/09/2025 5:00 pm",
       "learning_outcomes_assessed": "L01, L02",
@@ -121,7 +121,7 @@
       "id": "assessment-detail-2",
       "title": "Written report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "40%",
       "due_date": "27/10/2025 5:00 pm",
       "learning_outcomes_assessed": "L01, L02",

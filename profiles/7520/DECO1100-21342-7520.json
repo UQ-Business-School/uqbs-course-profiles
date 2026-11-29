@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/DECO1100-21342-7520",
-  "scraped_at": "2026-11-22T11:09:07.660504+00:00",
+  "scraped_at": "2026-11-29T11:08:35.595478+00:00",
   "course_code": "DECO1100",
   "class_code": "21342",
   "semester_code": "7520",
@@ -72,7 +72,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Research for design",
       "weight": "20%",
       "due_date": "28/03/2025 2:00 pm",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "title": "Ideation Portfolio",
       "weight": "15%",
       "due_date": "14/04/2025 2:00 pm",
@@ -99,7 +99,7 @@
       ]
     },
     {
-      "category": "Notebook/ Logbook, Participation/ Student contribution, Reflection",
+      "category": "Notebook/ Logbook, Participation, Reflection",
       "title": "Reflective Design Workbook",
       "weight": "25%",
       "due_date": "30/05/2025 2:00 pm",
@@ -114,7 +114,7 @@
       "id": "assessment-detail-0",
       "title": "Research for design",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "28/03/2025 2:00 pm",
       "learning_outcomes_assessed": "L02, L04, L05",
@@ -131,7 +131,7 @@
       "id": "assessment-detail-1",
       "title": "Ideation Portfolio",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "weight": "15%",
       "due_date": "14/04/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L03, L04, L06",
@@ -165,7 +165,7 @@
       "id": "assessment-detail-3",
       "title": "Reflective Design Workbook",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Notebook/ Logbook, Participation/ Student contribution, Reflection",
+      "category": "Notebook/ Logbook, Participation, Reflection",
       "weight": "25%",
       "due_date": "30/05/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05, L06, L07",

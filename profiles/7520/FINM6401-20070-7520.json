@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM6401-20070-7520",
-  "scraped_at": "2026-11-22T11:14:59.594491+00:00",
+  "scraped_at": "2026-11-29T11:14:08.699293+00:00",
   "course_code": "FINM6401",
   "class_code": "20070",
   "semester_code": "7520",
@@ -66,7 +66,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "Presentation and Discussion",
       "weight": "30%",
       "due_date": "Presentation Week 4 - Week 13; Discussion Week 4 - Week 13; Throughout semester, details on Blackboard.",
@@ -75,13 +75,13 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Referee Report",
       "weight": "30%",
       "due_date": "2/05/2025 3:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Replication study",
       "weight": "40%",
       "due_date": "9/06/2025 3:00 pm"
@@ -92,7 +92,7 @@
       "id": "assessment-detail-0",
       "title": "Presentation and Discussion",
       "mode": "Activity/ Performance, Oral",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "30%",
       "due_date": "Presentation Week 4 - Week 13 Discussion Week 4 - Week 13 Throughout semester, details on Blackboard.",
       "other_conditions": "Longitudinal. See the conditions definitions",
@@ -110,7 +110,7 @@
       "id": "assessment-detail-1",
       "title": "Referee Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "2/05/2025 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",
@@ -124,7 +124,7 @@
       "id": "assessment-detail-2",
       "title": "Replication study",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "9/06/2025 3:00 pm",
       "learning_outcomes_assessed": "L06",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3020-60628-7660",
-  "scraped_at": "2026-11-22T11:10:43.931161+00:00",
+  "scraped_at": "2026-11-29T11:10:07.038849+00:00",
   "course_code": "ECON3020",
   "class_code": "60628",
   "semester_code": "7660",
@@ -72,7 +72,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Assignment 1",
       "weight": "10%",
       "due_date": "4/09/2026 4:00 pm"
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Assignment 2",
       "weight": "10%",
       "due_date": "23/10/2026 4:00 pm"
@@ -107,7 +107,7 @@
       "id": "assessment-detail-0",
       "title": "Assignment 1",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "10%",
       "due_date": "4/09/2026 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -139,7 +139,7 @@
       "id": "assessment-detail-2",
       "title": "Assignment 2",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "10%",
       "due_date": "23/10/2026 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

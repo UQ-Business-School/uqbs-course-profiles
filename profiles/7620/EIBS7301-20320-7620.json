@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/EIBS7301-20320-7620",
-  "scraped_at": "2026-11-22T11:12:14.799371+00:00",
+  "scraped_at": "2026-11-29T11:11:33.894616+00:00",
   "course_code": "EIBS7301",
   "class_code": "20320",
   "semester_code": "7620",
@@ -79,7 +79,7 @@
       "due_date": "8/05/2026 1:00 pm"
     },
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "Idea Management Strategy",
       "weight": "30%",
       "due_date": "Week 12, 10:00 am; This assessment will be administered in the timetabled seminar",
@@ -128,7 +128,7 @@
       "id": "assessment-detail-2",
       "title": "Idea Management Strategy",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "30%",
       "due_date": "Week 12, 10:00 am This assessment will be administered in the timetabled seminar",
       "other_conditions": "Peer assessed. See the conditions definitions",

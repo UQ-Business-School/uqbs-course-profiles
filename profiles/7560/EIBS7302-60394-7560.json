@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/EIBS7302-60394-7560",
-  "scraped_at": "2026-11-22T11:12:17.566344+00:00",
+  "scraped_at": "2026-11-29T11:11:37.088763+00:00",
   "course_code": "EIBS7302",
   "class_code": "60394",
   "semester_code": "7560",
@@ -63,19 +63,19 @@
   ],
   "assessment_summary": [
     {
-      "category": "Notebook/ Logbook, Participation/ Student contribution, Reflection",
+      "category": "Notebook/ Logbook, Participation, Reflection",
       "title": "Blogging on innovation",
       "weight": "30%",
       "due_date": "See details of all due dates in task description 28/07/2025 - 10/11/2025"
     },
     {
-      "category": "Paper/ Report/ Annotation, Reflection, Role play/ Simulation",
+      "category": "Written assessment, Reflection, Simulation",
       "title": "Reflective essay on disruptive innovation",
       "weight": "30%",
       "due_date": "18/09/2025 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Self-written case study",
       "weight": "40%",
       "due_date": "13/11/2025 5:00 pm"
@@ -86,7 +86,7 @@
       "id": "assessment-detail-0",
       "title": "Blogging on innovation",
       "mode": "Written",
-      "category": "Notebook/ Logbook, Participation/ Student contribution, Reflection",
+      "category": "Notebook/ Logbook, Participation, Reflection",
       "weight": "30%",
       "due_date": "See details of all due dates in task description 28/07/2025 - 10/11/2025",
       "other_conditions": "Longitudinal. See the conditions definitions",
@@ -101,7 +101,7 @@
       "id": "assessment-detail-1",
       "title": "Reflective essay on disruptive innovation",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Reflection, Role play/ Simulation",
+      "category": "Written assessment, Reflection, Simulation",
       "weight": "30%",
       "due_date": "18/09/2025 5:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",
@@ -116,7 +116,7 @@
       "id": "assessment-detail-2",
       "title": "Self-written case study",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "13/11/2025 5:00 pm",
       "learning_outcomes_assessed": "L02, L03, L04, L05",

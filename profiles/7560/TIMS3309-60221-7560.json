@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS3309-60221-7560",
-  "scraped_at": "2026-11-22T11:28:02.720839+00:00",
+  "scraped_at": "2026-11-29T11:27:04.181578+00:00",
   "course_code": "TIMS3309",
   "class_code": "60221",
   "semester_code": "7560",
@@ -64,13 +64,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Portfolio",
+      "category": "Progressive assessment",
       "title": "Individual e-Portfolio",
       "weight": "30%",
       "due_date": "29/08/2025 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Innovation Case Study",
       "weight": "40%",
       "due_date": "7/10/2025 5:00 pm",
@@ -94,7 +94,7 @@
       "id": "assessment-detail-0",
       "title": "Individual e-Portfolio",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Portfolio",
+      "category": "Progressive assessment",
       "weight": "30%",
       "due_date": "29/08/2025 5:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",
@@ -109,7 +109,7 @@
       "id": "assessment-detail-1",
       "title": "Innovation Case Study",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "7/10/2025 5:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG4501-60464-7660",
-  "scraped_at": "2026-11-22T11:24:35.002012+00:00",
+  "scraped_at": "2026-11-29T11:23:31.331668+00:00",
   "course_code": "MKTG4501",
   "class_code": "60464",
   "semester_code": "7660",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Advanced Study in Marketing Report (A3)",
       "weight": "50%",
       "due_date": "9/11/2026 2:00 pm"
@@ -122,7 +122,7 @@
       "id": "assessment-detail-2",
       "title": "Advanced Study in Marketing Report (A3)",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "50%",
       "due_date": "9/11/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

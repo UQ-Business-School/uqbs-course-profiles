@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3010-20809-7620",
-  "scraped_at": "2026-11-22T11:10:39.231145+00:00",
+  "scraped_at": "2026-11-29T11:10:02.558914+00:00",
   "course_code": "ECON3010",
   "class_code": "20809",
   "semester_code": "7620",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "category": "Participation/ Student contribution, Presentation, Reflection",
+      "category": "Participation, Presentation, Reflection",
       "title": "Interactive In-Class Learning Activities",
       "weight": "15%",
       "due_date": "Due during the Workshops. See the Description.",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Participation/ Student contribution, Presentation",
+      "category": "Essay/ Critique, Participation, Presentation",
       "title": "AI Assisted Group Case Study with Presentation: Microeconomic Theory in Action",
       "weight": "35%",
       "due_date": "The Written Case Study is due on May 29, Friday 4pm.; The Presentation will be during the examination period.; Detailed information will be posted on Blackboard.",
@@ -126,7 +126,7 @@
       "id": "assessment-detail-1",
       "title": "Interactive In-Class Learning Activities",
       "mode": "Oral, Written",
-      "category": "Participation/ Student contribution, Presentation, Reflection",
+      "category": "Participation, Presentation, Reflection",
       "weight": "15%",
       "due_date": "Due during the Workshops. See the Description.",
       "other_conditions": "Time limited, Peer assessment factor, Secure. See the conditions definitions",
@@ -146,7 +146,7 @@
       "id": "assessment-detail-2",
       "title": "AI Assisted Group Case Study with Presentation: Microeconomic Theory in Action",
       "mode": "Oral, Written",
-      "category": "Essay/ Critique, Participation/ Student contribution, Presentation",
+      "category": "Essay/ Critique, Participation, Presentation",
       "weight": "35%",
       "due_date": "The Written Case Study is due on May 29, Friday 4pm. The Presentation will be during the examination period. Detailed information will be posted on Blackboard.",
       "other_conditions": "Time limited, Peer assessment factor, Secure. See the conditions definitions",

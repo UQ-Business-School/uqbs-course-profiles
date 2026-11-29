@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7608-20332-7520",
-  "scraped_at": "2026-11-22T11:22:04.937929+00:00",
+  "scraped_at": "2026-11-29T11:21:02.755200+00:00",
   "course_code": "MGTS7608",
   "class_code": "20332",
   "semester_code": "7520",
@@ -86,7 +86,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "title": "Weekly quiz",
       "weight": "10%",
       "due_date": "17/03/2025; 24/03/2025; 31/03/2025; 7/04/2025; 14/04/2025; 28/04/2025; 5/05/2025; 12/05/2025",
@@ -96,7 +96,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Participation/ Student contribution",
+      "category": "Essay/ Critique, Participation",
       "title": "Case study analysis",
       "weight": "35%",
       "due_date": "17/03/2025; 24/03/2025; 31/03/2025; 7/04/2025; 14/04/2025; 28/04/2025; 5/05/2025; 12/05/2025; Groups need to select one group member each week to submit the assessment online via Blackboard link. Only one submission needs to be made.",
@@ -121,7 +121,7 @@
       "id": "assessment-detail-0",
       "title": "Weekly quiz",
       "mode": "Written",
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "weight": "10%",
       "due_date": "17/03/2025 24/03/2025 31/03/2025 7/04/2025 14/04/2025 28/04/2025 5/05/2025 12/05/2025",
       "learning_outcomes_assessed": "L01, L03, L04, L05",
@@ -139,7 +139,7 @@
       "id": "assessment-detail-1",
       "title": "Case study analysis",
       "mode": "Written",
-      "category": "Essay/ Critique, Participation/ Student contribution",
+      "category": "Essay/ Critique, Participation",
       "weight": "35%",
       "due_date": "17/03/2025 24/03/2025 31/03/2025 7/04/2025 14/04/2025 28/04/2025 5/05/2025 12/05/2025 Groups need to select one group member each week to submit the assessment online via Blackboard link. Only one submission needs to be made.",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

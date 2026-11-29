@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG2509-60297-7460",
-  "scraped_at": "2026-11-22T11:24:13.291511+00:00",
+  "scraped_at": "2026-11-29T11:23:10.076452+00:00",
   "course_code": "MKTG2509",
   "class_code": "60297",
   "semester_code": "7460",
@@ -60,13 +60,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Service Evaluation Critique",
       "weight": "30% Individual; 1,500 words",
       "due_date": "23/08/2024 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Service Blueprint",
       "weight": "30% Individual",
       "due_date": "20/09/2024 2:00 pm"
@@ -87,7 +87,7 @@
       "id": "assessment-detail-0",
       "title": "Service Evaluation Critique",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30% Individual; 1,500 words",
       "due_date": "23/08/2024 2:00 pm",
       "learning_outcomes_assessed": "L01, L02",
@@ -101,7 +101,7 @@
       "id": "assessment-detail-1",
       "title": "Service Blueprint",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30% Individual",
       "due_date": "20/09/2024 2:00 pm",
       "learning_outcomes_assessed": "L01, L02",

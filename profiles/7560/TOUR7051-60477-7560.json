@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR7051-60477-7560",
-  "scraped_at": "2026-11-22T11:30:19.272797+00:00",
+  "scraped_at": "2026-11-29T11:29:14.963670+00:00",
   "course_code": "TOUR7051",
   "class_code": "60477",
   "semester_code": "7560",
@@ -56,7 +56,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Destination Market Analysis",
       "weight": "50% Groups of 2",
       "due_date": "19/09/2025 1:10 pm",
@@ -66,7 +66,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "IMC Plan",
       "weight": "50%",
       "due_date": "8/11/2025 1:00 pm"
@@ -77,7 +77,7 @@
       "id": "assessment-detail-0",
       "title": "Destination Market Analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "50% Groups of 2",
       "due_date": "19/09/2025 1:10 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -95,7 +95,7 @@
       "id": "assessment-detail-1",
       "title": "IMC Plan",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "50%",
       "due_date": "8/11/2025 1:00 pm",
       "task_description": "Individually , you are to conduct an Integrated Marketing Communications Plan using digital marketing technology for a Destination Marketing Organisation (DMO) of your choice. This does not need be the same DMO as you chose for your Destination Marketing Analysis. This IMC plan is a response to a current tourism issue of your choice. Assume that you are an external consultant and are presenting the findings for the DMO and the associated stakeholders. This will be presented as an infographic that will be 6 pages in length. You are also to provide a 5 minute video highlighting your tourism issue and why your DMO will choose you and your organisation to address this issue. This video is also required as it allows you to present the issue in the real world. The DMO Your DMO needs to be responsible for marketing a specific city (e.g. Melbourne, Shanghai), region (e.g. Fraser Coast, Tropical North Queensland), state/county (e.g. Queensland, Yorkshire, California) or country (e.g. New Zealand, Bangladesh). Do not choose an amusement park or a specific activity (e.g. tour). On considering your destination, make sure you have the necessary data and information to complete your task. Please do not focus on international regions (e.g. Australasia, Europe or South America) as these relationships can be extremely tricky to evaluate and analyse (e.g. the Brexit [in England] has complicated Europe’s management and marketing for tourism). Areas to cover The material covered within this IMC plan will assess materials covered from Seminars 7 to 12. Materials from Seminars 1 to 6 are useful for clarification purposes but will not be assessed. AI Statement Artificial Intelligence (AI) and Machine Translation (MT) are emerging tools that may support students in completing this assessment task. Students may appropriately use AI and/or MT in completing this assessment task. Students must clearly reference any use of AI or MT in each instance. A failure to reference generative AI or MT use may constitute student misconduct under the Student Code of Conduct. Read full task description Hide full task description",

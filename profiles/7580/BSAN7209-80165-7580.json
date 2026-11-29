@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN7209-80165-7580",
-  "scraped_at": "2026-11-22T11:08:36.583792+00:00",
+  "scraped_at": "2026-11-29T11:08:03.525875+00:00",
   "course_code": "BSAN7209",
   "class_code": "80165",
   "semester_code": "7580",
@@ -55,7 +55,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Business Case with Pitch",
       "weight": "40%",
       "due_date": "Report and Video - 7/01/2026 3:00 pm; Q&A During Class - 9/01/2026 3:00 pm; The above due date and time is when the report and video of the pitch is due.; Team pitches will be presented utilising the team’s video during a live session.",
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Individual Report",
       "weight": "40%",
       "due_date": "1st iteration - 16/01/2026 3:00 pm; Final Report - 30/01/2026 3:00 pm"
@@ -81,7 +81,7 @@
       "id": "assessment-detail-0",
       "title": "Business Case with Pitch",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "40%",
       "due_date": "Report and Video - 7/01/2026 3:00 pm Q&A During Class - 9/01/2026 3:00 pm The above due date and time is when the report and video of the pitch is due. Team pitches will be presented utilising the team’s video during a live session.",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -99,7 +99,7 @@
       "id": "assessment-detail-1",
       "title": "Individual Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "40%",
       "due_date": "1st iteration - 16/01/2026 3:00 pm Final Report - 30/01/2026 3:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",

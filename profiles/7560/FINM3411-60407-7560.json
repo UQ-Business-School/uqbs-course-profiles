@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM3411-60407-7560",
-  "scraped_at": "2026-11-22T11:14:21.185106+00:00",
+  "scraped_at": "2026-11-29T11:13:31.941241+00:00",
   "course_code": "FINM3411",
   "class_code": "60407",
   "semester_code": "7560",
@@ -83,7 +83,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration, Presentation, Reflection",
+      "category": "Written assessment, Practical/ Demonstration, Presentation, Reflection",
       "title": "Case study, presentation and reflection",
       "weight": "30%",
       "due_date": "WACC Written Report - Due 15:00 22/08/2025; WACC Team Presentation During Tutorial & Class Hours 18/08/2025 - 22/08/2025; WACC reflection Report - Due 15:00 29/08/2025; M&A reflection Report - Due 15:00 17/10/2025",
@@ -118,7 +118,7 @@
       "id": "assessment-detail-0",
       "title": "Case study, presentation and reflection",
       "mode": "Oral, Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration, Presentation, Reflection",
+      "category": "Written assessment, Practical/ Demonstration, Presentation, Reflection",
       "weight": "30%",
       "due_date": "WACC Written Report - Due 15:00 22/08/2025 WACC Team Presentation During Tutorial & Class Hours 18/08/2025 - 22/08/2025 WACC reflection Report - Due 15:00 29/08/2025 M&A reflection Report - Due 15:00 17/10/2025",
       "other_conditions": "Peer assessed. See the conditions definitions",

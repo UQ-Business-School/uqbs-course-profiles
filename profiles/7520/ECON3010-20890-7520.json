@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3010-20890-7520",
-  "scraped_at": "2026-11-22T11:10:37.463690+00:00",
+  "scraped_at": "2026-11-29T11:10:01.180267+00:00",
   "course_code": "ECON3010",
   "class_code": "20890",
   "semester_code": "7520",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "category": "Participation/ Student contribution, Reflection",
+      "category": "Participation, Reflection",
       "title": "Author, Moderate and Answer Questions via RiPPLE",
       "weight": "15% (3x5%)",
       "due_date": "See the Description",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Essay/ Critique, Project, Reflection",
+      "category": "Written assessment, Essay/ Critique, Project, Reflection",
       "title": "AI Assisted Case Study: Microeconomic Theory in Action",
       "weight": "25%",
       "due_date": "30/05/2025 4:00 pm",
@@ -128,7 +128,7 @@
       "id": "assessment-detail-1",
       "title": "Author, Moderate and Answer Questions via RiPPLE",
       "mode": "Written",
-      "category": "Participation/ Student contribution, Reflection",
+      "category": "Participation, Reflection",
       "weight": "15% (3x5%)",
       "due_date": "See the Description",
       "other_conditions": "Student specific, Time limited, Peer assessed, Peer assessment factor. See the conditions definitions",
@@ -146,7 +146,7 @@
       "id": "assessment-detail-2",
       "title": "AI Assisted Case Study: Microeconomic Theory in Action",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Essay/ Critique, Project, Reflection",
+      "category": "Written assessment, Essay/ Critique, Project, Reflection",
       "weight": "25%",
       "due_date": "30/05/2025 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

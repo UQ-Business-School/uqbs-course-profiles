@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2070-21417-7520",
-  "scraped_at": "2026-11-22T11:10:11.609726+00:00",
+  "scraped_at": "2026-11-29T11:09:35.092445+00:00",
   "course_code": "ECON2070",
   "class_code": "21417",
   "semester_code": "7520",
@@ -81,7 +81,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "In-tutorial exercise",
       "weight": "10% 4 out of best 5 in-tutorial exercises count",
       "due_date": "Tutorial week 5",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "In-tutorial exercise",
       "weight": "10% 4 out of best 5 in-tutorial exercises count",
       "due_date": "Tutorial week 6",
@@ -99,7 +99,7 @@
       ]
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "In-tutorial exercise",
       "weight": "10% 4 out of best 5 in-tutorial exercises count",
       "due_date": "Tutorial week 7",
@@ -108,7 +108,7 @@
       ]
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "In-tutorial exercise",
       "weight": "10% 4 out of best 5 in-tutorial exercises count",
       "due_date": "Tutorial week 9",
@@ -117,7 +117,7 @@
       ]
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "In-tutorial exercise",
       "weight": "10% 4 out of best 5 in-tutorial exercises count",
       "due_date": "Tutorial week 11",
@@ -140,7 +140,7 @@
       "id": "assessment-detail-0",
       "title": "In-tutorial exercise",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "10% 4 out of best 5 in-tutorial exercises count",
       "due_date": "Tutorial week 5",
       "learning_outcomes_assessed": "L01, L02",
@@ -156,7 +156,7 @@
       "id": "assessment-detail-1",
       "title": "In-tutorial exercise",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "10% 4 out of best 5 in-tutorial exercises count",
       "due_date": "Tutorial week 6",
       "learning_outcomes_assessed": "L01, L02",
@@ -172,7 +172,7 @@
       "id": "assessment-detail-2",
       "title": "In-tutorial exercise",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "10% 4 out of best 5 in-tutorial exercises count",
       "due_date": "Tutorial week 7",
       "task_description": "In-tutorial exercises will take place in the first 30min of the tutorial. The best 4 scores out of 5 tutorials will count for your grade. You need to do the exercise in your tutorial group for it to count towards your grade. In-tutorial exercises can cover any topic from the previous lectures. For instance, if the tutorial exercise is taking place on week 5, the exercises can be about lecture 3 and 4. If you miss an in-tutorial exercise, the best 4 grades out of all the in-tutorial exercises you attempt will count. Students must attend their allocated tutorial. This assessment task is to be completed in-person. The use of generative Artificial Intelligence (AI) or Machine Translation (MT) tools will not be permitted. Any attempted use of AI or MT may constitute student misconduct under the Student Code of Conduct. Read full task description Hide full task description",
@@ -187,7 +187,7 @@
       "id": "assessment-detail-3",
       "title": "In-tutorial exercise",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "10% 4 out of best 5 in-tutorial exercises count",
       "due_date": "Tutorial week 9",
       "learning_outcomes_assessed": "L01, L02",
@@ -203,7 +203,7 @@
       "id": "assessment-detail-4",
       "title": "In-tutorial exercise",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "10% 4 out of best 5 in-tutorial exercises count",
       "due_date": "Tutorial week 11",
       "learning_outcomes_assessed": "L01, L02",

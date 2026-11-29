@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7809-22496-7520",
-  "scraped_at": "2026-11-22T11:23:11.987162+00:00",
+  "scraped_at": "2026-11-29T11:22:10.314996+00:00",
   "course_code": "MGTS7809",
   "class_code": "22496",
   "semester_code": "7520",
@@ -68,13 +68,13 @@
       ]
     },
     {
-      "category": "Participation/ Student contribution",
+      "category": "Participation",
       "title": "Presentation Peer Assessment",
       "weight": "Peer evaluation may impact individual marks.",
       "due_date": "25/05/2025 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Strategic HR Problem-Solution Report to Executive Board",
       "weight": "40%",
       "due_date": "7/06/2025 5:00 pm",
@@ -115,7 +115,7 @@
       "id": "assessment-detail-1",
       "title": "Presentation Peer Assessment",
       "mode": "Activity/ Performance",
-      "category": "Participation/ Student contribution",
+      "category": "Participation",
       "weight": "Peer evaluation may impact individual marks.",
       "due_date": "25/05/2025 5:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -129,7 +129,7 @@
       "id": "assessment-detail-2",
       "title": "Strategic HR Problem-Solution Report to Executive Board",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "7/06/2025 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L04",

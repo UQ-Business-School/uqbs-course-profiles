@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/RBUS4411-20087-7520",
-  "scraped_at": "2026-11-22T11:26:00.653055+00:00",
+  "scraped_at": "2026-11-29T11:24:58.373004+00:00",
   "course_code": "RBUS4411",
   "class_code": "20087",
   "semester_code": "7520",
@@ -56,7 +56,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Written critique of industry research",
       "weight": "15%",
       "due_date": "11/04/2025 5:00 pm"
@@ -77,7 +77,7 @@
       "due_date": "12/05/2025 5:00 pm"
     },
     {
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "title": "Data analysis assignment",
       "weight": "50%",
       "due_date": "10/06/2025 5:00 pm"
@@ -88,7 +88,7 @@
       "id": "assessment-detail-0",
       "title": "Written critique of industry research",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "15%",
       "due_date": "11/04/2025 5:00 pm",
       "learning_outcomes_assessed": "L01, L03",
@@ -131,7 +131,7 @@
       "id": "assessment-detail-3",
       "title": "Data analysis assignment",
       "mode": "Written",
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "weight": "50%",
       "due_date": "10/06/2025 5:00 pm",
       "learning_outcomes_assessed": "L01, L02",

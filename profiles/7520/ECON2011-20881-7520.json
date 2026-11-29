@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2011-20881-7520",
-  "scraped_at": "2026-11-22T11:09:39.151399+00:00",
+  "scraped_at": "2026-11-29T11:09:05.509119+00:00",
   "course_code": "ECON2011",
   "class_code": "20881",
   "semester_code": "7520",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Problem set",
       "weight": "25%",
       "due_date": "14/04/2025 - 6/05/2025; Due at 1pm"
@@ -126,7 +126,7 @@
       "id": "assessment-detail-1",
       "title": "Problem set",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "25%",
       "due_date": "14/04/2025 - 6/05/2025 Due at 1pm",
       "learning_outcomes_assessed": "L01, L02, L04",

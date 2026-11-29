@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS7334-62523-7660",
-  "scraped_at": "2026-11-22T11:28:37.332987+00:00",
+  "scraped_at": "2026-11-29T11:27:38.338889+00:00",
   "course_code": "TIMS7334",
   "class_code": "62523",
   "semester_code": "7660",
@@ -65,7 +65,7 @@
       "due_date": "11/08/2026 1:00 pm; 25/08/2026 1:00 pm; 8/09/2026 1:00 pm; 22/09/2026 1:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "title": "Team Project - Report, Presentation and Q&A",
       "weight": "50%",
       "due_date": "Presentation During Class - 13/10/2026; Report 20/10/2026 1:00 pm; Presentations (Part B of the assessment) will be presented in the Week 11 seminar.; Reports (Part A of the assessment) are due Week 12 Tuesday at 1pm.",
@@ -103,7 +103,7 @@
       "id": "assessment-detail-1",
       "title": "Team Project - Report, Presentation and Q&A",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "weight": "50%",
       "due_date": "Presentation During Class - 13/10/2026 Report 20/10/2026 1:00 pm Presentations (Part B of the assessment) will be presented in the Week 11 seminar. Reports (Part A of the assessment) are due Week 12 Tuesday at 1pm.",
       "other_conditions": "Student specific. See the conditions definitions",

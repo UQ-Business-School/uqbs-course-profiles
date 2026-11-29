@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM4411-60084-7660",
-  "scraped_at": "2026-11-22T11:14:52.820599+00:00",
+  "scraped_at": "2026-11-29T11:14:02.422890+00:00",
   "course_code": "FINM4411",
   "class_code": "60084",
   "semester_code": "7660",
@@ -63,7 +63,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "One Page Report on Industry Project",
       "weight": "5% Group",
       "due_date": "10/08/2026 1:00 pm",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Project Plan by Group",
       "weight": "20% (Written Report 10%; Presentation 10%)",
       "due_date": "Written Report 27/08/2026 3:00 pm; Presentation, During Class 31/08/2026; Presentation points are awarded for the group. However, each team member must present to earn these points.",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Individual Report",
       "weight": "20%",
       "due_date": "26/10/2026 3:00 pm",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "The Final Report by Group",
       "weight": "55% (25% Report; 30% Presentation)",
       "due_date": "Report - 3:00 pm - 26/10/2026; Presentation 28/10/2026 - 29/10/2026; The final (or industry) report is due on; 26th October 2026 by 3 pm; . The presentations of the report to the industry partner will be on; 28th and 29th October 2026; .; The time and location of the presentations are to be determined.; Presentation points are awarded for the group and individual contributions.",
@@ -106,7 +106,7 @@
       "id": "assessment-detail-0",
       "title": "One Page Report on Industry Project",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "5% Group",
       "due_date": "10/08/2026 1:00 pm",
       "other_conditions": "Peer assessment factor. See the conditions definitions",
@@ -124,7 +124,7 @@
       "id": "assessment-detail-1",
       "title": "Project Plan by Group",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "20% (Written Report 10%; Presentation 10%)",
       "due_date": "Written Report 27/08/2026 3:00 pm Presentation, During Class 31/08/2026 Presentation points are awarded for the group. However, each team member must present to earn these points.",
       "other_conditions": "Peer assessment factor, Work integrated learning, Secure. See the conditions definitions",
@@ -143,7 +143,7 @@
       "id": "assessment-detail-2",
       "title": "Individual Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "26/10/2026 3:00 pm",
       "learning_outcomes_assessed": "L02, L03, L05",
@@ -160,7 +160,7 @@
       "id": "assessment-detail-3",
       "title": "The Final Report by Group",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "55% (25% Report; 30% Presentation)",
       "due_date": "Report - 3:00 pm - 26/10/2026 Presentation 28/10/2026 - 29/10/2026 The final (or industry) report is due on 26th October 2026 by 3 pm . The presentations of the report to the industry partner will be on 28th and 29th October 2026 . The time and location of the presentations are to be determined. Presentation points are awarded for the group and individual contributions.",
       "other_conditions": "Time limited, Peer assessment factor, Work integrated learning, Secure. See the conditions definitions",

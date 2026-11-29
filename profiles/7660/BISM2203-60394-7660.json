@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM2203-60394-7660",
-  "scraped_at": "2026-11-22T11:05:19.030547+00:00",
+  "scraped_at": "2026-11-29T11:05:05.916323+00:00",
   "course_code": "BISM2203",
   "class_code": "60394",
   "semester_code": "7660",
@@ -68,13 +68,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Project, Tutorial/ Problem Set",
+      "category": "Project, Problem set",
       "title": "A1: Process Modelling",
       "weight": "30%",
       "due_date": "10/09/2026 3:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Product/ Design, Project",
+      "category": "Written assessment, Presentation, Product/ Design, Project",
       "title": "A2: Team Process Improvement Project",
       "weight": "25%",
       "due_date": "22/10/2026 3:00 pm",
@@ -98,7 +98,7 @@
       "id": "assessment-detail-0",
       "title": "A1: Process Modelling",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Project, Tutorial/ Problem Set",
+      "category": "Project, Problem set",
       "weight": "30%",
       "due_date": "10/09/2026 3:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",
@@ -113,7 +113,7 @@
       "id": "assessment-detail-1",
       "title": "A2: Team Process Improvement Project",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation, Product/ Design, Project",
+      "category": "Written assessment, Presentation, Product/ Design, Project",
       "weight": "25%",
       "due_date": "22/10/2026 3:00 pm",
       "other_conditions": "Peer assessment factor, Longitudinal. See the conditions definitions",

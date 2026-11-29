@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/LAWS3101-20268-7620",
-  "scraped_at": "2026-11-22T11:19:02.282390+00:00",
+  "scraped_at": "2026-11-29T11:18:05.102389+00:00",
   "course_code": "LAWS3101",
   "class_code": "20268",
   "semester_code": "7620",
@@ -92,7 +92,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Advice report",
       "weight": "30%",
       "due_date": "7/05/2026 2:00 pm",
@@ -133,7 +133,7 @@
       "id": "assessment-detail-1",
       "title": "Advice report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "7/05/2026 2:00 pm",
       "task_description": "The advice report questions will be released at 2 pm on Thursday, 30 April 2026. Students have seven calendar days to complete the advice report. Due date is 2 pm on Thursday, 7 May 2026. This is an individual assessment activity. Students must work alone. The advice report covers: Topics 4, 5, 6 and 7, and Workshops 3, 4, 5 and 6 that take place in Teaching Weeks 4, 6, 7 and 8. During these workshops, students will undertake formative collaborative group learning tasks that play a critical role in developing the critical analysis skills required for this assessment. It is essential to attend. Artificial Intelligence (AI) and Machine Translation (MT) are emerging tools that may support students in completing this assessment task. Students may appropriately use AI and/or MT in completing this assessment task. Students must clearly reference any use of AI or MT in each instance. A failure to reference generative AI or MT use may constitute student misconduct under the Student Code of Conduct . The criteria, marking and performance standards for the advice report will be made available on the course Blackboard website in the Assessment folder. The advice report comprises more than one long calculation and discussion questions. Read full task description Hide full task description",

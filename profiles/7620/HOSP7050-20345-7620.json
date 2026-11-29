@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/HOSP7050-20345-7620",
-  "scraped_at": "2026-11-22T11:17:27.460710+00:00",
+  "scraped_at": "2026-11-29T11:16:33.090192+00:00",
   "course_code": "HOSP7050",
   "class_code": "20345",
   "semester_code": "7620",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Emerging Trends and Future F&B Experience Design - Part 2",
       "weight": "20%",
       "due_date": "17/04/2026 2:00 pm",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Food and Beverage Experience Evaluation and Design",
       "weight": "50%",
       "due_date": "11/06/2026 2:00 pm",
@@ -111,7 +111,7 @@
       "id": "assessment-detail-1",
       "title": "Emerging Trends and Future F&B Experience Design - Part 2",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "17/04/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",
@@ -128,7 +128,7 @@
       "id": "assessment-detail-2",
       "title": "Food and Beverage Experience Evaluation and Design",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "50%",
       "due_date": "11/06/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

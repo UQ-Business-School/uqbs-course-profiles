@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM3403-20296-7520",
-  "scraped_at": "2026-11-22T11:13:47.977567+00:00",
+  "scraped_at": "2026-11-29T11:13:01.290305+00:00",
   "course_code": "FINM3403",
   "class_code": "20296",
   "semester_code": "7520",
@@ -69,7 +69,7 @@
       "due_date": "11/04/2025; In-Semester exam will be held during class on Friday (12-2pm). This In-Semester assessment will be administered through Blackboard."
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Case Study - Assignment",
       "weight": "25%",
       "due_date": "23/05/2025 3:00 pm; Case questions will be made available on Blackboard on 5th May (9 am); . The completed report is; DUE; by Week 12 Friday 23rd May (3 pm).",
@@ -105,7 +105,7 @@
       "id": "assessment-detail-1",
       "title": "Case Study - Assignment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "23/05/2025 3:00 pm Case questions will be made available on Blackboard on 5th May (9 am) . The completed report is DUE by Week 12 Friday 23rd May (3 pm).",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT2114-20249-7520",
-  "scraped_at": "2026-11-22T11:02:18.213228+00:00",
+  "scraped_at": "2026-11-29T11:02:12.337119+00:00",
   "course_code": "ACCT2114",
   "class_code": "20249",
   "semester_code": "7520",
@@ -81,7 +81,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Team Project Report on Financial Projections",
       "weight": "40%",
       "due_date": "14/04/2025 3:00 pm",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "title": "Simulation Game",
       "weight": "10%",
       "due_date": "12/05/2025 - 16/05/2025",
@@ -99,7 +99,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Case Study Analyses",
       "weight": "20%",
       "due_date": "23/05/2025 3:00 pm"
@@ -120,7 +120,7 @@
       "id": "assessment-detail-0",
       "title": "Team Project Report on Financial Projections",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "14/04/2025 3:00 pm",
       "other_conditions": "Peer assessment factor. See the conditions definitions",
@@ -138,7 +138,7 @@
       "id": "assessment-detail-1",
       "title": "Simulation Game",
       "mode": "Activity/ Performance",
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "weight": "10%",
       "due_date": "12/05/2025 - 16/05/2025",
       "learning_outcomes_assessed": "L02",
@@ -155,7 +155,7 @@
       "id": "assessment-detail-2",
       "title": "Case Study Analyses",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "23/05/2025 3:00 pm",
       "learning_outcomes_assessed": "L01, L04, L05",

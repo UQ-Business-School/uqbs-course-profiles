@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS2606-60444-7660",
-  "scraped_at": "2026-11-22T11:19:55.707611+00:00",
+  "scraped_at": "2026-11-29T11:18:55.323232+00:00",
   "course_code": "MGTS2606",
   "class_code": "60444",
   "semester_code": "7660",
@@ -71,7 +71,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Meeting record & Proposal (group)",
       "weight": "10%",
       "due_date": "Project Proposal - 4:00pm - 20/08/2026; Buddy Check Evaluation - 1pm - 20/08/2026 - 25/08/2026",
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Portfolio",
+      "category": "Essay/ Critique, Progressive assessment",
       "title": "Business writing mini-portfolio",
       "weight": "40%",
       "due_date": "17/09/2026 4:00 pm"
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "category": "Poster, Reflection",
+      "category": "Visual assessment, Reflection",
       "title": "Personal ethical communication plan",
       "weight": "20%",
       "due_date": "29/10/2026 4:00 pm"
@@ -106,7 +106,7 @@
       "id": "assessment-detail-0",
       "title": "Meeting record & Proposal (group)",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "10%",
       "due_date": "Project Proposal - 4:00pm - 20/08/2026 Buddy Check Evaluation - 1pm - 20/08/2026 - 25/08/2026",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -124,7 +124,7 @@
       "id": "assessment-detail-1",
       "title": "Business writing mini-portfolio",
       "mode": "Written",
-      "category": "Essay/ Critique, Portfolio",
+      "category": "Essay/ Critique, Progressive assessment",
       "weight": "40%",
       "due_date": "17/09/2026 4:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",
@@ -157,7 +157,7 @@
       "id": "assessment-detail-3",
       "title": "Personal ethical communication plan",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Poster, Reflection",
+      "category": "Visual assessment, Reflection",
       "weight": "20%",
       "due_date": "29/10/2026 4:00 pm",
       "learning_outcomes_assessed": "L01, L05",

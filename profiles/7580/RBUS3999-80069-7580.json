@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/RBUS3999-80069-7580",
-  "scraped_at": "2026-11-22T11:25:50.417273+00:00",
+  "scraped_at": "2026-11-29T11:24:48.029826+00:00",
   "course_code": "RBUS3999",
   "class_code": "80069",
   "semester_code": "7580",
@@ -78,7 +78,7 @@
       "due_date": "A1.1 LinkedIn Profile 5/01/2026 5:00 pm; A1.2 Video Pitch 12/01/2026 5:00 pm"
     },
     {
-      "category": "Presentation, Portfolio, Reflection",
+      "category": "Presentation, Progressive assessment, Reflection",
       "title": "A2. Workplace reflection",
       "weight": "35%",
       "due_date": "A2.1 Workplace reflection Week 2 - Week 7; A2.2 Viva Voce Consultation 19/01/2026 - 30/01/2026; Submission and Viva Voce Information; You will receive guidance on when to submit each of your; portfolio reflections (A2.1); between; Week 2 and Week 7; of the semester. Each reflection should be submitted progressively, following the schedule and instructions provided in class and on the Learning Management System Learn UQ.; Once your reflections are underway, you will; schedule your A2.2 viva voce consultation; with the lecturer. This short discussion will take place in; Week 6 or Week 7; and will focus on your reflections and placement experience.; Please ensure that your; A2.1 written reflections are submitted before your scheduled viva voce; session.",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Placement, Reflection",
+      "category": "Written assessment, Placement, Reflection",
       "title": "A3. Professional Development Plan",
       "weight": "40%",
       "due_date": "A3.1 Supervisor and Self-Evaluation Forms 30/01/2026 5:00 pm; A3.2 PDP 11/02/2026 5:00 pm"
@@ -113,7 +113,7 @@
       "id": "assessment-detail-1",
       "title": "A2. Workplace reflection",
       "mode": "Oral, Written",
-      "category": "Presentation, Portfolio, Reflection",
+      "category": "Presentation, Progressive assessment, Reflection",
       "weight": "35%",
       "due_date": "A2.1 Workplace reflection Week 2 - Week 7 A2.2 Viva Voce Consultation 19/01/2026 - 30/01/2026 Submission and Viva Voce Information You will receive guidance on when to submit each of your portfolio reflections (A2.1) between Week 2 and Week 7 of the semester. Each reflection should be submitted progressively, following the schedule and instructions provided in class and on the Learning Management System Learn UQ. Once your reflections are underway, you will schedule your A2.2 viva voce consultation with the lecturer. This short discussion will take place in Week 6 or Week 7 and will focus on your reflections and placement experience. Please ensure that your A2.1 written reflections are submitted before your scheduled viva voce session.",
       "other_conditions": "Work integrated learning, Secure. See the conditions definitions",
@@ -131,7 +131,7 @@
       "id": "assessment-detail-2",
       "title": "A3. Professional Development Plan",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Placement, Reflection",
+      "category": "Written assessment, Placement, Reflection",
       "weight": "40%",
       "due_date": "A3.1 Supervisor and Self-Evaluation Forms 30/01/2026 5:00 pm A3.2 PDP 11/02/2026 5:00 pm",
       "other_conditions": "Work integrated learning. See the conditions definitions",

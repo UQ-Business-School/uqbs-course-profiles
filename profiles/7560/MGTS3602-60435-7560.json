@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS3602-60435-7560",
-  "scraped_at": "2026-11-22T11:20:19.820922+00:00",
+  "scraped_at": "2026-11-29T11:19:19.461702+00:00",
   "course_code": "MGTS3602",
   "class_code": "60435",
   "semester_code": "7560",
@@ -67,7 +67,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Portfolio, Reflection, Role play/ Simulation",
+      "category": "Written assessment, Progressive assessment, Reflection, Simulation",
       "title": "In-seminar activities - exercises & case studies",
       "weight": "30%",
       "due_date": "Week 4 - Week 12; In seminars throughout the semester.",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Case Analysis Report in Conflict Management: Theory and Practice ( A Team Assignment)",
       "weight": "40%",
       "due_date": "10/10/2025 5:00 pm",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "title": "Reflection Exercise",
       "weight": "30%",
       "due_date": "31/10/2025 5:00 pm"
@@ -96,7 +96,7 @@
       "id": "assessment-detail-0",
       "title": "In-seminar activities - exercises & case studies",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Portfolio, Reflection, Role play/ Simulation",
+      "category": "Written assessment, Progressive assessment, Reflection, Simulation",
       "weight": "30%",
       "due_date": "Week 4 - Week 12 In seminars throughout the semester.",
       "other_conditions": "Time limited, Secure. See the conditions definitions",
@@ -114,7 +114,7 @@
       "id": "assessment-detail-1",
       "title": "Case Analysis Report in Conflict Management: Theory and Practice ( A Team Assignment)",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "10/10/2025 5:00 pm",
       "other_conditions": "Peer assessed, Peer assessment factor. See the conditions definitions",
@@ -132,7 +132,7 @@
       "id": "assessment-detail-2",
       "title": "Reflection Exercise",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "weight": "30%",
       "due_date": "31/10/2025 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

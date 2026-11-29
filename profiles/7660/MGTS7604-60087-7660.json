@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7604-60087-7660",
-  "scraped_at": "2026-11-22T11:21:53.684568+00:00",
+  "scraped_at": "2026-11-29T11:20:52.137328+00:00",
   "course_code": "MGTS7604",
   "class_code": "60087",
   "semester_code": "7660",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "International Assignment Consulting Report (Group)",
       "weight": "40%",
       "due_date": "25/09/2026 5:00 pm",
@@ -122,7 +122,7 @@
       "id": "assessment-detail-1",
       "title": "International Assignment Consulting Report (Group)",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "40%",
       "due_date": "25/09/2026 5:00 pm",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

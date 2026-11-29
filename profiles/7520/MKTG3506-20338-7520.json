@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG3506-20338-7520",
-  "scraped_at": "2026-11-22T11:24:28.240462+00:00",
+  "scraped_at": "2026-11-29T11:23:24.736185+00:00",
   "course_code": "MKTG3506",
   "class_code": "20338",
   "semester_code": "7520",
@@ -59,13 +59,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "SEO Content Audit",
       "weight": "30%",
       "due_date": "4/04/2025 3:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Digital Marketing Strategy",
       "weight": "30%",
       "due_date": "26/05/2025 3:00 pm",
@@ -89,7 +89,7 @@
       "id": "assessment-detail-0",
       "title": "SEO Content Audit",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "4/04/2025 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L04",
@@ -103,7 +103,7 @@
       "id": "assessment-detail-1",
       "title": "Digital Marketing Strategy",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "30%",
       "due_date": "26/05/2025 3:00 pm",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

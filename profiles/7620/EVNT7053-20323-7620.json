@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/EVNT7053-20323-7620",
-  "scraped_at": "2026-11-22T11:13:06.245221+00:00",
+  "scraped_at": "2026-11-29T11:12:24.423904+00:00",
   "course_code": "EVNT7053",
   "class_code": "20323",
   "semester_code": "7620",
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "Elevator Pitch",
       "weight": "20%",
       "due_date": "Week 5; Live In-Person Presentation, During Tutorial.",
@@ -114,7 +114,7 @@
       "id": "assessment-detail-1",
       "title": "Elevator Pitch",
       "mode": "Oral",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "20%",
       "due_date": "Week 5 Live In-Person Presentation, During Tutorial.",
       "other_conditions": "Time limited. See the conditions definitions",

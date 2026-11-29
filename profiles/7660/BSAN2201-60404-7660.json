@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN2201-60404-7660",
-  "scraped_at": "2026-11-22T11:07:26.446912+00:00",
+  "scraped_at": "2026-11-29T11:06:58.053721+00:00",
   "course_code": "BSAN2201",
   "class_code": "60404",
   "semester_code": "7660",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Assessment 2 (Component 1): Case Study Report",
       "weight": "40%",
       "due_date": "30/10/2026 3:00 pm",
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "category": "Presentation, Poster",
+      "category": "Presentation, Visual assessment",
       "title": "Assessment 2 (Component 2): Poster Presentation",
       "weight": "20%",
       "due_date": "Week 13; The poster must be submitted by the end of your Tutorial 12 in Teaching Week 13.",
@@ -155,7 +155,7 @@
       "id": "assessment-detail-2",
       "title": "Assessment 2 (Component 1): Case Study Report",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "30/10/2026 3:00 pm",
       "learning_outcomes_assessed": "L03, L04, L05",
@@ -172,7 +172,7 @@
       "id": "assessment-detail-3",
       "title": "Assessment 2 (Component 2): Poster Presentation",
       "mode": "Oral",
-      "category": "Presentation, Poster",
+      "category": "Presentation, Visual assessment",
       "weight": "20%",
       "due_date": "Week 13 The poster must be submitted by the end of your Tutorial 12 in Teaching Week 13.",
       "other_conditions": "Time limited, Secure. See the conditions definitions",

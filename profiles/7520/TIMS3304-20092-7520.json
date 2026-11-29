@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS3304-20092-7520",
-  "scraped_at": "2026-11-22T11:27:57.287646+00:00",
+  "scraped_at": "2026-11-29T11:26:59.342548+00:00",
   "course_code": "TIMS3304",
   "class_code": "20092",
   "semester_code": "7520",
@@ -49,7 +49,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Presentation, Portfolio",
+      "category": "Presentation, Progressive assessment",
       "title": "Test the Problem + Solution Review: Group Video and Report",
       "weight": "35%",
       "due_date": "Map the System Worksheet 1 6/03/2025 5:00 pm; Map the System Worksheet 2 13/03/2025 5:00 pm; Map the System Worksheet 3 20/03/2025 5:00 pm; Map the System Worksheet 4 27/03/2025 5:00 pm; Map the System Worksheet 5 3/04/2025 5:00 pm; Map the System Worksheet 6 10/04/2025 5:00 pm; Group Video and Report 29/04/2025 2:00 pm; Due end of Seminar",
@@ -64,7 +64,7 @@
       "due_date": "8/05/2025 1:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Test the Solution: Group Presentation and Report",
       "weight": "24%",
       "due_date": "20/05/2025 2:00 pm; During Seminar",
@@ -88,7 +88,7 @@
       "id": "assessment-detail-0",
       "title": "Test the Problem + Solution Review: Group Video and Report",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Presentation, Portfolio",
+      "category": "Presentation, Progressive assessment",
       "weight": "35%",
       "due_date": "Map the System Worksheet 1 6/03/2025 5:00 pm Map the System Worksheet 2 13/03/2025 5:00 pm Map the System Worksheet 3 20/03/2025 5:00 pm Map the System Worksheet 4 27/03/2025 5:00 pm Map the System Worksheet 5 3/04/2025 5:00 pm Map the System Worksheet 6 10/04/2025 5:00 pm Group Video and Report 29/04/2025 2:00 pm Due end of Seminar",
       "other_conditions": "Peer assessment factor. See the conditions definitions",
@@ -120,7 +120,7 @@
       "id": "assessment-detail-2",
       "title": "Test the Solution: Group Presentation and Report",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "24%",
       "due_date": "20/05/2025 2:00 pm During Seminar",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

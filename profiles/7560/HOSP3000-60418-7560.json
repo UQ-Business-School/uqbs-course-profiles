@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/HOSP3000-60418-7560",
-  "scraped_at": "2026-11-22T11:17:12.786935+00:00",
+  "scraped_at": "2026-11-29T11:16:17.734367+00:00",
   "course_code": "HOSP3000",
   "class_code": "60418",
   "semester_code": "7560",
@@ -58,7 +58,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Board Discussion of a Casino Development",
       "weight": "50%",
       "due_date": "Briefing document due at 5 PM 15/09/2025; In-class Boardroom discussion between 8 to 11 AM. 22/09/2025"
@@ -75,7 +75,7 @@
       "id": "assessment-detail-0",
       "title": "Board Discussion of a Casino Development",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "50%",
       "due_date": "Briefing document due at 5 PM 15/09/2025 In-class Boardroom discussion between 8 to 11 AM. 22/09/2025",
       "learning_outcomes_assessed": "L03, L04, L05",

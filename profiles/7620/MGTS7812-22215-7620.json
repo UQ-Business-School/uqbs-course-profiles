@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7812-22215-7620",
-  "scraped_at": "2026-11-22T11:23:37.418914+00:00",
+  "scraped_at": "2026-11-29T11:22:34.345806+00:00",
   "course_code": "MGTS7812",
   "class_code": "22215",
   "semester_code": "7620",
@@ -63,7 +63,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Reflection, Role play/ Simulation",
+      "category": "Reflection, Simulation",
       "title": "A1: Stakeholder Simulation",
       "weight": "30%",
       "due_date": "Simulation 24/03/2026 5:00 pm; Reflection 27/03/2026 5:00 pm",
@@ -94,7 +94,7 @@
       "id": "assessment-detail-0",
       "title": "A1: Stakeholder Simulation",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Reflection, Role play/ Simulation",
+      "category": "Reflection, Simulation",
       "weight": "30%",
       "due_date": "Simulation 24/03/2026 5:00 pm Reflection 27/03/2026 5:00 pm",
       "other_conditions": "Peer assessed, Longitudinal. See the conditions definitions",

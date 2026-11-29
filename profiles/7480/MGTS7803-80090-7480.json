@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7803-80090-7480",
-  "scraped_at": "2026-11-22T11:22:57.702966+00:00",
+  "scraped_at": "2026-11-29T11:21:56.321419+00:00",
   "course_code": "MGTS7803",
   "class_code": "80090",
   "semester_code": "7480",
@@ -69,7 +69,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Team written report and team oral presentation",
       "weight": "50% (30% Written Report, 20% Presentation)",
       "due_date": "Written Report - Due Prior to Presentation 20/11/2024 9:00 am; Presentation - During Class 20/11/2024; Team reports to submitted prior to presentations commence, no later than the start of class. Presentations will be held during class time.",
@@ -89,7 +89,7 @@
       "id": "assessment-detail-0",
       "title": "Team written report and team oral presentation",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "50% (30% Written Report, 20% Presentation)",
       "due_date": "Written Report - Due Prior to Presentation 20/11/2024 9:00 am Presentation - During Class 20/11/2024 Team reports to submitted prior to presentations commence, no later than the start of class. Presentations will be held during class time.",
       "other_conditions": "Peer assessed. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN7208-60199-7560",
-  "scraped_at": "2026-11-22T11:08:30.750296+00:00",
+  "scraped_at": "2026-11-29T11:07:59.063774+00:00",
   "course_code": "BSAN7208",
   "class_code": "60199",
   "semester_code": "7560",
@@ -59,13 +59,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A1 - Problem Statement",
       "weight": "20%",
       "due_date": "19/09/2025 4:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "title": "A2 - Interactive Prototype",
       "weight": "50%",
       "due_date": "22/10/2025 4:00 pm"
@@ -82,7 +82,7 @@
       "id": "assessment-detail-0",
       "title": "A1 - Problem Statement",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "19/09/2025 4:00 pm",
       "learning_outcomes_assessed": "L01",
@@ -96,7 +96,7 @@
       "id": "assessment-detail-1",
       "title": "A2 - Interactive Prototype",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "weight": "50%",
       "due_date": "22/10/2025 4:00 pm",
       "learning_outcomes_assessed": "L02",

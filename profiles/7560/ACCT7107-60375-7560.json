@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT7107-60375-7560",
-  "scraped_at": "2026-11-22T11:03:49.146810+00:00",
+  "scraped_at": "2026-11-29T11:03:41.485353+00:00",
   "course_code": "ACCT7107",
   "class_code": "60375",
   "semester_code": "7560",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Tutorial/ Problem Set",
+      "category": "Written assessment, Problem set",
       "title": "Case Assignment",
       "weight": "25%",
       "due_date": "17/09/2025 4:00 pm"
@@ -118,7 +118,7 @@
       "id": "assessment-detail-1",
       "title": "Case Assignment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Tutorial/ Problem Set",
+      "category": "Written assessment, Problem set",
       "weight": "25%",
       "due_date": "17/09/2025 4:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",

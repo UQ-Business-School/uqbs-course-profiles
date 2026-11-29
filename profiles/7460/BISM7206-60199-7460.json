@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7206-60199-7460",
-  "scraped_at": "2026-11-22T11:06:05.300939+00:00",
+  "scraped_at": "2026-11-29T11:05:47.872545+00:00",
   "course_code": "BISM7206",
   "class_code": "60199",
   "semester_code": "7460",
@@ -76,7 +76,7 @@
       "due_date": "27/08/2024 10:00 am; During Lecture Time - Between 8 and 10am"
     },
     {
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration, Product/ Design, Project",
+      "category": "Written assessment, Practical/ Demonstration, Product/ Design, Project",
       "title": "Team Project",
       "weight": "40% Group",
       "due_date": "18/10/2024 5:00 pm"
@@ -108,7 +108,7 @@
       "id": "assessment-detail-1",
       "title": "Team Project",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration, Product/ Design, Project",
+      "category": "Written assessment, Practical/ Demonstration, Product/ Design, Project",
       "weight": "40% Group",
       "due_date": "18/10/2024 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

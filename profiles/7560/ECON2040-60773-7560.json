@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2040-60773-7560",
-  "scraped_at": "2026-11-22T11:09:59.343780+00:00",
+  "scraped_at": "2026-11-29T11:09:23.175680+00:00",
   "course_code": "ECON2040",
   "class_code": "60773",
   "semester_code": "7560",
@@ -94,7 +94,7 @@
       "due_date": "18/09/2025 2:00 pm"
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Assignment",
       "weight": "17%",
       "due_date": "31/10/2025 4:00 pm",
@@ -151,7 +151,7 @@
       "id": "assessment-detail-2",
       "title": "Assignment",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "17%",
       "due_date": "31/10/2025 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

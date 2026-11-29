@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM3208-20306-7620",
-  "scraped_at": "2026-11-22T11:05:45.337158+00:00",
+  "scraped_at": "2026-11-29T11:05:29.897650+00:00",
   "course_code": "BISM3208",
   "class_code": "20306",
   "semester_code": "7620",
@@ -75,7 +75,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "Emerging Technology: Team presentation",
       "weight": "10%",
       "due_date": "Week 3 - Week 7; Team presentation will be held during class of your assigned week. The slides for the presentation to be submitted 48 hours prior to the start of the seminar during which the presentation will take place.",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Notebook/ Logbook, Reflection",
+      "category": "Written assessment, Notebook/ Logbook, Reflection",
       "title": "Learning Reflection and Individual Progress Report",
       "weight": "10%",
       "due_date": "29/05/2026 3:00 pm; Instructions on how to submit the report online will be provided in class and on Blackboard."
@@ -117,7 +117,7 @@
       "id": "assessment-detail-0",
       "title": "Emerging Technology: Team presentation",
       "mode": "Oral",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "10%",
       "due_date": "Week 3 - Week 7 Team presentation will be held during class of your assigned week. The slides for the presentation to be submitted 48 hours prior to the start of the seminar during which the presentation will take place.",
       "other_conditions": "Peer assessed, Secure. See the conditions definitions",
@@ -171,7 +171,7 @@
       "id": "assessment-detail-3",
       "title": "Learning Reflection and Individual Progress Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Notebook/ Logbook, Reflection",
+      "category": "Written assessment, Notebook/ Logbook, Reflection",
       "weight": "10%",
       "due_date": "29/05/2026 3:00 pm Instructions on how to submit the report online will be provided in class and on Blackboard.",
       "other_conditions": "Longitudinal. See the conditions definitions",

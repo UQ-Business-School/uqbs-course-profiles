@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/EVNT7050-60223-7460",
-  "scraped_at": "2026-11-22T11:12:48.075475+00:00",
+  "scraped_at": "2026-11-29T11:12:08.655123+00:00",
   "course_code": "EVNT7050",
   "class_code": "60223",
   "semester_code": "7460",
@@ -66,7 +66,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Leveraging Benefits from Events",
       "weight": "50%",
       "due_date": "28/08/2024 2:00 pm"
@@ -96,7 +96,7 @@
       "id": "assessment-detail-0",
       "title": "Leveraging Benefits from Events",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "50%",
       "due_date": "28/08/2024 2:00 pm",
       "learning_outcomes_assessed": "L01, L03, L04, L05",

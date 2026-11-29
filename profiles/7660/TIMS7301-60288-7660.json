@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS7301-60288-7660",
-  "scraped_at": "2026-11-22T11:28:22.665006+00:00",
+  "scraped_at": "2026-11-29T11:27:23.936312+00:00",
   "course_code": "TIMS7301",
   "class_code": "60288",
   "semester_code": "7660",
@@ -64,7 +64,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "Team Presentations | Pitch & Video",
       "weight": "40%",
       "due_date": "Pitch 18/08/2026; Video 6/10/2026 2:00 pm; Each presentation earns up to 20 marks against the A1 rubric",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Participation/ Student contribution",
+      "category": "Essay/ Critique, Participation",
       "title": "Analysis | Across 4 Case Topics",
       "weight": "20%",
       "due_date": "Case topic 1 Week 6 - Week 7; Case topic 2 Week 8 - Week 9; Case topic 3 Week 10 - Week 11; Case topic 4 Week 12 - Week 13; Each student generates; ONE; resource and moderates; THREE; resources of other students, for each case topic, within each available date range. Each case topic attracts up to 5 marks.",
@@ -98,7 +98,7 @@
       "id": "assessment-detail-0",
       "title": "Team Presentations | Pitch & Video",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "40%",
       "due_date": "Pitch 18/08/2026 Video 6/10/2026 2:00 pm Each presentation earns up to 20 marks against the A1 rubric",
       "other_conditions": "Time limited, Peer assessed, Peer assessment factor, Longitudinal. See the conditions definitions",
@@ -117,7 +117,7 @@
       "id": "assessment-detail-1",
       "title": "Analysis | Across 4 Case Topics",
       "mode": "Written",
-      "category": "Essay/ Critique, Participation/ Student contribution",
+      "category": "Essay/ Critique, Participation",
       "weight": "20%",
       "due_date": "Case topic 1 Week 6 - Week 7 Case topic 2 Week 8 - Week 9 Case topic 3 Week 10 - Week 11 Case topic 4 Week 12 - Week 13 Each student generates ONE resource and moderates THREE resources of other students, for each case topic, within each available date range. Each case topic attracts up to 5 marks.",
       "other_conditions": "Peer assessed. See the conditions definitions",

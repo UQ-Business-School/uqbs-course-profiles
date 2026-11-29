@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR7000-60469-7560",
-  "scraped_at": "2026-11-22T11:29:16.197751+00:00",
+  "scraped_at": "2026-11-29T11:28:17.194739+00:00",
   "course_code": "TOUR7000",
   "class_code": "60469",
   "semester_code": "7560",
@@ -59,7 +59,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Project, Reflection",
+      "category": "Participation, Project, Reflection",
       "title": "Industry Research Project",
       "weight": "60% The team project will be evaluated based on individual contributions and overall performance.",
       "due_date": "Proposal 28/08/2025 2:00 pm; 1st Teamwork Peer Evaluation 28/08/2025 5:00 pm; Report 23/10/2025 2:00 pm; Poster Presentation 28/10/2025 5:00 pm; 2nd Teamwork Peer Evaluation 31/10/2025 5:00 pm",
@@ -82,7 +82,7 @@
       "id": "assessment-detail-0",
       "title": "Industry Research Project",
       "mode": "Activity/ Performance, Oral, Written",
-      "category": "Participation/ Student contribution, Project, Reflection",
+      "category": "Participation, Project, Reflection",
       "weight": "60% The team project will be evaluated based on individual contributions and overall performance.",
       "due_date": "Proposal 28/08/2025 2:00 pm 1st Teamwork Peer Evaluation 28/08/2025 5:00 pm Report 23/10/2025 2:00 pm Poster Presentation 28/10/2025 5:00 pm 2nd Teamwork Peer Evaluation 31/10/2025 5:00 pm",
       "other_conditions": "Peer assessment factor, Work integrated learning, Secure. See the conditions definitions",

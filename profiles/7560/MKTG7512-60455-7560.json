@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG7512-60455-7560",
-  "scraped_at": "2026-11-22T11:25:17.986292+00:00",
+  "scraped_at": "2026-11-29T11:24:14.911056+00:00",
   "course_code": "MKTG7512",
   "class_code": "60455",
   "semester_code": "7560",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Case study report",
       "weight": "40%",
       "due_date": "26/09/2025 3:00 pm"
@@ -121,7 +121,7 @@
       "id": "assessment-detail-1",
       "title": "Case study report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "26/09/2025 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

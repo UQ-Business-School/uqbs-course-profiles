@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ADVT7512-60100-7560",
-  "scraped_at": "2026-11-22T11:04:54.390006+00:00",
+  "scraped_at": "2026-11-29T11:04:43.815912+00:00",
   "course_code": "ADVT7512",
   "class_code": "60100",
   "semester_code": "7560",
@@ -56,7 +56,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Essay/ Critique, Reflection",
+      "category": "Written assessment, Essay/ Critique, Reflection",
       "title": "Assessment 1: Case Study Analysis and Impact Report",
       "weight": "30%",
       "due_date": "27/08/2025 2:00 pm"
@@ -96,7 +96,7 @@
       "id": "assessment-detail-0",
       "title": "Assessment 1: Case Study Analysis and Impact Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Essay/ Critique, Reflection",
+      "category": "Written assessment, Essay/ Critique, Reflection",
       "weight": "30%",
       "due_date": "27/08/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",

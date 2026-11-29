@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN3212-60076-7660",
-  "scraped_at": "2026-11-22T11:07:56.141761+00:00",
+  "scraped_at": "2026-11-29T11:07:24.192555+00:00",
   "course_code": "BSAN3212",
   "class_code": "60076",
   "semester_code": "7660",
@@ -66,7 +66,7 @@
       "due_date": "21/08/2026 4:00 pm"
     },
     {
-      "category": "Computer Code, Paper/ Report/ Annotation, Notebook/ Logbook",
+      "category": "Computer Code, Written assessment, Notebook/ Logbook",
       "title": "Deep Learning Coding Project Journal (A2)",
       "weight": "50%",
       "due_date": "9/10/2026 4:00 pm"
@@ -100,7 +100,7 @@
       "id": "assessment-detail-1",
       "title": "Deep Learning Coding Project Journal (A2)",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Computer Code, Paper/ Report/ Annotation, Notebook/ Logbook",
+      "category": "Computer Code, Written assessment, Notebook/ Logbook",
       "weight": "50%",
       "due_date": "9/10/2026 4:00 pm",
       "task_description": "As you complete the in-class deep learning projects, you are asked to produce a coding project journal that details your experience completing these projects. More details about the format, style, etc. will be discussed in class and provided on Blackboard. Read full task description Hide full task description",

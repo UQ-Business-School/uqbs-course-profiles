@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG3501-60298-7460",
-  "scraped_at": "2026-11-22T11:24:20.509834+00:00",
+  "scraped_at": "2026-11-29T11:23:16.874495+00:00",
   "course_code": "MKTG3501",
   "class_code": "60298",
   "semester_code": "7460",
@@ -67,7 +67,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Theoretical & Practical Review",
       "weight": "30% Individual",
       "due_date": "11/09/2024 2:00 pm; Week 8"
@@ -93,7 +93,7 @@
       "id": "assessment-detail-0",
       "title": "Theoretical & Practical Review",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30% Individual",
       "due_date": "11/09/2024 2:00 pm Week 8",
       "learning_outcomes_assessed": "L01, L02, L03",

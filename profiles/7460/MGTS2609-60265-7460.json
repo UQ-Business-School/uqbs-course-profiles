@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS2609-60265-7460",
-  "scraped_at": "2026-11-22T11:20:02.641198+00:00",
+  "scraped_at": "2026-11-29T11:19:02.201177+00:00",
   "course_code": "MGTS2609",
   "class_code": "60265",
   "semester_code": "7460",
@@ -61,7 +61,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Case Study Analysis",
       "weight": "40%",
       "due_date": "4 submissions for marking 12/08/2024 - 14/10/2024",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Employability Skills & The Future of Work",
       "weight": "15%",
       "due_date": "2/10/2024 2:00 pm"
@@ -87,7 +87,7 @@
       "id": "assessment-detail-0",
       "title": "Case Study Analysis",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "40%",
       "due_date": "4 submissions for marking 12/08/2024 - 14/10/2024",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -105,7 +105,7 @@
       "id": "assessment-detail-1",
       "title": "Employability Skills & The Future of Work",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "15%",
       "due_date": "2/10/2024 2:00 pm",
       "learning_outcomes_assessed": "L01, L02",

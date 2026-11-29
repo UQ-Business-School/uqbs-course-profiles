@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT1101-60373-7660",
-  "scraped_at": "2026-11-22T11:01:32.928118+00:00",
+  "scraped_at": "2026-11-29T11:01:28.631038+00:00",
   "course_code": "ACCT1101",
   "class_code": "60373",
   "semester_code": "7660",
@@ -62,7 +62,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Inspera Case Study Part 1",
       "weight": "20%",
       "due_date": "Week 5, Fri 3:00 pm",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Inspera Case Study Part 2",
       "weight": "30%",
       "due_date": "Week 9, Fri 3:00 pm",
@@ -95,7 +95,7 @@
       "id": "assessment-detail-0",
       "title": "Inspera Case Study Part 1",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "20%",
       "due_date": "Week 5, Fri 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",
@@ -112,7 +112,7 @@
       "id": "assessment-detail-1",
       "title": "Inspera Case Study Part 2",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "30%",
       "due_date": "Week 9, Fri 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

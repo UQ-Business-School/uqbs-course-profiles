@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2021-20884-7520",
-  "scraped_at": "2026-11-22T11:09:45.293961+00:00",
+  "scraped_at": "2026-11-29T11:09:10.925158+00:00",
   "course_code": "ECON2021",
   "class_code": "20884",
   "semester_code": "7520",
@@ -77,7 +77,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "title": "Problem Set 1",
       "weight": "10%",
       "due_date": "17/03/2025 - 31/03/2025; Due 5pm Friday",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "title": "Problem Set 2",
       "weight": "10%",
       "due_date": "28/04/2025 - 9/05/2025; Due 5pm Friday",
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Problem Set 3",
       "weight": "10%",
       "due_date": "12/05/2025 - 30/05/2025; Due 5pm Friday",
@@ -139,7 +139,7 @@
       "id": "assessment-detail-0",
       "title": "Problem Set 1",
       "mode": "Written",
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "weight": "10%",
       "due_date": "17/03/2025 - 31/03/2025 Due 5pm Friday",
       "learning_outcomes_assessed": "L01",
@@ -156,7 +156,7 @@
       "id": "assessment-detail-1",
       "title": "Problem Set 2",
       "mode": "Written",
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "weight": "10%",
       "due_date": "28/04/2025 - 9/05/2025 Due 5pm Friday",
       "learning_outcomes_assessed": "L01",
@@ -173,7 +173,7 @@
       "id": "assessment-detail-2",
       "title": "Problem Set 3",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "10%",
       "due_date": "12/05/2025 - 30/05/2025 Due 5pm Friday",
       "learning_outcomes_assessed": "L01",

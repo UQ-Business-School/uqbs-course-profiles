@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/DECO1100-21241-7620",
-  "scraped_at": "2026-11-22T11:09:09.068479+00:00",
+  "scraped_at": "2026-11-29T11:08:36.941594+00:00",
   "course_code": "DECO1100",
   "class_code": "21241",
   "semester_code": "7620",
@@ -72,7 +72,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "title": "Research for design report",
       "weight": "25%",
       "due_date": "24/03/2026 2:00 pm; Following the written report submission on Tuesday 24 March, there will be an oral discussion of the content in part of Studio 2 in Week 5 (Thursday, 26 March).",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "title": "Ideation Portfolio",
       "weight": "10%",
       "due_date": "28/04/2026 2:00 pm",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "category": "Notebook/ Logbook, Participation/ Student contribution, Reflection",
+      "category": "Notebook/ Logbook, Participation, Reflection",
       "title": "Reflective Design Workbook",
       "weight": "30%",
       "due_date": "29/05/2026 2:00 pm",
@@ -116,7 +116,7 @@
       "id": "assessment-detail-0",
       "title": "Research for design report",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "weight": "25%",
       "due_date": "24/03/2026 2:00 pm Following the written report submission on Tuesday 24 March, there will be an oral discussion of the content in part of Studio 2 in Week 5 (Thursday, 26 March).",
       "other_conditions": "Secure. See the conditions definitions",
@@ -135,7 +135,7 @@
       "id": "assessment-detail-1",
       "title": "Ideation Portfolio",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "weight": "10%",
       "due_date": "28/04/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L03, L04, L06",
@@ -170,7 +170,7 @@
       "id": "assessment-detail-3",
       "title": "Reflective Design Workbook",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Notebook/ Logbook, Participation/ Student contribution, Reflection",
+      "category": "Notebook/ Logbook, Participation, Reflection",
       "weight": "30%",
       "due_date": "29/05/2026 2:00 pm",
       "other_conditions": "Secure. See the conditions definitions",

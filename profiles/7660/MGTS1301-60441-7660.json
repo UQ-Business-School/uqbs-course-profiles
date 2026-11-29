@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS1301-60441-7660",
-  "scraped_at": "2026-11-22T11:19:29.052270+00:00",
+  "scraped_at": "2026-11-29T11:18:31.720777+00:00",
   "course_code": "MGTS1301",
   "class_code": "60441",
   "semester_code": "7660",
@@ -58,13 +58,13 @@
       "due_date": "10/09/2026 1:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Structured Analysis of Simulation Experience",
       "weight": "30%",
       "due_date": "24/09/2026 1:00 pm"
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Team-based tutorial assessment",
       "weight": "20% Best 3 of 5",
       "due_date": "Week 4 - Week 12; During Class:; Week 4; Week 7; Week 9; Week 11; Week 12",
@@ -102,7 +102,7 @@
       "id": "assessment-detail-1",
       "title": "Structured Analysis of Simulation Experience",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "24/09/2026 1:00 pm",
       "task_description": "This assignment requires you to critically analyse your individual and team experiences in the Everest Simulation by applying an evidence-based management approach. You will need to undertake two (2) different types of tasks in preparation for writing your analysis: an experiential learning task and a research task. Each task is described below followed by a detailed outline of the requirements for writing your assignment. (a) Experiential Learning Task You are required to participate in the Everest Simulation game and record your experiences in the Everest Simulation Log. (Note: The Log will be provided when you participate in the simulation at your tutorial session). Read over your Everest Simulation Log and identify the problems or issues that arose in your simulation experience which involve Ethics and Planning or Controlling. (Note: This is a brainstorming stage. The aim is to identify as many problems or issues as possible that might be relevant to your personal experience before narrowing them down.) Compare the different problems/issues that you have identified. Choose ONE (1) problem/issue which involves Ethics and ONE (1) problem/issue which involves Planning or Controlling. Given that these two problems/issues will be the focus of your assignment, you should try to choose problems/issues that you find most relevant, interesting or meaningful to your simulation experience. (b) Research Task Search within scholarly management journals for articles that relate to the two problems/issues you have chosen as the focus of your assignment. Find TWO (2) articles for EACH of your problems/issues. That is, you need to find two research articles on the topic of Ethics and two articles on the topic of Planning or Controlling (four articles in total). Your articles must be published in one of the journals on the ABDC List. This list represents high quality, peer reviewed scholarly journals, and we use these journals because they publish the best available scientific evidence. The following approach might help you to think about which articles are good choices for your assignment. What question is the author(s) trying to answer in their research and how does it relate to the problem/issue I’m interested in? What did the author(s) find? How do their findings provide evidence that is interesting and relevant to my simulation experience? What evidence does the article offer for solving the problem/issue I identified? Read full task description Hide full task description",
@@ -115,7 +115,7 @@
       "id": "assessment-detail-2",
       "title": "Team-based tutorial assessment",
       "mode": "Activity/ Performance, Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "20% Best 3 of 5",
       "due_date": "Week 4 - Week 12 During Class: Week 4 Week 7 Week 9 Week 11 Week 12",
       "other_conditions": "Time limited, Peer assessment factor, Secure. See the conditions definitions",

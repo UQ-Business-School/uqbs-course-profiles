@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7202-60198-7460",
-  "scraped_at": "2026-11-22T11:05:56.766920+00:00",
+  "scraped_at": "2026-11-29T11:05:40.674192+00:00",
   "course_code": "BISM7202",
   "class_code": "60198",
   "semester_code": "7460",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Project, Reflection",
+      "category": "Written assessment, Project, Reflection",
       "title": "MS Excel Assignment and Reflective Essay",
       "weight": "35%",
       "due_date": "21/10/2024 5:00 pm"
@@ -111,7 +111,7 @@
       "id": "assessment-detail-1",
       "title": "MS Excel Assignment and Reflective Essay",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Project, Reflection",
+      "category": "Written assessment, Project, Reflection",
       "weight": "35%",
       "due_date": "21/10/2024 5:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",

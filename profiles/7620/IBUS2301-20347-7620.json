@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/IBUS2301-20347-7620",
-  "scraped_at": "2026-11-22T11:17:46.898946+00:00",
+  "scraped_at": "2026-11-29T11:16:51.472676+00:00",
   "course_code": "IBUS2301",
   "class_code": "20347",
   "semester_code": "7620",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Case Study (Special Topics)",
       "weight": "15%",
       "due_date": "Week 10 Wed - Week 13 Wed; This assessment will run during 4 teaching weeks (W10, W11, W12, W13).",
@@ -141,7 +141,7 @@
       "id": "assessment-detail-2",
       "title": "Case Study (Special Topics)",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "15%",
       "due_date": "Week 10 Wed - Week 13 Wed This assessment will run during 4 teaching weeks (W10, W11, W12, W13).",
       "other_conditions": "Peer assessed. See the conditions definitions",

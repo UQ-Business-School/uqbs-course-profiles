@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR7021-60484-7660",
-  "scraped_at": "2026-11-22T11:29:36.757579+00:00",
+  "scraped_at": "2026-11-29T11:28:36.153383+00:00",
   "course_code": "TOUR7021",
   "class_code": "60484",
   "semester_code": "7660",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Service Experience Report",
       "weight": "40%",
       "due_date": "23/10/2026 2:00 pm"
@@ -112,7 +112,7 @@
       "id": "assessment-detail-1",
       "title": "Service Experience Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "23/10/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

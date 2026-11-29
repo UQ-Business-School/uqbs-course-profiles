@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ADVT7512-20301-7620",
-  "scraped_at": "2026-11-22T11:04:55.752853+00:00",
+  "scraped_at": "2026-11-29T11:04:45.203299+00:00",
   "course_code": "ADVT7512",
   "class_code": "20301",
   "semester_code": "7620",
@@ -58,13 +58,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Assessment 1: Campaign Critique/ Impact Report (Individual)",
       "weight": "30%",
       "due_date": "31/03/2026 12:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Portfolio, Reflection",
+      "category": "Written assessment, Progressive assessment, Reflection",
       "title": "Assessment 2: Measurement Micro-Credentials + Critical Reflection (Individual)",
       "weight": "20%",
       "due_date": "28/04/2026 12:00 pm; All students are required to attend this seminar to pass the invigilated component of the assessment.",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Notebook/ Logbook, Project",
+      "category": "Written assessment, Notebook/ Logbook, Project",
       "title": "Assessment 3 (Part A): AI-Assisted Integrated Media Plan (Group)",
       "weight": "30%",
       "due_date": "12/05/2026 12:00 pm; Following submission of your Media Plan, you will receive targeted feedback from the teaching team to help you strengthen and refine your team's Pitch (Part B) to the client.",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "category": "Presentation, Portfolio",
+      "category": "Presentation, Progressive assessment",
       "title": "Assessment 3 (Part B) Team Pitch - AI Assisted Integrated Media Plan (Group)",
       "weight": "20%",
       "due_date": "Week 13 Mon - Week 13 Fri; Due to large cohort logistics, pitches will run both during designated seminar block and across Week 13. A live signup sheet and running order will be posted on Blackboard from Week 11. Teams must be present for their scheduled slot; late arrivals may forfeit the pitch unless special consideration applies.",
@@ -98,7 +98,7 @@
       "id": "assessment-detail-0",
       "title": "Assessment 1: Campaign Critique/ Impact Report (Individual)",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "31/03/2026 12:00 pm",
       "learning_outcomes_assessed": "L01, L02",
@@ -112,7 +112,7 @@
       "id": "assessment-detail-1",
       "title": "Assessment 2: Measurement Micro-Credentials + Critical Reflection (Individual)",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Portfolio, Reflection",
+      "category": "Written assessment, Progressive assessment, Reflection",
       "weight": "20%",
       "due_date": "28/04/2026 12:00 pm All students are required to attend this seminar to pass the invigilated component of the assessment.",
       "other_conditions": "Secure. See the conditions definitions",
@@ -129,7 +129,7 @@
       "id": "assessment-detail-2",
       "title": "Assessment 3 (Part A): AI-Assisted Integrated Media Plan (Group)",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Notebook/ Logbook, Project",
+      "category": "Written assessment, Notebook/ Logbook, Project",
       "weight": "30%",
       "due_date": "12/05/2026 12:00 pm Following submission of your Media Plan, you will receive targeted feedback from the teaching team to help you strengthen and refine your team's Pitch (Part B) to the client.",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -147,7 +147,7 @@
       "id": "assessment-detail-3",
       "title": "Assessment 3 (Part B) Team Pitch - AI Assisted Integrated Media Plan (Group)",
       "mode": "Oral",
-      "category": "Presentation, Portfolio",
+      "category": "Presentation, Progressive assessment",
       "weight": "20%",
       "due_date": "Week 13 Mon - Week 13 Fri Due to large cohort logistics, pitches will run both during designated seminar block and across Week 13. A live signup sheet and running order will be posted on Blackboard from Week 11. Teams must be present for their scheduled slot; late arrivals may forfeit the pitch unless special consideration applies.",
       "other_conditions": "Time limited, Peer assessed, Work integrated learning, Secure. See the conditions definitions",

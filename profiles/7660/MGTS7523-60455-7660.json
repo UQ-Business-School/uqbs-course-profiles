@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7523-60455-7660",
-  "scraped_at": "2026-11-22T11:21:33.400855+00:00",
+  "scraped_at": "2026-11-29T11:20:30.476798+00:00",
   "course_code": "MGTS7523",
   "class_code": "60455",
   "semester_code": "7660",
@@ -60,7 +60,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Systems thinking report proposal",
       "weight": "10%",
       "due_date": "21/08/2026 5:00 pm",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Systems Thinking Presentation",
       "weight": "30%",
       "due_date": "16/09/2026 2:00 pm; The presentations will occur in-class during the seminar period for this subject.; Technical reports are to be submitted prior to the presentation via Blackboard",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "title": "System Dynamics Modelling Assignment",
       "weight": "30%",
       "due_date": "30/10/2026 5:00 pm"
@@ -100,7 +100,7 @@
       "id": "assessment-detail-0",
       "title": "Systems thinking report proposal",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "10%",
       "due_date": "21/08/2026 5:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -117,7 +117,7 @@
       "id": "assessment-detail-1",
       "title": "Systems Thinking Presentation",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "30%",
       "due_date": "16/09/2026 2:00 pm The presentations will occur in-class during the seminar period for this subject. Technical reports are to be submitted prior to the presentation via Blackboard",
       "other_conditions": "Time limited, Peer assessed. See the conditions definitions",
@@ -154,7 +154,7 @@
       "id": "assessment-detail-3",
       "title": "System Dynamics Modelling Assignment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "weight": "30%",
       "due_date": "30/10/2026 5:00 pm",
       "task_description": "Your task is to use the instructions provided in the assignment sheet to build system dynamic models (in STELLA Architect software) to answer associated questions. Students will also be required to use an existing system dynamics model to develop a strategy for addressing a problem highlighted by this existing model. The assignment sheet will be made available on the course Blackboard site. Answers to these questions are to be provided as a written document (word or pdf). In order to obtain a passing grade in this course, all assessment items must be genuinely attempted and submitted. Read full task description Hide full task description",

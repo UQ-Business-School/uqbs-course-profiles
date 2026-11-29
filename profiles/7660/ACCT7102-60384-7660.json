@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT7102-60384-7660",
-  "scraped_at": "2026-11-22T11:03:19.849941+00:00",
+  "scraped_at": "2026-11-29T11:03:09.854478+00:00",
   "course_code": "ACCT7102",
   "class_code": "60384",
   "semester_code": "7660",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Individual Case Study Assignment",
       "weight": "25%",
       "due_date": "7/10/2026 2:00 pm",
@@ -120,7 +120,7 @@
       "id": "assessment-detail-1",
       "title": "Individual Case Study Assignment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "7/10/2026 2:00 pm",
       "learning_outcomes_assessed": "L04, L05",

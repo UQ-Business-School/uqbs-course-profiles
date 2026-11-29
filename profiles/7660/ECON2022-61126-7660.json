@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2022-61126-7660",
-  "scraped_at": "2026-11-22T11:09:50.863832+00:00",
+  "scraped_at": "2026-11-29T11:09:16.387777+00:00",
   "course_code": "ECON2022",
   "class_code": "61126",
   "semester_code": "7660",
@@ -88,7 +88,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "title": "Problem Set",
       "weight": "15% (best 2 out of 3 comprise 30%)",
       "due_date": "Problem Set 1 18/08/2026 - 28/08/2026; Problem Set 2 24/08/2026 - 9/10/2026; Problem Set 3 13/10/2026 - 23/10/2026; Due 5pm Friday",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "category": "Participation/ Student contribution, Practical/ Demonstration, Presentation",
+      "category": "Participation, Practical/ Demonstration, Presentation",
       "title": "In class Team Presentations",
       "weight": "20% 2*10%",
       "due_date": "Allocated workshop. In the first 3 weeks voluntary participation is encouraged.",
@@ -133,7 +133,7 @@
       "id": "assessment-detail-0",
       "title": "Problem Set",
       "mode": "Written",
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "weight": "15% (best 2 out of 3 comprise 30%)",
       "due_date": "Problem Set 1 18/08/2026 - 28/08/2026 Problem Set 2 24/08/2026 - 9/10/2026 Problem Set 3 13/10/2026 - 23/10/2026 Due 5pm Friday",
       "learning_outcomes_assessed": "L01, L02, L03",
@@ -168,7 +168,7 @@
       "id": "assessment-detail-2",
       "title": "In class Team Presentations",
       "mode": "Oral",
-      "category": "Participation/ Student contribution, Practical/ Demonstration, Presentation",
+      "category": "Participation, Practical/ Demonstration, Presentation",
       "weight": "20% 2*10%",
       "due_date": "Allocated workshop. In the first 3 weeks voluntary participation is encouraged.",
       "other_conditions": "Secure. See the conditions definitions",

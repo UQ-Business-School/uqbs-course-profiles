@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3430-21305-7620",
-  "scraped_at": "2026-11-22T11:11:05.998232+00:00",
+  "scraped_at": "2026-11-29T11:10:29.006261+00:00",
   "course_code": "ECON3430",
   "class_code": "21305",
   "semester_code": "7620",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Problem Set",
       "weight": "25%",
       "due_date": "5/05/2026 1:00 pm"
@@ -125,7 +125,7 @@
       "id": "assessment-detail-1",
       "title": "Problem Set",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "25%",
       "due_date": "5/05/2026 1:00 pm",
       "learning_outcomes_assessed": "L01, L03, L04",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM7107-61913-7660",
-  "scraped_at": "2026-11-22T11:15:35.104358+00:00",
+  "scraped_at": "2026-11-29T11:14:44.161326+00:00",
   "course_code": "FINM7107",
   "class_code": "61913",
   "semester_code": "7660",
@@ -88,7 +88,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A3: Written Case Study Analysis",
       "weight": "40%",
       "due_date": "25/11/2026 4:00 pm"
@@ -136,7 +136,7 @@
       "id": "assessment-detail-2",
       "title": "A3: Written Case Study Analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "25/11/2026 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",

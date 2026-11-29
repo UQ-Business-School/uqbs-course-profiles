@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/EVNT7051-60400-7560",
-  "scraped_at": "2026-11-22T11:12:56.633019+00:00",
+  "scraped_at": "2026-11-29T11:12:16.262170+00:00",
   "course_code": "EVNT7051",
   "class_code": "60400",
   "semester_code": "7560",
@@ -64,7 +64,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Presentation, Role play/ Simulation",
+      "category": "Presentation, Simulation",
       "title": "Team Pitch and Professional Consultation",
       "weight": "30% Team",
       "due_date": "Week 5, Mon; During your tutorial class",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Event Manual",
       "weight": "25% Team",
       "due_date": "12/09/2025 4:00 pm",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Reflection, Role play/ Simulation",
+      "category": "Essay/ Critique, Reflection, Simulation",
       "title": "Event reflection and job interview",
       "weight": "45% Individual",
       "due_date": "Reflection 17/10/2025 4:00 pm; Mock Interview Week 12, Mon; The reflection should be submitted to blackboard on the Friday of Week 11. The Job interview will take place on Monday of week 12."
@@ -94,7 +94,7 @@
       "id": "assessment-detail-0",
       "title": "Team Pitch and Professional Consultation",
       "mode": "Oral",
-      "category": "Presentation, Role play/ Simulation",
+      "category": "Presentation, Simulation",
       "weight": "30% Team",
       "due_date": "Week 5, Mon During your tutorial class",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -113,7 +113,7 @@
       "id": "assessment-detail-1",
       "title": "Event Manual",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25% Team",
       "due_date": "12/09/2025 4:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -131,7 +131,7 @@
       "id": "assessment-detail-2",
       "title": "Event reflection and job interview",
       "mode": "Activity/ Performance, Written",
-      "category": "Essay/ Critique, Reflection, Role play/ Simulation",
+      "category": "Essay/ Critique, Reflection, Simulation",
       "weight": "45% Individual",
       "due_date": "Reflection 17/10/2025 4:00 pm Mock Interview Week 12, Mon The reflection should be submitted to blackboard on the Friday of Week 11. The Job interview will take place on Monday of week 12.",
       "learning_outcomes_assessed": "L05",

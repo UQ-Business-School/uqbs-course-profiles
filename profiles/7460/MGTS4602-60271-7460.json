@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS4602-60271-7460",
-  "scraped_at": "2026-11-22T11:20:53.520438+00:00",
+  "scraped_at": "2026-11-29T11:19:52.077527+00:00",
   "course_code": "MGTS4602",
   "class_code": "60271",
   "semester_code": "7460",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Assessment 2: Four frames individual report",
       "weight": "40%",
       "due_date": "3/10/2024 9:00 am"
@@ -107,7 +107,7 @@
       "id": "assessment-detail-1",
       "title": "Assessment 2: Four frames individual report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "3/10/2024 9:00 am",
       "learning_outcomes_assessed": "L01, L03",

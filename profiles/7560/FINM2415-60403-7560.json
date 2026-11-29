@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM2415-60403-7560",
-  "scraped_at": "2026-11-22T11:13:33.950380+00:00",
+  "scraped_at": "2026-11-29T11:12:49.027140+00:00",
   "course_code": "FINM2415",
   "class_code": "60403",
   "semester_code": "7560",
@@ -100,7 +100,7 @@
       ]
     },
     {
-      "category": "Computer Code, Paper/ Report/ Annotation, Project",
+      "category": "Computer Code, Written assessment, Project",
       "title": "Group Assignment",
       "weight": "25%",
       "due_date": "8/10/2025 8:30 am",
@@ -143,7 +143,7 @@
       "id": "assessment-detail-1",
       "title": "Group Assignment",
       "mode": "Written",
-      "category": "Computer Code, Paper/ Report/ Annotation, Project",
+      "category": "Computer Code, Written assessment, Project",
       "weight": "25%",
       "due_date": "8/10/2025 8:30 am",
       "other_conditions": "Peer assessed, Peer assessment factor. See the conditions definitions",

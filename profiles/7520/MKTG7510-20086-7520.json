@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG7510-20086-7520",
-  "scraped_at": "2026-11-22T11:25:12.133230+00:00",
+  "scraped_at": "2026-11-29T11:24:09.419980+00:00",
   "course_code": "MKTG7510",
   "class_code": "20086",
   "semester_code": "7520",
@@ -66,13 +66,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Survey Design",
       "weight": "25%",
       "due_date": "28/03/2025 3:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Market Research Report",
       "weight": "35%",
       "due_date": "23/05/2025 3:00 pm"
@@ -93,7 +93,7 @@
       "id": "assessment-detail-0",
       "title": "Survey Design",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "28/03/2025 3:00 pm",
       "task_description": "The purpose of this written report is to generate consulting advice about how a brand can achieve the management objective of developing or maintaining consumer loyalty with marketing communications targeted at consumers attitudes, feelings and perceptions about the brand. Word Count: 2,000 Part 1 is a formative exercise in which you will introduce your context and design a survey that investigates the drivers of loyalty in a specific market. Part 2 is the final research project. After making any needed changes to your survey, you will now use it to collect data, run statistical analysis and provide strategic business recommendations (e.g., product design, communications strategy to maximise consumer loyalty). Details to be advised in class. Tables/figures, in text references and the reference list are not included in the word count. AI Statement: This task has been designed to be challenging, authentic and complex. Whilst students may use AI technologies, successful completion of assessment in this course will require students to critically engage in specific contexts and tasks for which artificial intelligence will provide only limited support and guidance. A failure to reference generative AI use may constitute student misconduct under the Student Code of Conduct. To pass this assessment, students will be required to demonstrate detailed comprehension of their written submission independent of AI tools. Read full task description Hide full task description",
@@ -106,7 +106,7 @@
       "id": "assessment-detail-1",
       "title": "Market Research Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "35%",
       "due_date": "23/05/2025 3:00 pm",
       "task_description": "The purpose of this project is to generate consulting advice about how a brand can achieve the management objective of developing or maintaining consumer loyalty with marketing communications targeted at consumers attitudes, feelings and perceptions about the brand. Word Count: 3,000 Part 1 is a formative exercise in which you will introduce your context and design a survey that investigates the drivers of loyalty in a specific market. Part 2 is the final research project. After making any needed changes to your survey, you will now use it to collect data, run statistical analysis and provide strategic business recommendations (e.g., product design, communications strategy to maximise consumer loyalty). Details of the research report are to be discussed in class. Tables/figures, in text references and the reference list are not included in the word count. AI statement: This task has been designed to be challenging, authentic and complex. Whilst students may use AI technologies, successful completion of assessment in this course will require students to critically engage in specific contexts and tasks for which artificial intelligence will provide only limited support and guidance. A failure to reference generative AI use may constitute student misconduct under the Student Code of Conduct. To pass this assessment, students will be required to demonstrate detailed comprehension of their written submission independent of AI tools. Read full task description Hide full task description",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/EIBS7311-60396-7560",
-  "scraped_at": "2026-11-22T11:12:32.699957+00:00",
+  "scraped_at": "2026-11-29T11:11:53.259728+00:00",
   "course_code": "EIBS7311",
   "class_code": "60396",
   "semester_code": "7560",
@@ -61,7 +61,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Assignment 1 – Humble Discovery - Big and Thick Data (Presentation)- (30%)",
       "weight": "30%",
       "due_date": "11/09/2025 8:00 am",
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Assignment 3 - Final Business Model Report (40%)",
       "weight": "40%",
       "due_date": "10/11/2025 2:00 pm",
@@ -94,7 +94,7 @@
       "id": "assessment-detail-0",
       "title": "Assignment 1 – Humble Discovery - Big and Thick Data (Presentation)- (30%)",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "30%",
       "due_date": "11/09/2025 8:00 am",
       "other_conditions": "Peer assessed, Longitudinal. See the conditions definitions",
@@ -131,7 +131,7 @@
       "id": "assessment-detail-2",
       "title": "Assignment 3 - Final Business Model Report (40%)",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "40%",
       "due_date": "10/11/2025 2:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

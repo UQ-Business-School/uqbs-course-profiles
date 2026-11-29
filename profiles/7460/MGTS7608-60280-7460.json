@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7608-60280-7460",
-  "scraped_at": "2026-11-22T11:22:03.084891+00:00",
+  "scraped_at": "2026-11-29T11:21:00.991947+00:00",
   "course_code": "MGTS7608",
   "class_code": "60280",
   "semester_code": "7460",
@@ -63,7 +63,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Presentation, Tutorial/ Problem Set",
+      "category": "Presentation, Problem set",
       "title": "Team Presentations",
       "weight": "30%",
       "due_date": "19/08/2024 - 23/08/2024; 26/08/2024 - 30/08/2024; 2/09/2024 - 6/09/2024; 9/09/2024 - 13/09/2024; 30/09/2024 - 4/10/2024; 14/10/2024 - 18/10/2024",
@@ -95,7 +95,7 @@
       "id": "assessment-detail-0",
       "title": "Team Presentations",
       "mode": "Oral, Written",
-      "category": "Presentation, Tutorial/ Problem Set",
+      "category": "Presentation, Problem set",
       "weight": "30%",
       "due_date": "19/08/2024 - 23/08/2024 26/08/2024 - 30/08/2024 2/09/2024 - 6/09/2024 9/09/2024 - 13/09/2024 30/09/2024 - 4/10/2024 14/10/2024 - 18/10/2024",
       "other_conditions": "Peer assessed. See the conditions definitions",

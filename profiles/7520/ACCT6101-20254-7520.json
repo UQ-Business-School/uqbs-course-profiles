@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT6101-20254-7520",
-  "scraped_at": "2026-11-22T11:02:58.697117+00:00",
+  "scraped_at": "2026-11-29T11:02:49.641577+00:00",
   "course_code": "ACCT6101",
   "class_code": "20254",
   "semester_code": "7520",
@@ -58,25 +58,25 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Tutorial/ Problem Set",
+      "category": "Written assessment, Problem set",
       "title": "Practical Exercises and Article Reviews",
       "weight": "20%",
       "due_date": "Week 2 Wed - Week 13 Wed; Due dates will be allocated in class."
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Preliminary Research Proposal - Part A",
       "weight": "10%",
       "due_date": "8/05/2025 3:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Preliminary Research Proposal - Part B",
       "weight": "25%",
       "due_date": "22/05/2025 3:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Final Assignment",
       "weight": "45%",
       "due_date": "19/06/2025 2:00 pm",
@@ -90,7 +90,7 @@
       "id": "assessment-detail-0",
       "title": "Practical Exercises and Article Reviews",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Tutorial/ Problem Set",
+      "category": "Written assessment, Problem set",
       "weight": "20%",
       "due_date": "Week 2 Wed - Week 13 Wed Due dates will be allocated in class.",
       "learning_outcomes_assessed": "L01, L02, L03, L04",
@@ -104,7 +104,7 @@
       "id": "assessment-detail-1",
       "title": "Preliminary Research Proposal - Part A",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "10%",
       "due_date": "8/05/2025 3:00 pm",
       "learning_outcomes_assessed": "L02, L04",
@@ -118,7 +118,7 @@
       "id": "assessment-detail-2",
       "title": "Preliminary Research Proposal - Part B",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "22/05/2025 3:00 pm",
       "learning_outcomes_assessed": "L02, L04",
@@ -132,7 +132,7 @@
       "id": "assessment-detail-3",
       "title": "Final Assignment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "45%",
       "due_date": "19/06/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",

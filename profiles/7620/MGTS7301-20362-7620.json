@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7301-20362-7620",
-  "scraped_at": "2026-11-22T11:21:06.224910+00:00",
+  "scraped_at": "2026-11-29T11:20:04.158085+00:00",
   "course_code": "MGTS7301",
   "class_code": "20362",
   "semester_code": "7620",
@@ -68,7 +68,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration, Role play/ Simulation, Tutorial/ Problem Set",
+      "category": "Written assessment, Practical/ Demonstration, Simulation, Problem set",
       "title": "Boardroom Roleplay",
       "weight": "40%",
       "due_date": "Site Visit Template - 5:00pm - 2/04/2026; Boardroom Roleplay 1; Boardroom Roleplay 2; Boardroom Roleplay 3; Boardroom Roleplay's in-person during allocated tutorials.",
@@ -109,7 +109,7 @@
       "id": "assessment-detail-1",
       "title": "Boardroom Roleplay",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration, Role play/ Simulation, Tutorial/ Problem Set",
+      "category": "Written assessment, Practical/ Demonstration, Simulation, Problem set",
       "weight": "40%",
       "due_date": "Site Visit Template - 5:00pm - 2/04/2026 Boardroom Roleplay 1 Boardroom Roleplay 2 Boardroom Roleplay 3 Boardroom Roleplay's in-person during allocated tutorials.",
       "other_conditions": "Peer assessed, Longitudinal, Secure. See the conditions definitions",

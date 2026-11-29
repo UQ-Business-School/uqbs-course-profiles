@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/RBUS4411-60287-7660",
-  "scraped_at": "2026-11-22T11:26:06.021141+00:00",
+  "scraped_at": "2026-11-29T11:25:02.903501+00:00",
   "course_code": "RBUS4411",
   "class_code": "60287",
   "semester_code": "7660",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Written critique of industry research",
       "weight": "15%",
       "due_date": "23/09/2026 5:00 pm",
@@ -150,7 +150,7 @@
       "id": "assessment-detail-2",
       "title": "Written critique of industry research",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "15%",
       "due_date": "23/09/2026 5:00 pm",
       "learning_outcomes_assessed": "L01, L03",

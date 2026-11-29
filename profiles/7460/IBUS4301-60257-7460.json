@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/IBUS4301-60257-7460",
-  "scraped_at": "2026-11-22T11:18:09.269503+00:00",
+  "scraped_at": "2026-11-29T11:17:12.746185+00:00",
   "course_code": "IBUS4301",
   "class_code": "60257",
   "semester_code": "7460",
@@ -73,13 +73,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Thesis",
+      "category": "Written assessment, Thesis",
       "title": "Research Proposal Development",
       "weight": "50%",
       "due_date": "4/11/2024 4:00 pm"
     },
     {
-      "category": "Essay/ Critique, Participation/ Student contribution, Presentation",
+      "category": "Essay/ Critique, Participation, Presentation",
       "title": "Discussion: Leadership, Moderation, Participation",
       "weight": "30%",
       "due_date": "Block 1: Week 2 - Week 3; Block 2: Week 4 - Week 5; Block 3: Week 6 - Week 7; Block 4: Week 8 - Week 9; Block 5: Week 10 - Week 11; Block 6: Week 12 - Week 13; Review due prior to discussion session of each Block",
@@ -101,7 +101,7 @@
       "id": "assessment-detail-0",
       "title": "Research Proposal Development",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Thesis",
+      "category": "Written assessment, Thesis",
       "weight": "50%",
       "due_date": "4/11/2024 4:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",
@@ -116,7 +116,7 @@
       "id": "assessment-detail-1",
       "title": "Discussion: Leadership, Moderation, Participation",
       "mode": "Oral, Written",
-      "category": "Essay/ Critique, Participation/ Student contribution, Presentation",
+      "category": "Essay/ Critique, Participation, Presentation",
       "weight": "30%",
       "due_date": "Block 1: Week 2 - Week 3 Block 2: Week 4 - Week 5 Block 3: Week 6 - Week 7 Block 4: Week 8 - Week 9 Block 5: Week 10 - Week 11 Block 6: Week 12 - Week 13 Review due prior to discussion session of each Block",
       "other_conditions": "Peer assessed, Longitudinal. See the conditions definitions",

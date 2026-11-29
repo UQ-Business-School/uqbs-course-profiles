@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT7804-62393-7660",
-  "scraped_at": "2026-11-22T11:04:06.530100+00:00",
+  "scraped_at": "2026-11-29T11:03:58.828778+00:00",
   "course_code": "ACCT7804",
   "class_code": "62393",
   "semester_code": "7660",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A2: Forecasting and Financial Analysis",
       "weight": "40%",
       "due_date": "Week 13, Thu 4:00 pm",
@@ -111,7 +111,7 @@
       "id": "assessment-detail-1",
       "title": "A2: Forecasting and Financial Analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "Week 13, Thu 4:00 pm",
       "learning_outcomes_assessed": "L03, L04",

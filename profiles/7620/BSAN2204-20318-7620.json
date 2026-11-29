@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN2204-20318-7620",
-  "scraped_at": "2026-11-22T11:07:33.381080+00:00",
+  "scraped_at": "2026-11-29T11:07:04.058643+00:00",
   "course_code": "BSAN2204",
   "class_code": "20318",
   "semester_code": "7620",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "title": "Predictive Analytics Report (A2)",
       "weight": "50%",
       "due_date": "22/05/2026 4:00 pm",
@@ -132,7 +132,7 @@
       "id": "assessment-detail-1",
       "title": "Predictive Analytics Report (A2)",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "weight": "50%",
       "due_date": "22/05/2026 4:00 pm",
       "learning_outcomes_assessed": "L03, L04, L05",

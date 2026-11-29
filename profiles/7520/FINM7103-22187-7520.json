@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM7103-22187-7520",
-  "scraped_at": "2026-11-22T11:15:17.218032+00:00",
+  "scraped_at": "2026-11-29T11:14:26.130117+00:00",
   "course_code": "FINM7103",
   "class_code": "22187",
   "semester_code": "7520",
@@ -58,13 +58,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A1: Short Answer Assignment",
       "weight": "40%",
       "due_date": "28/04/2025 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A2: Scenario Analysis",
       "weight": "40%",
       "due_date": "9/05/2025 5:00 pm",
@@ -88,7 +88,7 @@
       "id": "assessment-detail-0",
       "title": "A1: Short Answer Assignment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "28/04/2025 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",
@@ -102,7 +102,7 @@
       "id": "assessment-detail-1",
       "title": "A2: Scenario Analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "9/05/2025 5:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

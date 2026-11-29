@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/RBUS7888-22455-7520",
-  "scraped_at": "2026-11-22T11:26:55.024219+00:00",
+  "scraped_at": "2026-11-29T11:25:56.054477+00:00",
   "course_code": "RBUS7888",
   "class_code": "22455",
   "semester_code": "7520",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "A3: Project Execution and Final Report",
       "weight": "40%",
       "due_date": "30/05/2025 5:00 pm",
@@ -132,7 +132,7 @@
       "id": "assessment-detail-2",
       "title": "A3: Project Execution and Final Report",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "40%",
       "due_date": "30/05/2025 5:00 pm",
       "other_conditions": "Peer assessment factor, Work integrated learning. See the conditions definitions",

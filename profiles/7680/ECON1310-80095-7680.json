@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON1310-80095-7680",
-  "scraped_at": "2026-11-22T11:09:37.751621+00:00",
+  "scraped_at": "2026-11-29T11:09:04.136076+00:00",
   "course_code": "ECON1310",
   "class_code": "80095",
   "semester_code": "7680",
@@ -74,7 +74,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution",
+      "category": "Participation",
       "title": "In-Tutorial Assessment",
       "weight": "40% Best 6 out of 12.",
       "due_date": "During a student's signed on tutorial 7/12/2026 - 25/01/2027; At the end of each tutorial.",
@@ -99,7 +99,7 @@
       "id": "assessment-detail-0",
       "title": "In-Tutorial Assessment",
       "mode": "Written",
-      "category": "Participation/ Student contribution",
+      "category": "Participation",
       "weight": "40% Best 6 out of 12.",
       "due_date": "During a student's signed on tutorial 7/12/2026 - 25/01/2027 At the end of each tutorial.",
       "other_conditions": "Secure. See the conditions definitions",

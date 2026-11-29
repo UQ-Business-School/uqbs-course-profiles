@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/RBUS7888-60247-7660",
-  "scraped_at": "2026-11-22T11:26:59.476843+00:00",
+  "scraped_at": "2026-11-29T11:26:00.417203+00:00",
   "course_code": "RBUS7888",
   "class_code": "60247",
   "semester_code": "7660",
@@ -91,7 +91,7 @@
       "due_date": "9/10/2026 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "title": "A3: Project deliverables",
       "weight": "50%",
       "due_date": "A3.1 Client presentation (30%) - 19/10/2026 - 23/10/2026; A3.2 Final report (20%) - 5PM - 26/10/2026 - 30/10/2026; The exact day and time of the client presentation will be determined in negotiation with the industry partner.; Failure to present to the industry partner on the agreed date and time will be indicative of gross professional failure and will result in a mark of zero.",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "category": "Participation/ Student contribution, Project",
+      "category": "Participation, Project",
       "title": "A4: PM tools and practices",
       "weight": "10%",
       "due_date": "30/10/2026 5:00 pm; The version of the MS Teams workspace as it exists on the assessment due date will be used for marking.; No blackboard submission required.",
@@ -149,7 +149,7 @@
       "id": "assessment-detail-2",
       "title": "A3: Project deliverables",
       "mode": "Oral, Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "weight": "50%",
       "due_date": "A3.1 Client presentation (30%) - 19/10/2026 - 23/10/2026 A3.2 Final report (20%) - 5PM - 26/10/2026 - 30/10/2026 The exact day and time of the client presentation will be determined in negotiation with the industry partner. Failure to present to the industry partner on the agreed date and time will be indicative of gross professional failure and will result in a mark of zero.",
       "other_conditions": "Peer assessment factor, Work integrated learning, Secure. See the conditions definitions",
@@ -168,7 +168,7 @@
       "id": "assessment-detail-3",
       "title": "A4: PM tools and practices",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Participation/ Student contribution, Project",
+      "category": "Participation, Project",
       "weight": "10%",
       "due_date": "30/10/2026 5:00 pm The version of the MS Teams workspace as it exists on the assessment due date will be used for marking. No blackboard submission required.",
       "other_conditions": "Peer assessment factor, Work integrated learning, Longitudinal, Secure. See the conditions definitions",

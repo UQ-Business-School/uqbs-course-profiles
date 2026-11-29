@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN7207-20132-7620",
-  "scraped_at": "2026-11-22T11:08:27.288731+00:00",
+  "scraped_at": "2026-11-29T11:07:55.448345+00:00",
   "course_code": "BSAN7207",
   "class_code": "20132",
   "semester_code": "7620",
@@ -68,7 +68,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Milestone 1: Project Proposal",
       "weight": "40%",
       "due_date": "27/03/2026 3:00 pm",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Milestone 2: Project Report and Presentation",
       "weight": "60%",
       "due_date": "8/06/2026 3:00 pm",
@@ -91,7 +91,7 @@
       "id": "assessment-detail-0",
       "title": "Milestone 1: Project Proposal",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "27/03/2026 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",
@@ -108,7 +108,7 @@
       "id": "assessment-detail-1",
       "title": "Milestone 2: Project Report and Presentation",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "60%",
       "due_date": "8/06/2026 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",

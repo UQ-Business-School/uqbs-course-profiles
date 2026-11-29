@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM2203-60195-7460",
-  "scraped_at": "2026-11-22T11:05:16.329409+00:00",
+  "scraped_at": "2026-11-29T11:05:02.674676+00:00",
   "course_code": "BISM2203",
   "class_code": "60195",
   "semester_code": "7460",
@@ -70,13 +70,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Project, Tutorial/ Problem Set",
+      "category": "Project, Problem set",
       "title": "A1: Process Modelling",
       "weight": "30%",
       "due_date": "Milestone 1 22/08/2024 2:00 pm; Milestone 2 29/08/2024 2:00 pm; Final Submission 5/09/2024 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "A2: Team Process Improvement Project",
       "weight": "25%",
       "due_date": "Milestone 1 3/10/2024 2:00 pm; Milestone 2 10/10/2024 2:00 pm; Final Submission 17/10/2024 2:00 pm",
@@ -99,7 +99,7 @@
       "id": "assessment-detail-0",
       "title": "A1: Process Modelling",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Project, Tutorial/ Problem Set",
+      "category": "Project, Problem set",
       "weight": "30%",
       "due_date": "Milestone 1 22/08/2024 2:00 pm Milestone 2 29/08/2024 2:00 pm Final Submission 5/09/2024 2:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",
@@ -114,7 +114,7 @@
       "id": "assessment-detail-1",
       "title": "A2: Team Process Improvement Project",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "25%",
       "due_date": "Milestone 1 3/10/2024 2:00 pm Milestone 2 10/10/2024 2:00 pm Final Submission 17/10/2024 2:00 pm",
       "other_conditions": "Peer assessed, Longitudinal. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/EVNT7050-60412-7660",
-  "scraped_at": "2026-11-22T11:12:51.677739+00:00",
+  "scraped_at": "2026-11-29T11:12:11.747735+00:00",
   "course_code": "EVNT7050",
   "class_code": "60412",
   "semester_code": "7660",
@@ -60,7 +60,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Examination, Tutorial/ Problem Set",
+      "category": "Examination, Problem set",
       "title": "Media Framing - in class test",
       "weight": "45% Individual",
       "due_date": "Week 7, Wed; During Class",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Cross-Cultural Delegate Experience Strategy - Part B - Reflection",
       "weight": "15% Individual",
       "due_date": "29/10/2026 2:00 pm"
@@ -92,7 +92,7 @@
       "id": "assessment-detail-0",
       "title": "Media Framing - in class test",
       "mode": "Written",
-      "category": "Examination, Tutorial/ Problem Set",
+      "category": "Examination, Problem set",
       "weight": "45% Individual",
       "due_date": "Week 7, Wed During Class",
       "other_conditions": "Time limited, Secure. See the conditions definitions",
@@ -130,7 +130,7 @@
       "id": "assessment-detail-2",
       "title": "Cross-Cultural Delegate Experience Strategy - Part B - Reflection",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "15% Individual",
       "due_date": "29/10/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",

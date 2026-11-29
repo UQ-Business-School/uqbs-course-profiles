@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7612-60212-7560",
-  "scraped_at": "2026-11-22T11:22:26.923032+00:00",
+  "scraped_at": "2026-11-29T11:21:25.934355+00:00",
   "course_code": "MGTS7612",
   "class_code": "60212",
   "semester_code": "7560",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "category": "Portfolio",
+      "category": "Progressive assessment",
       "title": "Recruitment & Selection Strategy Portfolio (Group)",
       "weight": "40%",
       "due_date": "Week 2 Wed - Week 12 Wed; During Class",
@@ -123,7 +123,7 @@
       "id": "assessment-detail-1",
       "title": "Recruitment & Selection Strategy Portfolio (Group)",
       "mode": "Written",
-      "category": "Portfolio",
+      "category": "Progressive assessment",
       "weight": "40%",
       "due_date": "Week 2 Wed - Week 12 Wed During Class",
       "other_conditions": "Peer assessment factor, Longitudinal. See the conditions definitions",

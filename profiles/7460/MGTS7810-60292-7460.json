@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7810-60292-7460",
-  "scraped_at": "2026-11-22T11:23:18.816549+00:00",
+  "scraped_at": "2026-11-29T11:22:16.110856+00:00",
   "course_code": "MGTS7810",
   "class_code": "60292",
   "semester_code": "7460",
@@ -68,13 +68,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution",
+      "category": "Participation",
       "title": "Input-Process-Output (IPO) Analysis",
       "weight": "Not assessed",
       "due_date": "12/10/2024; Come prepared on Day 3 to discuss your draft IPO Appendix A in small groups of your peers."
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Assessment 1 Small Group Presentation PowerPoint",
       "weight": "40%",
       "due_date": "26/10/2024; Presentations are held during the seminar. Your presentation slides are due on the same day as your presentation. Submit via Blackboard on the day of the presentation.",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Assessment 2 Individual Case Analysis",
       "weight": "60%",
       "due_date": "15/11/2024 5:00 pm; Submit via Blackboard",
@@ -97,7 +97,7 @@
       "id": "assessment-detail-0",
       "title": "Input-Process-Output (IPO) Analysis",
       "mode": "Activity/ Performance",
-      "category": "Participation/ Student contribution",
+      "category": "Participation",
       "weight": "Not assessed",
       "due_date": "12/10/2024 Come prepared on Day 3 to discuss your draft IPO Appendix A in small groups of your peers.",
       "learning_outcomes_assessed": "L01, L02, L04",
@@ -109,7 +109,7 @@
       "id": "assessment-detail-1",
       "title": "Assessment 1 Small Group Presentation PowerPoint",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "40%",
       "due_date": "26/10/2024 Presentations are held during the seminar. Your presentation slides are due on the same day as your presentation. Submit via Blackboard on the day of the presentation.",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -127,7 +127,7 @@
       "id": "assessment-detail-2",
       "title": "Assessment 2 Individual Case Analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "60%",
       "due_date": "15/11/2024 5:00 pm Submit via Blackboard",
       "learning_outcomes_assessed": "L01, L02, L03, L05",

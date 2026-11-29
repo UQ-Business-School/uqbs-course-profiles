@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/IBUS7306-20350-7620",
-  "scraped_at": "2026-11-22T11:18:23.574553+00:00",
+  "scraped_at": "2026-11-29T11:17:27.113875+00:00",
   "course_code": "IBUS7306",
   "class_code": "20350",
   "semester_code": "7620",
@@ -62,7 +62,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution",
+      "category": "Participation",
       "title": "Wicked Debates",
       "weight": "15%",
       "due_date": "Week 4 - Week 13; During seminars",
@@ -103,7 +103,7 @@
       "id": "assessment-detail-0",
       "title": "Wicked Debates",
       "mode": "Activity/ Performance, Oral",
-      "category": "Participation/ Student contribution",
+      "category": "Participation",
       "weight": "15%",
       "due_date": "Week 4 - Week 13 During seminars",
       "other_conditions": "Time limited, Peer assessed, Secure. See the conditions definitions",

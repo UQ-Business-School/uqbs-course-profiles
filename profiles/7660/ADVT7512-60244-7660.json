@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ADVT7512-60244-7660",
-  "scraped_at": "2026-11-22T11:04:57.502955+00:00",
+  "scraped_at": "2026-11-29T11:04:46.926635+00:00",
   "course_code": "ADVT7512",
   "class_code": "60244",
   "semester_code": "7660",
@@ -62,7 +62,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Assessment 1: Media Campaign Impact Report (Individual)",
       "weight": "20%",
       "due_date": "2/09/2026 5:00 pm"
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Notebook/ Logbook, Presentation",
+      "category": "Written assessment, Notebook/ Logbook, Presentation",
       "title": "Assessment 3 (Part A): AI-Assisted Omnichannel Media Plan (Group)",
       "weight": "20%",
       "due_date": "14/10/2026 5:00 pm",
@@ -102,7 +102,7 @@
       "id": "assessment-detail-0",
       "title": "Assessment 1: Media Campaign Impact Report (Individual)",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "2/09/2026 5:00 pm",
       "learning_outcomes_assessed": "L01, L02",
@@ -135,7 +135,7 @@
       "id": "assessment-detail-2",
       "title": "Assessment 3 (Part A): AI-Assisted Omnichannel Media Plan (Group)",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Notebook/ Logbook, Presentation",
+      "category": "Written assessment, Notebook/ Logbook, Presentation",
       "weight": "20%",
       "due_date": "14/10/2026 5:00 pm",
       "other_conditions": "Peer assessment factor, AI Required. See the conditions definitions",

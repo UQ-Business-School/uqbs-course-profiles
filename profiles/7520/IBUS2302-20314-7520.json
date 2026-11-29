@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/IBUS2302-20314-7520",
-  "scraped_at": "2026-11-22T11:17:50.015272+00:00",
+  "scraped_at": "2026-11-29T11:16:54.215124+00:00",
   "course_code": "IBUS2302",
   "class_code": "20314",
   "semester_code": "7520",
@@ -70,7 +70,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Wicked Problem Taming Activity",
       "weight": "15%",
       "due_date": "Submission 1 Week 5,; Submission 2 Week 6,; Students hand-in the relevant templates in class.",
@@ -88,7 +88,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Performance, Presentation, Product/ Design",
+      "category": "Written assessment, Performance, Presentation, Product/ Design",
       "title": "Team Presentation and Reflexivity Journey Map",
       "weight": "25%",
       "due_date": "Template 1 during class Week 7,; Template 2 during class Week 8,; Template 3 during class Week 9,; Template 4 during class Week 10,; Template 5 during class Week 11,; Presentation during class Week 12,",
@@ -113,7 +113,7 @@
       "id": "assessment-detail-0",
       "title": "Wicked Problem Taming Activity",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "15%",
       "due_date": "Submission 1 Week 5, Submission 2 Week 6, Students hand-in the relevant templates in class.",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -147,7 +147,7 @@
       "id": "assessment-detail-2",
       "title": "Team Presentation and Reflexivity Journey Map",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Performance, Presentation, Product/ Design",
+      "category": "Written assessment, Performance, Presentation, Product/ Design",
       "weight": "25%",
       "due_date": "Template 1 during class Week 7, Template 2 during class Week 8, Template 3 during class Week 9, Template 4 during class Week 10, Template 5 during class Week 11, Presentation during class Week 12,",
       "other_conditions": "Time limited, Peer assessed. See the conditions definitions",

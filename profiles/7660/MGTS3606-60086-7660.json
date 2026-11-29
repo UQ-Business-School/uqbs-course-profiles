@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS3606-60086-7660",
-  "scraped_at": "2026-11-22T11:20:35.736317+00:00",
+  "scraped_at": "2026-11-29T11:19:34.900062+00:00",
   "course_code": "MGTS3606",
   "class_code": "60086",
   "semester_code": "7660",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Global Mobility Project",
       "weight": "20%",
       "due_date": "25/09/2026 5:00 pm; Submit your written report via the Turnitin submission link located in the Assessments section of Blackboard.",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Portfolio, Reflection",
+      "category": "Written assessment, Progressive assessment, Reflection",
       "title": "Cultural Agility Development Portfolio",
       "weight": "30%",
       "due_date": "30/10/2026 5:00 pm"
@@ -122,7 +122,7 @@
       "id": "assessment-detail-1",
       "title": "Global Mobility Project",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "20%",
       "due_date": "25/09/2026 5:00 pm Submit your written report via the Turnitin submission link located in the Assessments section of Blackboard.",
       "other_conditions": "Peer assessment factor. See the conditions definitions",
@@ -157,7 +157,7 @@
       "id": "assessment-detail-3",
       "title": "Cultural Agility Development Portfolio",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Portfolio, Reflection",
+      "category": "Written assessment, Progressive assessment, Reflection",
       "weight": "30%",
       "due_date": "30/10/2026 5:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",

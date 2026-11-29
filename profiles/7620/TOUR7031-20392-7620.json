@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR7031-20392-7620",
-  "scraped_at": "2026-11-22T11:30:01.316004+00:00",
+  "scraped_at": "2026-11-29T11:28:58.009784+00:00",
   "course_code": "TOUR7031",
   "class_code": "20392",
   "semester_code": "7620",
@@ -64,7 +64,7 @@
       "due_date": "2/04/2026 2:00 pm"
     },
     {
-      "category": "Presentation, Role play/ Simulation",
+      "category": "Presentation, Simulation",
       "title": "Management Consultant Briefing",
       "weight": "30%",
       "due_date": "Week 7 - Week 8; Week 7 - Week 8; This is an in-class assessment.",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Facility Design Proposal",
       "weight": "50%",
       "due_date": "8/06/2026 10:00 am",
@@ -102,7 +102,7 @@
       "id": "assessment-detail-1",
       "title": "Management Consultant Briefing",
       "mode": "Oral",
-      "category": "Presentation, Role play/ Simulation",
+      "category": "Presentation, Simulation",
       "weight": "30%",
       "due_date": "Week 7 - Week 8 Week 7 - Week 8 This is an in-class assessment.",
       "other_conditions": "Secure. See the conditions definitions",
@@ -121,7 +121,7 @@
       "id": "assessment-detail-2",
       "title": "Facility Design Proposal",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "50%",
       "due_date": "8/06/2026 10:00 am",
       "learning_outcomes_assessed": "L01, L02, L03",

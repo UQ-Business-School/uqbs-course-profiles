@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/IBUS2301-20313-7520",
-  "scraped_at": "2026-11-22T11:17:43.696684+00:00",
+  "scraped_at": "2026-11-29T11:16:47.944751+00:00",
   "course_code": "IBUS2301",
   "class_code": "20313",
   "semester_code": "7520",
@@ -62,7 +62,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "title": "Company Pitches",
       "weight": "25%",
       "due_date": "27/03/2025; 1/05/2025; Pitches during class, order of presentations to be discussed closer to scheduled classes.",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Case Study (Special Topics)",
       "weight": "15%",
       "due_date": "8/05/2025 - 29/05/2025; This assessment will run during 4 teaching weeks.",
@@ -106,7 +106,7 @@
       "id": "assessment-detail-0",
       "title": "Company Pitches",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "weight": "25%",
       "due_date": "27/03/2025 1/05/2025 Pitches during class, order of presentations to be discussed closer to scheduled classes.",
       "other_conditions": "Peer assessed, Work integrated learning. See the conditions definitions",
@@ -139,7 +139,7 @@
       "id": "assessment-detail-2",
       "title": "Case Study (Special Topics)",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "15%",
       "due_date": "8/05/2025 - 29/05/2025 This assessment will run during 4 teaching weeks.",
       "other_conditions": "Peer assessed. See the conditions definitions",

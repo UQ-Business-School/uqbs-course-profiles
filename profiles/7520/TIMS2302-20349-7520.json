@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS2302-20349-7520",
-  "scraped_at": "2026-11-22T11:27:50.319748+00:00",
+  "scraped_at": "2026-11-29T11:26:53.426943+00:00",
   "course_code": "TIMS2302",
   "class_code": "20349",
   "semester_code": "7520",
@@ -60,7 +60,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Practical/ Demonstration, Presentation",
+      "category": "Participation, Practical/ Demonstration, Presentation",
       "title": "A1 | inter-team debate",
       "weight": "30%",
       "due_date": "14/03/2025 - 23/05/2025; Teams lead their respective debates according to their chosen topic cluster |; AI debate; in week 3; |; blockchain debate; in week 5; |; IoT debate; in week 7; |; AR debate; in week 10; |; cybersecurity debate; in week 12",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Participation/ Student contribution",
+      "category": "Essay/ Critique, Participation",
       "title": "A2 | Analytical thinking",
       "weight": "30% Create 1 resource & moderate 3 others, across each of the 5 topic clusters",
       "due_date": "AI debate moderations 14/03/2025; Blockchain debate moderations 28/03/2025; IoT debate moderations 11/04/2025; AR debate moderations 9/05/2025; Cybersecurity debate moderations 23/05/2025",
@@ -102,7 +102,7 @@
       "id": "assessment-detail-0",
       "title": "A1 | inter-team debate",
       "mode": "Activity/ Performance",
-      "category": "Participation/ Student contribution, Practical/ Demonstration, Presentation",
+      "category": "Participation, Practical/ Demonstration, Presentation",
       "weight": "30%",
       "due_date": "14/03/2025 - 23/05/2025 Teams lead their respective debates according to their chosen topic cluster | AI debate in week 3 | blockchain debate in week 5 | IoT debate in week 7 | AR debate in week 10 | cybersecurity debate in week 12",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -120,7 +120,7 @@
       "id": "assessment-detail-1",
       "title": "A2 | Analytical thinking",
       "mode": "Written",
-      "category": "Essay/ Critique, Participation/ Student contribution",
+      "category": "Essay/ Critique, Participation",
       "weight": "30% Create 1 resource & moderate 3 others, across each of the 5 topic clusters",
       "due_date": "AI debate moderations 14/03/2025 Blockchain debate moderations 28/03/2025 IoT debate moderations 11/04/2025 AR debate moderations 9/05/2025 Cybersecurity debate moderations 23/05/2025",
       "other_conditions": "Peer assessed. See the conditions definitions",

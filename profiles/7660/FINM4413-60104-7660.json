@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM4413-60104-7660",
-  "scraped_at": "2026-11-22T11:14:56.453169+00:00",
+  "scraped_at": "2026-11-29T11:14:05.494473+00:00",
   "course_code": "FINM4413",
   "class_code": "60104",
   "semester_code": "7660",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Group Assignment One: An Event Study",
       "weight": "35%",
       "due_date": "11/09/2026 3:00 pm",
@@ -88,7 +88,7 @@
       "due_date": "7/10/2026 3:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Group Assignment Two: A Case Study",
       "weight": "30%",
       "due_date": "30/10/2026",
@@ -120,7 +120,7 @@
       "id": "assessment-detail-1",
       "title": "Group Assignment One: An Event Study",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "35%",
       "due_date": "11/09/2026 3:00 pm",
       "other_conditions": "Peer assessment factor. See the conditions definitions",
@@ -152,7 +152,7 @@
       "id": "assessment-detail-3",
       "title": "Group Assignment Two: A Case Study",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "30/10/2026",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

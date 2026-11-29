@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR7022-60472-7560",
-  "scraped_at": "2026-11-22T11:29:42.338719+00:00",
+  "scraped_at": "2026-11-29T11:28:41.019198+00:00",
   "course_code": "TOUR7022",
   "class_code": "60472",
   "semester_code": "7560",
@@ -64,7 +64,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Discussion Papers",
       "weight": "30% Two individual submissions worth 15% each",
       "due_date": "2:00 pm Week 5 Thu - Week 11 Thu"
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Article Review Report",
       "weight": "45%",
       "due_date": "11/11/2025 2:00 pm"
@@ -91,7 +91,7 @@
       "id": "assessment-detail-0",
       "title": "Discussion Papers",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30% Two individual submissions worth 15% each",
       "due_date": "2:00 pm Week 5 Thu - Week 11 Thu",
       "learning_outcomes_assessed": "L02, L03",
@@ -124,7 +124,7 @@
       "id": "assessment-detail-2",
       "title": "Article Review Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "45%",
       "due_date": "11/11/2025 2:00 pm",
       "learning_outcomes_assessed": "L04",

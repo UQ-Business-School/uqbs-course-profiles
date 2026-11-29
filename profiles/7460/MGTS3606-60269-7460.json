@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS3606-60269-7460",
-  "scraped_at": "2026-11-22T11:20:32.994548+00:00",
+  "scraped_at": "2026-11-29T11:19:31.850118+00:00",
   "course_code": "MGTS3606",
   "class_code": "60269",
   "semester_code": "7460",
@@ -62,7 +62,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Reflection",
+      "category": "Written assessment, Presentation, Reflection",
       "title": "Team Global Mobility Handbook",
       "weight": "50% Team",
       "due_date": "12/08/2024 - 11/10/2024"
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Individual Global Mobility Handbook",
       "weight": "30%",
       "due_date": "8/10/2024 - 22/10/2024"
@@ -88,7 +88,7 @@
       "id": "assessment-detail-0",
       "title": "Team Global Mobility Handbook",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation, Reflection",
+      "category": "Written assessment, Presentation, Reflection",
       "weight": "50% Team",
       "due_date": "12/08/2024 - 11/10/2024",
       "learning_outcomes_assessed": "L01, L02, L03, L04",
@@ -119,7 +119,7 @@
       "id": "assessment-detail-2",
       "title": "Individual Global Mobility Handbook",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "8/10/2024 - 22/10/2024",
       "learning_outcomes_assessed": "L01, L02, L03",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7610-22216-7620",
-  "scraped_at": "2026-11-22T11:22:18.059994+00:00",
+  "scraped_at": "2026-11-29T11:21:16.100129+00:00",
   "course_code": "MGTS7610",
   "class_code": "22216",
   "semester_code": "7620",
@@ -80,7 +80,7 @@
       "due_date": "11/05/2026 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution",
+      "category": "Written assessment, Participation",
       "title": "Structured independent study (using RiPPLE)",
       "weight": "15%",
       "due_date": "Week 2 - Week 9; All tasks for this assessment item are due by 5:00pm at the end of indicated week. Please note Friday Week 6 is a public holiday so the week 6 assessment is due Thursday 5pm.",
@@ -137,7 +137,7 @@
       "id": "assessment-detail-2",
       "title": "Structured independent study (using RiPPLE)",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution",
+      "category": "Written assessment, Participation",
       "weight": "15%",
       "due_date": "Week 2 - Week 9 All tasks for this assessment item are due by 5:00pm at the end of indicated week. Please note Friday Week 6 is a public holiday so the week 6 assessment is due Thursday 5pm.",
       "other_conditions": "Peer assessed, Longitudinal. See the conditions definitions",

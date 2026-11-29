@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7208-60399-7660",
-  "scraped_at": "2026-11-22T11:06:24.668449+00:00",
+  "scraped_at": "2026-11-29T11:06:02.874957+00:00",
   "course_code": "BISM7208",
   "class_code": "60399",
   "semester_code": "7660",
@@ -84,7 +84,7 @@
       "due_date": "28/08/2026 3:00 pm"
     },
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "Digital Transformation Hackathon - Pitch Presentation",
       "weight": "35%",
       "due_date": "Presentation During Class Week 12,",
@@ -139,7 +139,7 @@
       "id": "assessment-detail-2",
       "title": "Digital Transformation Hackathon - Pitch Presentation",
       "mode": "Oral",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "35%",
       "due_date": "Presentation During Class Week 12,",
       "other_conditions": "Time limited, Peer assessment factor, Work integrated learning, Secure. See the conditions definitions",

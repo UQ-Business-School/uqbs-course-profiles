@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM3407-20333-7620",
-  "scraped_at": "2026-11-22T11:14:16.354299+00:00",
+  "scraped_at": "2026-11-29T11:13:27.441887+00:00",
   "course_code": "FINM3407",
   "class_code": "20333",
   "semester_code": "7620",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Individual Report",
       "weight": "25%",
       "due_date": "8/05/2026 1:00 pm",
@@ -116,7 +116,7 @@
       "id": "assessment-detail-1",
       "title": "Individual Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "8/05/2026 1:00 pm",
       "learning_outcomes_assessed": "L01, L04, L05, L06",

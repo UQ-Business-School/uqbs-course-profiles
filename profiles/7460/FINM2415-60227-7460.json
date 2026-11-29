@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM2415-60227-7460",
-  "scraped_at": "2026-11-22T11:13:30.689428+00:00",
+  "scraped_at": "2026-11-29T11:12:46.302357+00:00",
   "course_code": "FINM2415",
   "class_code": "60227",
   "semester_code": "7460",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Group Assignment",
       "weight": "20%",
       "due_date": "4/10/2024 2:00 pm; Assignment due at 2pm, Peer assessment due 5pm, AEST.",
@@ -118,7 +118,7 @@
       "id": "assessment-detail-1",
       "title": "Group Assignment",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "20%",
       "due_date": "4/10/2024 2:00 pm Assignment due at 2pm, Peer assessment due 5pm, AEST.",
       "other_conditions": "Peer assessed. See the conditions definitions",

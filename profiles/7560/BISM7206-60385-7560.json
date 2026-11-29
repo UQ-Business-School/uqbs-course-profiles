@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7206-60385-7560",
-  "scraped_at": "2026-11-22T11:06:10.957019+00:00",
+  "scraped_at": "2026-11-29T11:05:51.000072+00:00",
   "course_code": "BISM7206",
   "class_code": "60385",
   "semester_code": "7560",
@@ -69,7 +69,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Presentation, Role play/ Simulation",
+      "category": "Participation, Presentation, Simulation",
       "title": "AI debate",
       "weight": "20%",
       "due_date": "Week 6; During tutorial Time.",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration, Product/ Design, Project",
+      "category": "Written assessment, Practical/ Demonstration, Product/ Design, Project",
       "title": "Team Project- Database design",
       "weight": "40%",
       "due_date": "Iteration Session Submission - not graded. 19/09/2025 4:00 pm; Final Submission 24/10/2025 4:00 pm",
@@ -102,7 +102,7 @@
       "id": "assessment-detail-0",
       "title": "AI debate",
       "mode": "Oral",
-      "category": "Participation/ Student contribution, Presentation, Role play/ Simulation",
+      "category": "Participation, Presentation, Simulation",
       "weight": "20%",
       "due_date": "Week 6 During tutorial Time.",
       "learning_outcomes_assessed": "L04, L05",
@@ -119,7 +119,7 @@
       "id": "assessment-detail-1",
       "title": "Team Project- Database design",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration, Product/ Design, Project",
+      "category": "Written assessment, Practical/ Demonstration, Product/ Design, Project",
       "weight": "40%",
       "due_date": "Iteration Session Submission - not graded. 19/09/2025 4:00 pm Final Submission 24/10/2025 4:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

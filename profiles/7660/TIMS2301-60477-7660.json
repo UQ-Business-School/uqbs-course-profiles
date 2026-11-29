@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS2301-60477-7660",
-  "scraped_at": "2026-11-22T11:27:48.593368+00:00",
+  "scraped_at": "2026-11-29T11:26:52.051760+00:00",
   "course_code": "TIMS2301",
   "class_code": "60477",
   "semester_code": "7660",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Case Analysis",
       "weight": "40%",
       "due_date": "14/10/2026; During Class",
@@ -109,7 +109,7 @@
       "id": "assessment-detail-1",
       "title": "Case Analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "14/10/2026 During Class",
       "other_conditions": "Time limited, Peer assessment factor, Secure. See the conditions definitions",

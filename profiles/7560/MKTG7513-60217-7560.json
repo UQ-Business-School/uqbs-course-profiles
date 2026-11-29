@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG7513-60217-7560",
-  "scraped_at": "2026-11-22T11:25:23.922758+00:00",
+  "scraped_at": "2026-11-29T11:24:20.440265+00:00",
   "course_code": "MKTG7513",
   "class_code": "60217",
   "semester_code": "7560",
@@ -81,13 +81,13 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Scoping Report",
       "weight": "25%",
       "due_date": "1/09/2025 1:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Social Change Project - Part A - Persona Design and Report",
       "weight": "15%",
       "due_date": "7/10/2025 3:00 pm",
@@ -129,7 +129,7 @@
       "id": "assessment-detail-1",
       "title": "Scoping Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "1/09/2025 1:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",
@@ -143,7 +143,7 @@
       "id": "assessment-detail-2",
       "title": "Social Change Project - Part A - Persona Design and Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "15%",
       "due_date": "7/10/2025 3:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

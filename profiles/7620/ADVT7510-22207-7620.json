@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ADVT7510-22207-7620",
-  "scraped_at": "2026-11-22T11:04:49.604193+00:00",
+  "scraped_at": "2026-11-29T11:04:38.880663+00:00",
   "course_code": "ADVT7510",
   "class_code": "22207",
   "semester_code": "7620",
@@ -62,7 +62,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Social Media Marketing Campaign Part A",
       "weight": "25%",
       "due_date": "2/04/2026 2:00 pm",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Social Media Marketing Campaign Part B",
       "weight": "45%",
       "due_date": "22/05/2026 2:00 pm",
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Portfolio, Reflection",
+      "category": "Written assessment, Progressive assessment, Reflection",
       "title": "Google Garage: Digital Marketing Accreditation",
       "weight": "30%",
       "due_date": "29/05/2026 2:00 pm",
@@ -95,7 +95,7 @@
       "id": "assessment-detail-0",
       "title": "Social Media Marketing Campaign Part A",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "2/04/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L02",
@@ -112,7 +112,7 @@
       "id": "assessment-detail-1",
       "title": "Social Media Marketing Campaign Part B",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "45%",
       "due_date": "22/05/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -129,7 +129,7 @@
       "id": "assessment-detail-2",
       "title": "Google Garage: Digital Marketing Accreditation",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Portfolio, Reflection",
+      "category": "Written assessment, Progressive assessment, Reflection",
       "weight": "30%",
       "due_date": "29/05/2026 2:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",

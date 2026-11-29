@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3520-60762-7660",
-  "scraped_at": "2026-11-22T11:11:23.233077+00:00",
+  "scraped_at": "2026-11-29T11:10:45.539094+00:00",
   "course_code": "ECON3520",
   "class_code": "60762",
   "semester_code": "7660",
@@ -71,7 +71,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Assignment 1",
       "weight": "10%",
       "due_date": "4/09/2026 4:00 pm"
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Assignment 2",
       "weight": "10%",
       "due_date": "23/10/2026 4:00 pm"
@@ -106,7 +106,7 @@
       "id": "assessment-detail-0",
       "title": "Assignment 1",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "10%",
       "due_date": "4/09/2026 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",
@@ -138,7 +138,7 @@
       "id": "assessment-detail-2",
       "title": "Assignment 2",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "10%",
       "due_date": "23/10/2026 4:00 pm",
       "task_description": "The problem set consists of short answer questions, problem solving, and data analysis. The questions will be posted 3 weeks prior to the submission due date. Read full task description Hide full task description",

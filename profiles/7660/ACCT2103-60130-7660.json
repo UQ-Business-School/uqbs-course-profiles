@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT2103-60130-7660",
-  "scraped_at": "2026-11-22T11:02:05.545737+00:00",
+  "scraped_at": "2026-11-29T11:02:00.168722+00:00",
   "course_code": "ACCT2103",
   "class_code": "60130",
   "semester_code": "7660",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "category": "Participation/ Student contribution, Tutorial/ Problem Set",
+      "category": "Participation, Problem set",
       "title": "A2: In class Hand Ins (4 hand-ins worth 5% each)",
       "weight": "20%",
       "due_date": "Hand-in #1 31/08/2026; Hand-in #2 14/09/2026; Hand-in #3 6/10/2026; Hand-in #4 19/10/2026; You should be able to complete the hand-in during class. However, additional time is allowed with each hand-in due by 4pm on Monday of the following week. For example, the hand-in for week 5 (started during the seminar on 27/08) is due by 4pm on Monday of week 6 (i.e. 31/08)",
@@ -92,7 +92,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A4: Final Case Study - Part B- Individual Write Up",
       "weight": "30%",
       "due_date": "30/10/2026 3:00 pm"
@@ -122,7 +122,7 @@
       "id": "assessment-detail-1",
       "title": "A2: In class Hand Ins (4 hand-ins worth 5% each)",
       "mode": "Written",
-      "category": "Participation/ Student contribution, Tutorial/ Problem Set",
+      "category": "Participation, Problem set",
       "weight": "20%",
       "due_date": "Hand-in #1 31/08/2026 Hand-in #2 14/09/2026 Hand-in #3 6/10/2026 Hand-in #4 19/10/2026 You should be able to complete the hand-in during class. However, additional time is allowed with each hand-in due by 4pm on Monday of the following week. For example, the hand-in for week 5 (started during the seminar on 27/08) is due by 4pm on Monday of week 6 (i.e. 31/08)",
       "other_conditions": "Peer assessment factor. See the conditions definitions",
@@ -162,7 +162,7 @@
       "id": "assessment-detail-3",
       "title": "A4: Final Case Study - Part B- Individual Write Up",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "30/10/2026 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

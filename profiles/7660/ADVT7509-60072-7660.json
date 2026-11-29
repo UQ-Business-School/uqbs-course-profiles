@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ADVT7509-60072-7660",
-  "scraped_at": "2026-11-22T11:04:42.660133+00:00",
+  "scraped_at": "2026-11-29T11:04:32.380940+00:00",
   "course_code": "ADVT7509",
   "class_code": "60072",
   "semester_code": "7660",
@@ -73,19 +73,19 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Creative Strategy Analysis",
       "weight": "25%",
       "due_date": "4/09/2026 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Portfolio",
+      "category": "Written assessment, Progressive assessment",
       "title": "Creative Strategy Portfolio",
       "weight": "35%",
       "due_date": "9/10/2026 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "title": "Creative Strategy Campaign Development and Pitch",
       "weight": "40%",
       "due_date": "30/10/2026 5:00 pm"
@@ -96,7 +96,7 @@
       "id": "assessment-detail-0",
       "title": "Creative Strategy Analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "4/09/2026 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",
@@ -110,7 +110,7 @@
       "id": "assessment-detail-1",
       "title": "Creative Strategy Portfolio",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Portfolio",
+      "category": "Written assessment, Progressive assessment",
       "weight": "35%",
       "due_date": "9/10/2026 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -124,7 +124,7 @@
       "id": "assessment-detail-2",
       "title": "Creative Strategy Campaign Development and Pitch",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "weight": "40%",
       "due_date": "30/10/2026 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

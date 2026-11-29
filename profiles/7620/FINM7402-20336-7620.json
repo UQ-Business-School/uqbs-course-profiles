@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM7402-20336-7620",
-  "scraped_at": "2026-11-22T11:15:56.106954+00:00",
+  "scraped_at": "2026-11-29T11:15:03.781831+00:00",
   "course_code": "FINM7402",
   "class_code": "20336",
   "semester_code": "7620",
@@ -84,7 +84,7 @@
       "due_date": "1/05/2026 3:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Case analysis",
       "weight": "20%",
       "due_date": "15/05/2026 3:00 pm",
@@ -143,7 +143,7 @@
       "id": "assessment-detail-2",
       "title": "Case analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "15/05/2026 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L04",

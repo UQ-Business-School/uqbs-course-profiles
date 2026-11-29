@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG7504-60094-7660",
-  "scraped_at": "2026-11-22T11:25:05.124159+00:00",
+  "scraped_at": "2026-11-29T11:24:02.257529+00:00",
   "course_code": "MKTG7504",
   "class_code": "60094",
   "semester_code": "7660",
@@ -65,7 +65,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "Critical analysis of service strategy case study",
       "weight": "10%",
       "due_date": "Week 4 - Week 13; Starting week four, student groups will be presenting their assigned case study analysis during class",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Major Project - Service strategy analysis",
       "weight": "30%",
       "due_date": "23/10/2026 3:00 pm",
@@ -105,7 +105,7 @@
       "id": "assessment-detail-0",
       "title": "Critical analysis of service strategy case study",
       "mode": "Oral",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "10%",
       "due_date": "Week 4 - Week 13 Starting week four, student groups will be presenting their assigned case study analysis during class",
       "other_conditions": "Time limited, Peer assessment factor. See the conditions definitions",
@@ -143,7 +143,7 @@
       "id": "assessment-detail-2",
       "title": "Major Project - Service strategy analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "23/10/2026 3:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

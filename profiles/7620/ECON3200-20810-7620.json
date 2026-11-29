@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3200-20810-7620",
-  "scraped_at": "2026-11-22T11:10:46.685370+00:00",
+  "scraped_at": "2026-11-29T11:10:09.811382+00:00",
   "course_code": "ECON3200",
   "class_code": "20810",
   "semester_code": "7620",
@@ -83,7 +83,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Assignment 1",
       "weight": "15%",
       "due_date": "20/03/2026 4:00 pm",
@@ -98,7 +98,7 @@
       "due_date": "31/03/2026 5:40 pm; This is an in-class exam. Exam will start at 16:00 approximately. Hence the approximate due time is 17:40 (10 min reading time + 90 min exam)."
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Assignment 2",
       "weight": "15%",
       "due_date": "PART A: RBA Monetary Policy decision 1/05/2026 4:00 pm; PART B: Problem Set 15/05/2026 1:00 pm",
@@ -121,7 +121,7 @@
       "id": "assessment-detail-0",
       "title": "Assignment 1",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "15%",
       "due_date": "20/03/2026 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -153,7 +153,7 @@
       "id": "assessment-detail-2",
       "title": "Assignment 2",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "15%",
       "due_date": "PART A: RBA Monetary Policy decision 1/05/2026 4:00 pm PART B: Problem Set 15/05/2026 1:00 pm",
       "learning_outcomes_assessed": "L02, L03, L04, L05",

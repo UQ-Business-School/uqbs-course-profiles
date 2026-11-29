@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM2208-22208-7620",
-  "scraped_at": "2026-11-22T11:05:30.847985+00:00",
+  "scraped_at": "2026-11-29T11:05:16.311803+00:00",
   "course_code": "BISM2208",
   "class_code": "22208",
   "semester_code": "7620",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Project Brief",
       "weight": "30%",
       "due_date": "20/04/2026 4:00 pm",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Project Management Plan and Presentation",
       "weight": "40% (30% Project Plan, 10% Presentation)",
       "due_date": "29/05/2026 4:00 pm",
@@ -110,7 +110,7 @@
       "id": "assessment-detail-1",
       "title": "Project Brief",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "20/04/2026 4:00 pm",
       "task_description": "The assessment requires students to develop a project brief based on a case study. To create the brief, students must first identify a problem within the case study and propose a solution. The proposed solution must outline how an information system can be developed (or enhanced) to address the identified problem. The brief must include a number of sections, as outlined in the detailed task description on the Blackboard Course Site. AI Statement: Artificial Intelligence (AI) and Machine Translation (MT) are emerging tools that may support students in completing this assessment task. Students may appropriately use AI and/or MT in completing this assessment task. Students must clearly reference any use of AI or MT in each instance. A failure to reference generative AI or MT use may constitute student misconduct under the Student Code of Conduct. Read full task description Hide full task description",
@@ -126,7 +126,7 @@
       "id": "assessment-detail-2",
       "title": "Project Management Plan and Presentation",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "40% (30% Project Plan, 10% Presentation)",
       "due_date": "29/05/2026 4:00 pm",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

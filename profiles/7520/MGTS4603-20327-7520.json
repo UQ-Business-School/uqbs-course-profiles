@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS4603-20327-7520",
-  "scraped_at": "2026-11-22T11:20:58.154562+00:00",
+  "scraped_at": "2026-11-29T11:19:56.929891+00:00",
   "course_code": "MGTS4603",
   "class_code": "20327",
   "semester_code": "7520",
@@ -62,13 +62,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Critical Analysis Presentation",
       "weight": "25%",
       "due_date": "Presentation Materials 8/04/2025 2:00 pm; Presentation 9/04/2025; Presentation will be during class."
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Research Proposal",
       "weight": "50%",
       "due_date": "28/05/2025; Presentation During class."
@@ -85,7 +85,7 @@
       "id": "assessment-detail-0",
       "title": "Critical Analysis Presentation",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "25%",
       "due_date": "Presentation Materials 8/04/2025 2:00 pm Presentation 9/04/2025 Presentation will be during class.",
       "learning_outcomes_assessed": "L01, L02",
@@ -99,7 +99,7 @@
       "id": "assessment-detail-1",
       "title": "Research Proposal",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "50%",
       "due_date": "28/05/2025 Presentation During class.",
       "learning_outcomes_assessed": "L04, L05",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM1201-60392-7660",
-  "scraped_at": "2026-11-22T11:05:06.771521+00:00",
+  "scraped_at": "2026-11-29T11:04:54.128545+00:00",
   "course_code": "BISM1201",
   "class_code": "60392",
   "semester_code": "7660",
@@ -64,7 +64,7 @@
       "due_date": "4/09/2026 3:00 pm; Due in Week 6"
     },
     {
-      "category": "Notebook/ Logbook, Practical/ Demonstration, Tutorial/ Problem Set",
+      "category": "Notebook/ Logbook, Practical/ Demonstration, Problem set",
       "title": "Excel Workbook",
       "weight": "30%",
       "due_date": "Progressive In-Tutorial Worksheets - Week 2 Mon - Week 11 Fri; Final Excel Workbook - 3PM - 16/10/2026"
@@ -99,7 +99,7 @@
       "id": "assessment-detail-1",
       "title": "Excel Workbook",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Notebook/ Logbook, Practical/ Demonstration, Tutorial/ Problem Set",
+      "category": "Notebook/ Logbook, Practical/ Demonstration, Problem set",
       "weight": "30%",
       "due_date": "Progressive In-Tutorial Worksheets - Week 2 Mon - Week 11 Fri Final Excel Workbook - 3PM - 16/10/2026",
       "other_conditions": "Longitudinal. See the conditions definitions",

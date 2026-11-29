@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS1301-20352-7620",
-  "scraped_at": "2026-11-22T11:19:27.635524+00:00",
+  "scraped_at": "2026-11-29T11:18:30.279966+00:00",
   "course_code": "MGTS1301",
   "class_code": "20352",
   "semester_code": "7620",
@@ -64,7 +64,7 @@
       "due_date": "2/04/2026 1:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Structured Analysis of Simulation Experience",
       "weight": "30%",
       "due_date": "24/04/2026 1:00 pm",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Team-based tutorial assessment",
       "weight": "20% Best 3 of 5",
       "due_date": "Week 8 - Week 13; During Class;; Week 8; Week 9; Week 11; Week 12; Week 13",
@@ -111,7 +111,7 @@
       "id": "assessment-detail-1",
       "title": "Structured Analysis of Simulation Experience",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "24/04/2026 1:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",
@@ -128,7 +128,7 @@
       "id": "assessment-detail-2",
       "title": "Team-based tutorial assessment",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "20% Best 3 of 5",
       "due_date": "Week 8 - Week 13 During Class; Week 8 Week 9 Week 11 Week 12 Week 13",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

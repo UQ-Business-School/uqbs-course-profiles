@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM3222-20307-7620",
-  "scraped_at": "2026-11-22T11:05:49.814107+00:00",
+  "scraped_at": "2026-11-29T11:05:34.463890+00:00",
   "course_code": "BISM3222",
   "class_code": "20307",
   "semester_code": "7620",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "category": "Creative Production/ Exhibition, Paper/ Report/ Annotation, Practical/ Demonstration, Presentation, Product/ Design",
+      "category": "Creative Production/ Exhibition, Written assessment, Practical/ Demonstration, Presentation, Product/ Design",
       "title": "Analysis and Design Project",
       "weight": "25%",
       "due_date": "Written Project Report (word file and slides) Week 11, Fri 2:00 pm; Presentation during Tutorials Week 12, Mon 9:00 am; The assessment focus is a team presentation on the design, analysis and development of an information system (i.e., an app). To support the presentation, project report (Word file and the slides) must be submitted via the available Blackboard link. The presentation is in Week 12 (and if required, Week 13) during the tutorial time.",
@@ -135,7 +135,7 @@
       "id": "assessment-detail-2",
       "title": "Analysis and Design Project",
       "mode": "Oral, Product/ Artefact/ Multimedia, Written",
-      "category": "Creative Production/ Exhibition, Paper/ Report/ Annotation, Practical/ Demonstration, Presentation, Product/ Design",
+      "category": "Creative Production/ Exhibition, Written assessment, Practical/ Demonstration, Presentation, Product/ Design",
       "weight": "25%",
       "due_date": "Written Project Report (word file and slides) Week 11, Fri 2:00 pm Presentation during Tutorials Week 12, Mon 9:00 am The assessment focus is a team presentation on the design, analysis and development of an information system (i.e., an app). To support the presentation, project report (Word file and the slides) must be submitted via the available Blackboard link. The presentation is in Week 12 (and if required, Week 13) during the tutorial time.",
       "other_conditions": "Peer assessed, Longitudinal. See the conditions definitions",

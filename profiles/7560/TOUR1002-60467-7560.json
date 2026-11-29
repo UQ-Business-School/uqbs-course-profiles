@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR1002-60467-7560",
-  "scraped_at": "2026-11-22T11:28:58.728920+00:00",
+  "scraped_at": "2026-11-29T11:28:00.091164+00:00",
   "course_code": "TOUR1002",
   "class_code": "60467",
   "semester_code": "7560",
@@ -72,7 +72,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Visitor Experience Appraisal",
       "weight": "20%",
       "due_date": "29/08/2025 4:00 pm"
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Visitor Experience Redesign Report",
       "weight": "50%",
       "due_date": "31/10/2025 4:00 pm"
@@ -98,7 +98,7 @@
       "id": "assessment-detail-0",
       "title": "Visitor Experience Appraisal",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "29/08/2025 4:00 pm",
       "learning_outcomes_assessed": "L01, L02",
@@ -129,7 +129,7 @@
       "id": "assessment-detail-2",
       "title": "Visitor Experience Redesign Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "50%",
       "due_date": "31/10/2025 4:00 pm",
       "learning_outcomes_assessed": "L03, L04",

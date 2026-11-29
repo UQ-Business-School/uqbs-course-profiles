@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM2202-60393-7660",
-  "scraped_at": "2026-11-22T11:05:14.871453+00:00",
+  "scraped_at": "2026-11-29T11:05:01.283920+00:00",
   "course_code": "BISM2202",
   "class_code": "60393",
   "semester_code": "7660",
@@ -65,13 +65,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "title": "Data Visualisation Using Microsoft PowerBI",
       "weight": "20%",
       "due_date": "14/09/2026 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Business Analytics Case Study",
       "weight": "40%",
       "due_date": "26/10/2026 2:00 pm"
@@ -92,7 +92,7 @@
       "id": "assessment-detail-0",
       "title": "Data Visualisation Using Microsoft PowerBI",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "weight": "20%",
       "due_date": "14/09/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",
@@ -106,7 +106,7 @@
       "id": "assessment-detail-1",
       "title": "Business Analytics Case Study",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "26/10/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L05",

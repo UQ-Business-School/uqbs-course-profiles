@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM7106-62040-7560",
-  "scraped_at": "2026-11-22T11:15:29.198630+00:00",
+  "scraped_at": "2026-11-29T11:14:38.218935+00:00",
   "course_code": "FINM7106",
   "class_code": "62040",
   "semester_code": "7560",
@@ -62,7 +62,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A1: Case Study Analysis",
       "weight": "50%",
       "due_date": "8/09/2025 3:00 pm",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "category": "Presentation, Reflection, Role play/ Simulation",
+      "category": "Presentation, Reflection, Simulation",
       "title": "A2: Simulation Reflection",
       "weight": "35%",
       "due_date": "Part A During Class 19/09/2025 3:00 pm; Part B Group Reflection 3/10/2025 3:00 pm",
@@ -95,7 +95,7 @@
       "id": "assessment-detail-0",
       "title": "A1: Case Study Analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "50%",
       "due_date": "8/09/2025 3:00 pm",
       "learning_outcomes_assessed": "L02, L04",
@@ -112,7 +112,7 @@
       "id": "assessment-detail-1",
       "title": "A2: Simulation Reflection",
       "mode": "Oral, Written",
-      "category": "Presentation, Reflection, Role play/ Simulation",
+      "category": "Presentation, Reflection, Simulation",
       "weight": "35%",
       "due_date": "Part A During Class 19/09/2025 3:00 pm Part B Group Reflection 3/10/2025 3:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

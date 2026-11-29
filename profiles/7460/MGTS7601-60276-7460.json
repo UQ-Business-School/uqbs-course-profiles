@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7601-60276-7460",
-  "scraped_at": "2026-11-22T11:21:34.809020+00:00",
+  "scraped_at": "2026-11-29T11:20:32.231689+00:00",
   "course_code": "MGTS7601",
   "class_code": "60276",
   "semester_code": "7460",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Organisation Case Study",
       "weight": "40%",
       "due_date": "8/11/2024 2:00 pm; 8/11/2024 2:00 pm"
@@ -135,7 +135,7 @@
       "id": "assessment-detail-2",
       "title": "Organisation Case Study",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "8/11/2024 2:00 pm 8/11/2024 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L05",

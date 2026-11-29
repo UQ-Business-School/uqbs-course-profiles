@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS2607-60445-7660",
-  "scraped_at": "2026-11-22T11:20:00.808305+00:00",
+  "scraped_at": "2026-11-29T11:19:00.357277+00:00",
   "course_code": "MGTS2607",
   "class_code": "60445",
   "semester_code": "7660",
@@ -81,7 +81,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Portfolio, Reflection",
+      "category": "Progressive assessment, Reflection",
       "title": "Critical Reflective Journal (Individual)",
       "weight": "30%",
       "due_date": "Week 6 - Week 10; Assessment task must be completed and submitted in your assigned tutorial session. This includes 5 submissions: Week 6 - week 10",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Critical Review Report (Individual)",
       "weight": "60%",
       "due_date": "Part A 28/08/2026 5:00 pm; Part B 9/11/2026 5:00 pm"
@@ -112,7 +112,7 @@
       "id": "assessment-detail-0",
       "title": "Critical Reflective Journal (Individual)",
       "mode": "Written",
-      "category": "Portfolio, Reflection",
+      "category": "Progressive assessment, Reflection",
       "weight": "30%",
       "due_date": "Week 6 - Week 10 Assessment task must be completed and submitted in your assigned tutorial session. This includes 5 submissions: Week 6 - week 10",
       "other_conditions": "Time limited, Secure. See the conditions definitions",
@@ -149,7 +149,7 @@
       "id": "assessment-detail-2",
       "title": "Critical Review Report (Individual)",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "60%",
       "due_date": "Part A 28/08/2026 5:00 pm Part B 9/11/2026 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

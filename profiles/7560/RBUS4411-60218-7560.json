@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/RBUS4411-60218-7560",
-  "scraped_at": "2026-11-22T11:26:02.443663+00:00",
+  "scraped_at": "2026-11-29T11:25:00.177736+00:00",
   "course_code": "RBUS4411",
   "class_code": "60218",
   "semester_code": "7560",
@@ -66,7 +66,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Written critique of industry research",
       "weight": "15%",
       "due_date": "8/10/2025 5:00 pm"
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "title": "Data analysis assignment - Part 1",
       "weight": "10%",
       "due_date": "Week 12; During Lecture Time",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "title": "Data analysis assignment - Part 2",
       "weight": "40%",
       "due_date": "11/11/2025 5:00 pm"
@@ -117,7 +117,7 @@
       "id": "assessment-detail-1",
       "title": "Written critique of industry research",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "15%",
       "due_date": "8/10/2025 5:00 pm",
       "learning_outcomes_assessed": "L01, L03",
@@ -149,7 +149,7 @@
       "id": "assessment-detail-3",
       "title": "Data analysis assignment - Part 1",
       "mode": "Written",
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "weight": "10%",
       "due_date": "Week 12 During Lecture Time",
       "other_conditions": "Time limited. See the conditions definitions",
@@ -167,7 +167,7 @@
       "id": "assessment-detail-4",
       "title": "Data analysis assignment - Part 2",
       "mode": "Written",
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "weight": "40%",
       "due_date": "11/11/2025 5:00 pm",
       "learning_outcomes_assessed": "L01, L02",

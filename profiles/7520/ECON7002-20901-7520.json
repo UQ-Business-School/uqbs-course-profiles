@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON7002-20901-7520",
-  "scraped_at": "2026-11-22T11:11:44.868057+00:00",
+  "scraped_at": "2026-11-29T11:11:04.949580+00:00",
   "course_code": "ECON7002",
   "class_code": "20901",
   "semester_code": "7520",
@@ -80,7 +80,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Quiz, Reflection",
+      "category": "Participation, Quiz, Reflection",
       "title": "Author, Moderate and Answer Questions via RiPPLE",
       "weight": "15% (3x5%)",
       "due_date": "4/04/2025 1:00 pm; 9/05/2025 1:00 pm; 30/05/2025 1:00 pm; See the description.",
@@ -113,7 +113,7 @@
       "id": "assessment-detail-0",
       "title": "Author, Moderate and Answer Questions via RiPPLE",
       "mode": "Written",
-      "category": "Participation/ Student contribution, Quiz, Reflection",
+      "category": "Participation, Quiz, Reflection",
       "weight": "15% (3x5%)",
       "due_date": "4/04/2025 1:00 pm 9/05/2025 1:00 pm 30/05/2025 1:00 pm See the description.",
       "other_conditions": "Time limited, Peer assessed, Peer assessment factor. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2050-60755-7660",
-  "scraped_at": "2026-11-22T11:10:06.112808+00:00",
+  "scraped_at": "2026-11-29T11:09:28.653686+00:00",
   "course_code": "ECON2050",
   "class_code": "60755",
   "semester_code": "7660",
@@ -92,19 +92,19 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Assignment 1",
       "weight": "16%",
       "due_date": "4/09/2026 4:00 pm"
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Assignment 2",
       "weight": "16%",
       "due_date": "6/10/2026 4:00 pm"
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Assignment 3",
       "weight": "16%",
       "due_date": "30/10/2026 4:00 pm"
@@ -124,7 +124,7 @@
       "id": "assessment-detail-0",
       "title": "Assignment 1",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "16%",
       "due_date": "4/09/2026 4:00 pm",
       "learning_outcomes_assessed": "L01, L02",
@@ -138,7 +138,7 @@
       "id": "assessment-detail-1",
       "title": "Assignment 2",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "16%",
       "due_date": "6/10/2026 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -152,7 +152,7 @@
       "id": "assessment-detail-2",
       "title": "Assignment 3",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "16%",
       "due_date": "30/10/2026 4:00 pm",
       "learning_outcomes_assessed": "L03, L04, L05",

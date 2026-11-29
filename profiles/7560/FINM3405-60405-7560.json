@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM3405-60405-7560",
-  "scraped_at": "2026-11-22T11:14:02.934278+00:00",
+  "scraped_at": "2026-11-29T11:13:15.710721+00:00",
   "course_code": "FINM3405",
   "class_code": "60405",
   "semester_code": "7560",
@@ -59,7 +59,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "title": "Team Project",
       "weight": "30% (Report 25%; Reflection 5%)",
       "due_date": "Group Report 24/10/2025 4:00 pm; Individual Reflective Piece 29/10/2025 4:00 pm; Peer Assessment 29/10/2025 4:00 pm",
@@ -93,7 +93,7 @@
       "id": "assessment-detail-0",
       "title": "Team Project",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "weight": "30% (Report 25%; Reflection 5%)",
       "due_date": "Group Report 24/10/2025 4:00 pm Individual Reflective Piece 29/10/2025 4:00 pm Peer Assessment 29/10/2025 4:00 pm",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

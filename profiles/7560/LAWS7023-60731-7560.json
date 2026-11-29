@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/LAWS7023-60731-7560",
-  "scraped_at": "2026-11-22T11:19:18.115151+00:00",
+  "scraped_at": "2026-11-29T11:18:20.427756+00:00",
   "course_code": "LAWS7023",
   "class_code": "60731",
   "semester_code": "7560",
@@ -71,7 +71,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "10% Assessable IL&AC Workshop Submission and Participation",
       "weight": "10%",
       "due_date": "11/08/2025 10:00 am; 18/08/2025 10:00 am; 25/08/2025 10:00 am; 13/10/2025 10:00 am; 20/10/2025 10:00 am",
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "15% IL&AC Assignment",
       "weight": "15%",
       "due_date": "8/09/2025 2:00 pm",
@@ -112,7 +112,7 @@
       "id": "assessment-detail-0",
       "title": "10% Assessable IL&AC Workshop Submission and Participation",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "10%",
       "due_date": "11/08/2025 10:00 am 18/08/2025 10:00 am 25/08/2025 10:00 am 13/10/2025 10:00 am 20/10/2025 10:00 am",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -129,7 +129,7 @@
       "id": "assessment-detail-1",
       "title": "15% IL&AC Assignment",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "15%",
       "due_date": "8/09/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

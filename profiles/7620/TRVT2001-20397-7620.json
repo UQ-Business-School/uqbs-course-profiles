@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TRVT2001-20397-7620",
-  "scraped_at": "2026-11-22T11:30:34.028618+00:00",
+  "scraped_at": "2026-11-29T11:29:28.440582+00:00",
   "course_code": "TRVT2001",
   "class_code": "20397",
   "semester_code": "7620",
@@ -65,13 +65,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Market Analysis",
       "weight": "35%",
       "due_date": "1/04/2026 1:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Poster",
+      "category": "Written assessment, Visual assessment",
       "title": "Marketing Plan",
       "weight": "35% 6 pages + co-pilot poster",
       "due_date": "21/05/2026 1:00 pm",
@@ -95,7 +95,7 @@
       "id": "assessment-detail-0",
       "title": "Market Analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "35%",
       "due_date": "1/04/2026 1:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",
@@ -109,7 +109,7 @@
       "id": "assessment-detail-1",
       "title": "Marketing Plan",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Poster",
+      "category": "Written assessment, Visual assessment",
       "weight": "35% 6 pages + co-pilot poster",
       "due_date": "21/05/2026 1:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

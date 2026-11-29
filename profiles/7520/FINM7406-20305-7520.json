@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM7406-20305-7520",
-  "scraped_at": "2026-11-22T11:16:20.434845+00:00",
+  "scraped_at": "2026-11-29T11:15:28.343365+00:00",
   "course_code": "FINM7406",
   "class_code": "20305",
   "semester_code": "7520",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Individual Project",
       "weight": "20%",
       "due_date": "15/05/2025 4:00 pm",
@@ -118,7 +118,7 @@
       "id": "assessment-detail-1",
       "title": "Individual Project",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "20%",
       "due_date": "15/05/2025 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

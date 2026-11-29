@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TRVT2002-60339-7460",
-  "scraped_at": "2026-11-22T11:30:35.783026+00:00",
+  "scraped_at": "2026-11-29T11:29:29.831403+00:00",
   "course_code": "TRVT2002",
   "class_code": "60339",
   "semester_code": "7460",
@@ -69,13 +69,13 @@
       "due_date": "29/07/2024 - 2/09/2024; During class times"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Sales Dialogue",
       "weight": "40% Individual; 2500-3000 words",
       "due_date": "13/09/2024 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Distribution Strategy",
       "weight": "40% Individual; 2500-3000 words",
       "due_date": "4/11/2024 2:00 pm"
@@ -100,7 +100,7 @@
       "id": "assessment-detail-1",
       "title": "Sales Dialogue",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40% Individual; 2500-3000 words",
       "due_date": "13/09/2024 2:00 pm",
       "learning_outcomes_assessed": "L01, L03",
@@ -114,7 +114,7 @@
       "id": "assessment-detail-2",
       "title": "Distribution Strategy",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40% Individual; 2500-3000 words",
       "due_date": "4/11/2024 2:00 pm",
       "learning_outcomes_assessed": "L02, L03, L04",

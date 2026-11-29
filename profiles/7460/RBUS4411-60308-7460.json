@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/RBUS4411-60308-7460",
-  "scraped_at": "2026-11-22T11:25:59.315454+00:00",
+  "scraped_at": "2026-11-29T11:24:56.659217+00:00",
   "course_code": "RBUS4411",
   "class_code": "60308",
   "semester_code": "7460",
@@ -58,25 +58,25 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Project Plan",
       "weight": "10%",
       "due_date": "13/08/2024 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Literature Review",
       "weight": "10%",
       "due_date": "30/08/2024 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Data collection and process",
       "weight": "20%",
       "due_date": "20/09/2024"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Project report",
       "weight": "60%",
       "due_date": "8/11/2024"
@@ -87,7 +87,7 @@
       "id": "assessment-detail-0",
       "title": "Project Plan",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "10%",
       "due_date": "13/08/2024 5:00 pm",
       "learning_outcomes_assessed": "L01, L04",
@@ -101,7 +101,7 @@
       "id": "assessment-detail-1",
       "title": "Literature Review",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "10%",
       "due_date": "30/08/2024 5:00 pm",
       "task_description": "This task involves a through literature review prepared individually by each student. More details will be provided on Blackboard and discussed in class. This assessment task evaluates students' abilities, skills, and knowledge without the aid of generative Artificial Intelligence (AI). Students are advised that the use of AI technologies to develop responses is strictly prohibited and may constitute student misconduct under the Student Code of Conduct. Read full task description Hide full task description",
@@ -114,7 +114,7 @@
       "id": "assessment-detail-2",
       "title": "Data collection and process",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "20/09/2024",
       "learning_outcomes_assessed": "L01, L03, L04",
@@ -128,7 +128,7 @@
       "id": "assessment-detail-3",
       "title": "Project report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "60%",
       "due_date": "8/11/2024",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

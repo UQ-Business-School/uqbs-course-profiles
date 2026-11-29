@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS1301-20128-7620",
-  "scraped_at": "2026-11-22T11:27:42.247219+00:00",
+  "scraped_at": "2026-11-29T11:26:46.196404+00:00",
   "course_code": "TIMS1301",
   "class_code": "20128",
   "semester_code": "7620",
@@ -58,13 +58,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration",
+      "category": "Written assessment, Practical/ Demonstration",
       "title": "Understanding the customer problem",
       "weight": "30%",
       "due_date": "2/04/2026 1:00 pm"
     },
     {
-      "category": "Presentation, Poster",
+      "category": "Presentation, Visual assessment",
       "title": "Developing a Business Opportunity Pitch & Journey",
       "weight": "40%",
       "due_date": "Week 12 - Week 12; Students are expected to present their pitch in their allocated workshop in Week 12",
@@ -90,7 +90,7 @@
       "id": "assessment-detail-0",
       "title": "Understanding the customer problem",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration",
+      "category": "Written assessment, Practical/ Demonstration",
       "weight": "30%",
       "due_date": "2/04/2026 1:00 pm",
       "learning_outcomes_assessed": "L01, L02",
@@ -104,7 +104,7 @@
       "id": "assessment-detail-1",
       "title": "Developing a Business Opportunity Pitch & Journey",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Presentation, Poster",
+      "category": "Presentation, Visual assessment",
       "weight": "40%",
       "due_date": "Week 12 - Week 12 Students are expected to present their pitch in their allocated workshop in Week 12",
       "other_conditions": "Peer assessed. See the conditions definitions",

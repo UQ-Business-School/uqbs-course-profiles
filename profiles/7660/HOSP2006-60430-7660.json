@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/HOSP2006-60430-7660",
-  "scraped_at": "2026-11-22T11:17:09.473780+00:00",
+  "scraped_at": "2026-11-29T11:16:14.602933+00:00",
   "course_code": "HOSP2006",
   "class_code": "60430",
   "semester_code": "7660",
@@ -67,7 +67,7 @@
       "due_date": "Written Reflection - 25/09/2026 1:00 pm; Oral Check-in / Viva - 26/10/2026; Oral Check-in; during your lecture or tutorial in Week 13. If not all Oral Check-ins can be completed within class hours, additional slots will be scheduled outside class hours on Monday in Week 13, so you must ensure your availability during this time."
     },
     {
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "title": "Weekly Online Simulation",
       "weight": "10%",
       "due_date": "Prior to the current round result is announced Week 7, Mon 11:59 pm; Prior to the current round result is announced Week 8, Mon 11:59 pm; Prior to the current round result is announced Week 9, Mon 11:59 pm; Prior to the current round result is announced Week 11, Mon 11:59 pm; Prior to the current round result is announced Week 12, Mon 11:59 pm",
@@ -105,7 +105,7 @@
       "id": "assessment-detail-1",
       "title": "Weekly Online Simulation",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "weight": "10%",
       "due_date": "Prior to the current round result is announced Week 7, Mon 11:59 pm Prior to the current round result is announced Week 8, Mon 11:59 pm Prior to the current round result is announced Week 9, Mon 11:59 pm Prior to the current round result is announced Week 11, Mon 11:59 pm Prior to the current round result is announced Week 12, Mon 11:59 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

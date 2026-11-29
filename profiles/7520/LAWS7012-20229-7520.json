@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/LAWS7012-20229-7520",
-  "scraped_at": "2026-11-22T11:19:07.835306+00:00",
+  "scraped_at": "2026-11-29T11:18:10.017106+00:00",
   "course_code": "LAWS7012",
   "class_code": "20229",
   "semester_code": "7520",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Legal Hypothetical",
       "weight": "30%",
       "due_date": "19/05/2025 5:00 pm",
@@ -146,7 +146,7 @@
       "id": "assessment-detail-2",
       "title": "Legal Hypothetical",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "19/05/2025 5:00 pm",
       "task_description": "The assignment is of a legal hypothetical/case study style. The scenario will be based on content covered in Topics 8 and 9 ( that is, capital gains tax ); however, students will be required to undertake further research in order to identify all of the applicable law. The advisory maximum word limit is 2,000 words (not including the words that form part of the provided answer template document) ; however, note that as a guide it is possible to provide a comprehensive yet succinct answer in around 1,400 to 1,800 words. The assignment facts and answer template document will be released at the start of Week 10, which means that students will have two weeks to complete the supplied answer template. Although this is a very generous amount of time, students are encouraged to begin working on their assignment early so they have plenty of time to proofread it and double-check any calculations before the due date. NOTE: The Assignment is an INDIVIDUAL assessment activity. That is, students must work alone on all aspects of their assignment submission including their analysis of the facts, research undertaken, application of the law, and write-up of their answer. This assessment task evaluates students' abilities, skills and knowledge without the aid of generative Artificial Intelligence (AI) or Machine Translation (MT). Students are advised that the use of AI or MT technologies to develop responses is strictly prohibited and may constitute student misconduct under the Student Code of Conduct Policy . Read full task description Hide full task description",

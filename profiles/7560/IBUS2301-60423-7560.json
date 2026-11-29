@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/IBUS2301-60423-7560",
-  "scraped_at": "2026-11-22T11:17:45.492598+00:00",
+  "scraped_at": "2026-11-29T11:16:49.712511+00:00",
   "course_code": "IBUS2301",
   "class_code": "60423",
   "semester_code": "7560",
@@ -62,7 +62,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "title": "Company Pitches",
       "weight": "25%",
       "due_date": "Pitch 1 Week 5,; Pitch 2 Week 9,; Pitches during your scheduled class, order of presentations to be discussed closer to scheduled classes.; Note that there are two sessions for IBUS2301 (1 on Monday and 1 on Tuesday).",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Case Study (Special Topics)",
       "weight": "15%",
       "due_date": "Week 8 Mon - Week 13 Tue; This assessment will run during 4 teaching weeks (W8, W11, W12, W13). The first assessment is scheduled for W8 because W10 (Monday's class) is the King's Birthday public holiday on the 6th October.",
@@ -106,7 +106,7 @@
       "id": "assessment-detail-0",
       "title": "Company Pitches",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "weight": "25%",
       "due_date": "Pitch 1 Week 5, Pitch 2 Week 9, Pitches during your scheduled class, order of presentations to be discussed closer to scheduled classes. Note that there are two sessions for IBUS2301 (1 on Monday and 1 on Tuesday).",
       "other_conditions": "Peer assessed, Work integrated learning. See the conditions definitions",
@@ -139,7 +139,7 @@
       "id": "assessment-detail-2",
       "title": "Case Study (Special Topics)",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "15%",
       "due_date": "Week 8 Mon - Week 13 Tue This assessment will run during 4 teaching weeks (W8, W11, W12, W13). The first assessment is scheduled for W8 because W10 (Monday's class) is the King's Birthday public holiday on the 6th October.",
       "other_conditions": "Peer assessed. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7329-60274-7460",
-  "scraped_at": "2026-11-22T11:21:26.136443+00:00",
+  "scraped_at": "2026-11-29T11:20:22.609692+00:00",
   "course_code": "MGTS7329",
   "class_code": "60274",
   "semester_code": "7460",
@@ -64,7 +64,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution, Presentation, Reflection",
+      "category": "Written assessment, Participation, Presentation, Reflection",
       "title": "Group Cross-Cultural Reflection & Emic Analysis",
       "weight": "40%",
       "due_date": "Written Assessment 25/07/2024 - 29/08/2024; Presentation Slides 5/09/2024 - 3/10/2024; Take-Away Lesson 5/09/2024 - 3/10/2024",
@@ -94,7 +94,7 @@
       "id": "assessment-detail-0",
       "title": "Group Cross-Cultural Reflection & Emic Analysis",
       "mode": "Oral, Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution, Presentation, Reflection",
+      "category": "Written assessment, Participation, Presentation, Reflection",
       "weight": "40%",
       "due_date": "Written Assessment 25/07/2024 - 29/08/2024 Presentation Slides 5/09/2024 - 3/10/2024 Take-Away Lesson 5/09/2024 - 3/10/2024",
       "other_conditions": "Time limited, Peer assessed, Longitudinal. See the conditions definitions",

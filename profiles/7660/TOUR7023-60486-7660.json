@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR7023-60486-7660",
-  "scraped_at": "2026-11-22T11:29:54.537710+00:00",
+  "scraped_at": "2026-11-29T11:28:51.717752+00:00",
   "course_code": "TOUR7023",
   "class_code": "60486",
   "semester_code": "7660",
@@ -63,7 +63,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Poster",
+      "category": "Participation, Visual assessment",
       "title": "Tourism Destination Assessment: Audit, Infographic and Panel Discussion",
       "weight": "50%",
       "due_date": "Part A - Spreadsheet - 2/09/2026 2:00 pm; Part B - Infographic - 2/09/2026 2:00 pm; Part C - Panel Discussion - During Class - 7/09/2026",
@@ -84,7 +84,7 @@
       "id": "assessment-detail-0",
       "title": "Tourism Destination Assessment: Audit, Infographic and Panel Discussion",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Participation/ Student contribution, Poster",
+      "category": "Participation, Visual assessment",
       "weight": "50%",
       "due_date": "Part A - Spreadsheet - 2/09/2026 2:00 pm Part B - Infographic - 2/09/2026 2:00 pm Part C - Panel Discussion - During Class - 7/09/2026",
       "other_conditions": "Time limited, Secure. See the conditions definitions",

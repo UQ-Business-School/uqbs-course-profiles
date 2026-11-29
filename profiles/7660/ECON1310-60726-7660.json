@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON1310-60726-7660",
-  "scraped_at": "2026-11-22T11:09:36.383999+00:00",
+  "scraped_at": "2026-11-29T11:09:02.771994+00:00",
   "course_code": "ECON1310",
   "class_code": "60726",
   "semester_code": "7660",
@@ -140,7 +140,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution",
+      "category": "Participation",
       "title": "In-Tutorial Assessment",
       "weight": "40% Best 6 out of 10.",
       "due_date": "During a student's signed on tutorial 3/08/2026 - 30/10/2026; At the end of each tutorial. Note that due to public holidays there will be; no in-tutorial assessment in weeks 3 and 10.",
@@ -165,7 +165,7 @@
       "id": "assessment-detail-0",
       "title": "In-Tutorial Assessment",
       "mode": "Written",
-      "category": "Participation/ Student contribution",
+      "category": "Participation",
       "weight": "40% Best 6 out of 10.",
       "due_date": "During a student's signed on tutorial 3/08/2026 - 30/10/2026 At the end of each tutorial. Note that due to public holidays there will be no in-tutorial assessment in weeks 3 and 10.",
       "other_conditions": "Secure. See the conditions definitions",

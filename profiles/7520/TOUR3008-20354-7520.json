@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR3008-20354-7520",
-  "scraped_at": "2026-11-22T11:29:10.055328+00:00",
+  "scraped_at": "2026-11-29T11:28:10.526150+00:00",
   "course_code": "TOUR3008",
   "class_code": "20354",
   "semester_code": "7520",
@@ -67,13 +67,13 @@
       "due_date": "28/03/2025 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Service Experience Report",
       "weight": "30%",
       "due_date": "12/05/2025 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Examination",
+      "category": "Written assessment, Examination",
       "title": "Final Examination - Written (Problem solving using service management principles)",
       "weight": "50%",
       "due_date": "End of Semester Exam Period; 7/06/2025 - 21/06/2025",
@@ -102,7 +102,7 @@
       "id": "assessment-detail-1",
       "title": "Service Experience Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "12/05/2025 2:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",
@@ -117,7 +117,7 @@
       "id": "assessment-detail-2",
       "title": "Final Examination - Written (Problem solving using service management principles)",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Examination",
+      "category": "Written assessment, Examination",
       "weight": "50%",
       "due_date": "End of Semester Exam Period 7/06/2025 - 21/06/2025",
       "other_conditions": "Time limited. See the conditions definitions",

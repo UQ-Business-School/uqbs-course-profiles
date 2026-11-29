@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG7505-60454-7560",
-  "scraped_at": "2026-11-22T11:25:09.294962+00:00",
+  "scraped_at": "2026-11-29T11:24:06.312244+00:00",
   "course_code": "MKTG7505",
   "class_code": "60454",
   "semester_code": "7560",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "category": "Creative Production/ Exhibition, Paper/ Report/ Annotation",
+      "category": "Creative Production/ Exhibition, Written assessment",
       "title": "Major project: Concept testing report (video)",
       "weight": "30%",
       "due_date": "17/10/2025 5:00 pm",
@@ -145,7 +145,7 @@
       "id": "assessment-detail-2",
       "title": "Major project: Concept testing report (video)",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Creative Production/ Exhibition, Paper/ Report/ Annotation",
+      "category": "Creative Production/ Exhibition, Written assessment",
       "weight": "30%",
       "due_date": "17/10/2025 5:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

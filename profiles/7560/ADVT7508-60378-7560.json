@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ADVT7508-60378-7560",
-  "scraped_at": "2026-11-22T11:04:34.774884+00:00",
+  "scraped_at": "2026-11-29T11:04:25.157057+00:00",
   "course_code": "ADVT7508",
   "class_code": "60378",
   "semester_code": "7560",
@@ -76,7 +76,7 @@
       "due_date": "22/09/2025 3:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Creative Brief and Pitch Presentation",
       "weight": "60% (Brief 40%; Presentation 20%)",
       "due_date": "31/10/2025 3:00 pm"
@@ -101,7 +101,7 @@
       "id": "assessment-detail-1",
       "title": "Creative Brief and Pitch Presentation",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "60% (Brief 40%; Presentation 20%)",
       "due_date": "31/10/2025 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

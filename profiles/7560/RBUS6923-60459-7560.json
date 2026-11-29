@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/RBUS6923-60459-7560",
-  "scraped_at": "2026-11-22T11:26:38.780630+00:00",
+  "scraped_at": "2026-11-29T11:25:40.238426+00:00",
   "course_code": "RBUS6923",
   "class_code": "60459",
   "semester_code": "7560",
@@ -63,13 +63,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Workshop Mastery & Manuscript Critiques",
       "weight": "45%",
       "due_date": "Week 2 - Week 13; These reports are due by 9:00 AM on the day of the seminar workshop, to be submitted before the beginning of class.; You must also submit a revised or updated version of 3 \"referee's\" reports by 12 noon on the Monday following the workshop. The revised report should incorporate the issues raised by both the presenter and the workshop participants, and the responses of the presenter."
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Data Analysis Assignment",
       "weight": "10%",
       "due_date": "17/10/2025 2:00 pm"
@@ -90,7 +90,7 @@
       "id": "assessment-detail-0",
       "title": "Workshop Mastery & Manuscript Critiques",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "45%",
       "due_date": "Week 2 - Week 13 These reports are due by 9:00 AM on the day of the seminar workshop, to be submitted before the beginning of class. You must also submit a revised or updated version of 3 \"referee's\" reports by 12 noon on the Monday following the workshop. The revised report should incorporate the issues raised by both the presenter and the workshop participants, and the responses of the presenter.",
       "learning_outcomes_assessed": "L01, L02, L03, L04",
@@ -104,7 +104,7 @@
       "id": "assessment-detail-1",
       "title": "Data Analysis Assignment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "10%",
       "due_date": "17/10/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L04",

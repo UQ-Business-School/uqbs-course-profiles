@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/EIBS7303-60408-7660",
-  "scraped_at": "2026-11-22T11:12:23.521359+00:00",
+  "scraped_at": "2026-11-29T11:11:43.848838+00:00",
   "course_code": "EIBS7303",
   "class_code": "60408",
   "semester_code": "7660",
@@ -59,7 +59,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "In-Class Activities",
       "weight": "40%",
       "due_date": "Team Based Activity #1 - 28/08/2026; Team Based Activity #2 - 4/09/2026; Team Based Activity #3 - 11/09/2026; Team Based Activity #4 - 18/09/2026",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Group Report",
       "weight": "30%",
       "due_date": "23/10/2026 3:00 pm",
@@ -90,7 +90,7 @@
       "id": "assessment-detail-0",
       "title": "In-Class Activities",
       "mode": "Activity/ Performance, Oral",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "40%",
       "due_date": "Team Based Activity #1 - 28/08/2026 Team Based Activity #2 - 4/09/2026 Team Based Activity #3 - 11/09/2026 Team Based Activity #4 - 18/09/2026",
       "other_conditions": "Time limited, Secure. See the conditions definitions",
@@ -108,7 +108,7 @@
       "id": "assessment-detail-1",
       "title": "Group Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "23/10/2026 3:00 pm",
       "task_description": "The team project focuses on writing a consulting report that appraises the history of the focal organisation and the pathways available to building innovation capabilities. Students will use theoretical frameworks to assist with analysing and interpreting the organisation and recommend actionable steps to build a more innovative organisation. A peer assessment is required to be submitted via a Peer Assessment tool in Blackboard. Read full task description Hide full task description",

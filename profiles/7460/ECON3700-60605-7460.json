@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3700-60605-7460",
-  "scraped_at": "2026-11-22T11:11:24.970028+00:00",
+  "scraped_at": "2026-11-29T11:10:46.877243+00:00",
   "course_code": "ECON3700",
   "class_code": "60605",
   "semester_code": "7460",
@@ -82,7 +82,7 @@
       "due_date": "23/08/2024 4:00 pm; 20/09/2024 4:00 pm; 25/10/2024 4:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Applied Case Study",
       "weight": "35%",
       "due_date": "4/11/2024 3:00 pm"
@@ -122,7 +122,7 @@
       "id": "assessment-detail-2",
       "title": "Applied Case Study",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "35%",
       "due_date": "4/11/2024 3:00 pm",
       "other_conditions": "Work integrated learning. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN7209-64239-7460",
-  "scraped_at": "2026-11-22T11:08:34.039178+00:00",
+  "scraped_at": "2026-11-29T11:08:01.803830+00:00",
   "course_code": "BSAN7209",
   "class_code": "64239",
   "semester_code": "7460",
@@ -54,7 +54,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Business Case with Pitch",
       "weight": "40%",
       "due_date": "3/09/2024 3:00 pm; The above due date and time is when the report and video of the pitch is due.; Team pitches will be presented utilising the team’s video during the live session either this week or next.",
@@ -80,7 +80,7 @@
       "id": "assessment-detail-0",
       "title": "Business Case with Pitch",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "40%",
       "due_date": "3/09/2024 3:00 pm The above due date and time is when the report and video of the pitch is due. Team pitches will be presented utilising the team’s video during the live session either this week or next.",
       "other_conditions": "Peer assessed. See the conditions definitions",

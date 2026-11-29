@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM2202-20268-7520",
-  "scraped_at": "2026-11-22T11:05:09.532338+00:00",
+  "scraped_at": "2026-11-29T11:04:57.223367+00:00",
   "course_code": "BISM2202",
   "class_code": "20268",
   "semester_code": "7520",
@@ -72,7 +72,7 @@
       "due_date": "29/04/2025 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Business Analytics Case Study",
       "weight": "40%",
       "due_date": "26/05/2025 2:00 pm"
@@ -107,7 +107,7 @@
       "id": "assessment-detail-1",
       "title": "Business Analytics Case Study",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "26/05/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

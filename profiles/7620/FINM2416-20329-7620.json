@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM2416-20329-7620",
-  "scraped_at": "2026-11-22T11:13:45.131645+00:00",
+  "scraped_at": "2026-11-29T11:12:58.084407+00:00",
   "course_code": "FINM2416",
   "class_code": "20329",
   "semester_code": "7620",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Role play/ Simulation",
+      "category": "Written assessment, Simulation",
       "title": "Equity Valuation and Portfolio Simulation",
       "weight": "35%",
       "due_date": "Individual equity valuation report submission 23/03/2026 - 2/04/2026; Group initial portfolio holding period 2/04/2026 - 23/04/2026; Group revision of portfolio 24/04/2026 - 24/04/2026; New revised portfolio holding period 24/04/2026 - 8/05/2026; Group portfolio simulation report submission 9/05/2026 - 14/05/2026",
@@ -119,7 +119,7 @@
       "id": "assessment-detail-1",
       "title": "Equity Valuation and Portfolio Simulation",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Role play/ Simulation",
+      "category": "Written assessment, Simulation",
       "weight": "35%",
       "due_date": "Individual equity valuation report submission 23/03/2026 - 2/04/2026 Group initial portfolio holding period 2/04/2026 - 23/04/2026 Group revision of portfolio 24/04/2026 - 24/04/2026 New revised portfolio holding period 24/04/2026 - 8/05/2026 Group portfolio simulation report submission 9/05/2026 - 14/05/2026",
       "other_conditions": "Peer assessed, Work integrated learning, Longitudinal. See the conditions definitions",

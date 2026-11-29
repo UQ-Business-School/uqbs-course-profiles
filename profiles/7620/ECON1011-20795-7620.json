@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON1011-20795-7620",
-  "scraped_at": "2026-11-22T11:09:16.394860+00:00",
+  "scraped_at": "2026-11-29T11:08:42.448397+00:00",
   "course_code": "ECON1011",
   "class_code": "20795",
   "semester_code": "7620",
@@ -111,7 +111,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Quiz",
+      "category": "Participation, Quiz",
       "title": "Author, Moderate and Answer Questions via RiPPLE",
       "weight": "15% (3 x 5%)",
       "due_date": "Round 1 30/03/2026 2:00 pm; Round 2 5/05/2026 2:00 pm; Round 3 25/05/2026 2:00 pm",
@@ -141,7 +141,7 @@
       "id": "assessment-detail-0",
       "title": "Author, Moderate and Answer Questions via RiPPLE",
       "mode": "Written",
-      "category": "Participation/ Student contribution, Quiz",
+      "category": "Participation, Quiz",
       "weight": "15% (3 x 5%)",
       "due_date": "Round 1 30/03/2026 2:00 pm Round 2 5/05/2026 2:00 pm Round 3 25/05/2026 2:00 pm",
       "other_conditions": "Peer assessed, Longitudinal. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7309-22411-7620",
-  "scraped_at": "2026-11-22T11:21:24.744675+00:00",
+  "scraped_at": "2026-11-29T11:20:20.751529+00:00",
   "course_code": "MGTS7309",
   "class_code": "22411",
   "semester_code": "7620",
@@ -62,7 +62,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Essay/ Critique, Participation/ Student contribution",
+      "category": "Essay/ Critique, Participation",
       "title": "Case Studies",
       "weight": "60%",
       "due_date": "Case Study 1 13/03/2026; Case Study 2 27/03/2026; Case Study 3 24/04/2026; Case Study 4 8/05/2026; During Class",
@@ -89,7 +89,7 @@
       "id": "assessment-detail-0",
       "title": "Case Studies",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Essay/ Critique, Participation/ Student contribution",
+      "category": "Essay/ Critique, Participation",
       "weight": "60%",
       "due_date": "Case Study 1 13/03/2026 Case Study 2 27/03/2026 Case Study 3 24/04/2026 Case Study 4 8/05/2026 During Class",
       "other_conditions": "Peer assessed, Secure. See the conditions definitions",

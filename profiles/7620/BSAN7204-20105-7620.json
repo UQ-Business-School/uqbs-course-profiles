@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN7204-20105-7620",
-  "scraped_at": "2026-11-22T11:08:11.376773+00:00",
+  "scraped_at": "2026-11-29T11:07:39.938964+00:00",
   "course_code": "BSAN7204",
   "class_code": "20105",
   "semester_code": "7620",
@@ -64,7 +64,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Exploratory Data Analysis",
       "weight": "30%",
       "due_date": "27/03/2026 3:00 pm",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Analytics Practice",
       "weight": "20%",
       "due_date": "22/05/2026 3:00 pm",
@@ -92,7 +92,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Technical Report",
       "weight": "40%",
       "due_date": "29/05/2026 3:00 pm",
@@ -106,7 +106,7 @@
       "id": "assessment-detail-0",
       "title": "Exploratory Data Analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "27/03/2026 3:00 pm",
       "learning_outcomes_assessed": "L01",
@@ -123,7 +123,7 @@
       "id": "assessment-detail-1",
       "title": "Analytics Practice",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "20%",
       "due_date": "22/05/2026 3:00 pm",
       "learning_outcomes_assessed": "L01, L02",
@@ -159,7 +159,7 @@
       "id": "assessment-detail-3",
       "title": "Technical Report",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "29/05/2026 3:00 pm",
       "learning_outcomes_assessed": "L02, L03",

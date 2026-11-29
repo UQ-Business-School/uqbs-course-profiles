@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM3208-60396-7660",
-  "scraped_at": "2026-11-22T11:05:46.742734+00:00",
+  "scraped_at": "2026-11-29T11:05:31.751662+00:00",
   "course_code": "BISM3208",
   "class_code": "60396",
   "semester_code": "7660",
@@ -70,7 +70,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Practical/ Demonstration, Presentation",
+      "category": "Participation, Practical/ Demonstration, Presentation",
       "title": "Emerging Technology: Team presentation",
       "weight": "10%",
       "due_date": "Week 4 - Week 6; Team presentation will be held during class of your assigned week.",
@@ -112,7 +112,7 @@
       "id": "assessment-detail-0",
       "title": "Emerging Technology: Team presentation",
       "mode": "Oral",
-      "category": "Participation/ Student contribution, Practical/ Demonstration, Presentation",
+      "category": "Participation, Practical/ Demonstration, Presentation",
       "weight": "10%",
       "due_date": "Week 4 - Week 6 Team presentation will be held during class of your assigned week.",
       "other_conditions": "Time limited, Peer assessment factor. See the conditions definitions",

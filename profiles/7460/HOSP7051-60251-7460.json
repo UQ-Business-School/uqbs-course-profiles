@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/HOSP7051-60251-7460",
-  "scraped_at": "2026-11-22T11:17:29.307675+00:00",
+  "scraped_at": "2026-11-29T11:16:34.913317+00:00",
   "course_code": "HOSP7051",
   "class_code": "60251",
   "semester_code": "7460",
@@ -59,7 +59,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Presentation, Product/ Design",
+      "category": "Participation, Presentation, Product/ Design",
       "title": "Student-Led Mini-Industry Forum Assessment",
       "weight": "50% (40% group + 10% individual)",
       "due_date": "Week 4 - Week 10",
@@ -83,7 +83,7 @@
       "id": "assessment-detail-0",
       "title": "Student-Led Mini-Industry Forum Assessment",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Participation/ Student contribution, Presentation, Product/ Design",
+      "category": "Participation, Presentation, Product/ Design",
       "weight": "50% (40% group + 10% individual)",
       "due_date": "Week 4 - Week 10",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

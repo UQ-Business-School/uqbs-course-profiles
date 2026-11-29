@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN3210-60212-7460",
-  "scraped_at": "2026-11-22T11:07:47.880421+00:00",
+  "scraped_at": "2026-11-29T11:07:16.330595+00:00",
   "course_code": "BSAN3210",
   "class_code": "60212",
   "semester_code": "7460",
@@ -68,13 +68,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Assessment 1 (A1)",
       "weight": "20%",
       "due_date": "6/09/2024 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Assessment 2 (A2)",
       "weight": "50%",
       "due_date": "25/10/2024 5:00 pm"
@@ -91,7 +91,7 @@
       "id": "assessment-detail-0",
       "title": "Assessment 1 (A1)",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "20%",
       "due_date": "6/09/2024 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",
@@ -105,7 +105,7 @@
       "id": "assessment-detail-1",
       "title": "Assessment 2 (A2)",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "50%",
       "due_date": "25/10/2024 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

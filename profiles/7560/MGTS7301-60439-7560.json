@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7301-60439-7560",
-  "scraped_at": "2026-11-22T11:21:04.332854+00:00",
+  "scraped_at": "2026-11-29T11:20:02.775577+00:00",
   "course_code": "MGTS7301",
   "class_code": "60439",
   "semester_code": "7560",
@@ -63,13 +63,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Strategic analysis",
       "weight": "30%",
       "due_date": "8/09/2025 1:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration",
+      "category": "Written assessment, Practical/ Demonstration",
       "title": "Business Tools For Making Decisions",
       "weight": "30%",
       "due_date": "14/10/2025 1:00 pm",
@@ -93,7 +93,7 @@
       "id": "assessment-detail-0",
       "title": "Strategic analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "8/09/2025 1:00 pm",
       "learning_outcomes_assessed": "L01, L03, L04",
@@ -107,7 +107,7 @@
       "id": "assessment-detail-1",
       "title": "Business Tools For Making Decisions",
       "mode": "Activity/ Performance, Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration",
+      "category": "Written assessment, Practical/ Demonstration",
       "weight": "30%",
       "due_date": "14/10/2025 1:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

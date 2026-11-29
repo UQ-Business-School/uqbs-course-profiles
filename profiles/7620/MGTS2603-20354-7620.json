@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS2603-20354-7620",
-  "scraped_at": "2026-11-22T11:19:43.587877+00:00",
+  "scraped_at": "2026-11-29T11:18:44.218268+00:00",
   "course_code": "MGTS2603",
   "class_code": "20354",
   "semester_code": "7620",
@@ -84,7 +84,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "title": "Leadership in the 21st Century",
       "weight": "30%",
       "due_date": "8/05/2026 2:00 pm",
@@ -93,7 +93,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "title": "Leadership Development Plan",
       "weight": "40%",
       "due_date": "29/05/2026 2:00 pm"
@@ -123,7 +123,7 @@
       "id": "assessment-detail-1",
       "title": "Leadership in the 21st Century",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "weight": "30%",
       "due_date": "8/05/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L05",
@@ -140,7 +140,7 @@
       "id": "assessment-detail-2",
       "title": "Leadership Development Plan",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "weight": "40%",
       "due_date": "29/05/2026 2:00 pm",
       "learning_outcomes_assessed": "L02, L04, L05",

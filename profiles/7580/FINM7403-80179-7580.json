@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM7403-80179-7580",
-  "scraped_at": "2026-11-22T11:16:06.499780+00:00",
+  "scraped_at": "2026-11-29T11:15:13.103787+00:00",
   "course_code": "FINM7403",
   "class_code": "80179",
   "semester_code": "7580",
@@ -84,7 +84,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Research Report--individual submissions",
       "weight": "25%",
       "due_date": "23/01/2026 4:00 pm",
@@ -127,7 +127,7 @@
       "id": "assessment-detail-1",
       "title": "Research Report--individual submissions",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "23/01/2026 4:00 pm",
       "learning_outcomes_assessed": "L01, L03, L05",

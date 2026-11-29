@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7612-60282-7460",
-  "scraped_at": "2026-11-22T11:22:24.096042+00:00",
+  "scraped_at": "2026-11-29T11:21:22.785210+00:00",
   "course_code": "MGTS7612",
   "class_code": "60282",
   "semester_code": "7460",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "category": "Portfolio",
+      "category": "Progressive assessment",
       "title": "Recruitment & Selection Strategy Portfolio",
       "weight": "40%",
       "due_date": "30/09/2024 4:00 pm",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Recruitment & Selection Strategy Report",
       "weight": "40%",
       "due_date": "14/10/2024 4:00 pm"
@@ -120,7 +120,7 @@
       "id": "assessment-detail-1",
       "title": "Recruitment & Selection Strategy Portfolio",
       "mode": "Oral, Written",
-      "category": "Portfolio",
+      "category": "Progressive assessment",
       "weight": "40%",
       "due_date": "30/09/2024 4:00 pm",
       "other_conditions": "Peer assessment factor, Longitudinal. See the conditions definitions",
@@ -139,7 +139,7 @@
       "id": "assessment-detail-2",
       "title": "Recruitment & Selection Strategy Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "14/10/2024 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

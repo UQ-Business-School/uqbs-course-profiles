@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/LAWS7023-60719-7660",
-  "scraped_at": "2026-11-22T11:19:21.389329+00:00",
+  "scraped_at": "2026-11-29T11:18:23.613171+00:00",
   "course_code": "LAWS7023",
   "class_code": "60719",
   "semester_code": "7660",
@@ -67,7 +67,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "25% Assessable IL&AC Workshop Submissions",
       "weight": "25%",
       "due_date": "12/08/2026 - 22/10/2026",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Tutorial/ Problem Set",
+      "category": "Written assessment, Problem set",
       "title": "25% In-Class Assessment Task",
       "weight": "25%",
       "due_date": "Week 9",
@@ -100,7 +100,7 @@
       "id": "assessment-detail-0",
       "title": "25% Assessable IL&AC Workshop Submissions",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "25%",
       "due_date": "12/08/2026 - 22/10/2026",
       "other_conditions": "Secure. See the conditions definitions",
@@ -117,7 +117,7 @@
       "id": "assessment-detail-1",
       "title": "25% In-Class Assessment Task",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Tutorial/ Problem Set",
+      "category": "Written assessment, Problem set",
       "weight": "25%",
       "due_date": "Week 9",
       "other_conditions": "Secure. See the conditions definitions",

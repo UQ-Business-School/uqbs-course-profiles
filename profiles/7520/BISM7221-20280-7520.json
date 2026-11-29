@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7221-20280-7520",
-  "scraped_at": "2026-11-22T11:06:40.687518+00:00",
+  "scraped_at": "2026-11-29T11:06:15.870447+00:00",
   "course_code": "BISM7221",
   "class_code": "20280",
   "semester_code": "7520",
@@ -103,7 +103,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Business Consulting Report (IS Recommendations)",
       "weight": "50%",
       "due_date": "11/06/2025 3:00 pm"
@@ -147,7 +147,7 @@
       "id": "assessment-detail-2",
       "title": "Business Consulting Report (IS Recommendations)",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "50%",
       "due_date": "11/06/2025 3:00 pm",
       "task_description": "This is an individual assignment. Students will use their understanding from the course of IT governance, fraud detection, and internal controls to prepare a Business Consulting Report with recommendations that improve business performance. This report is derived from a case organisation described in the Assignment Specification. The Business Consulting Report will require analytical skills to assess the case organisation's portfolio of IT governance mechanisms, consider the potential for fraud arising from weaknesses in the internal control mechanisms, document any findings of fraud, and how to improve organisational performance through recommendations that strengthen the internal controls environment. The report will document the project rationale and approach, findings, and key recommendations for IT governance, fraud prevention, and the IT general controls environment. The report is a cohesive document that can be communicated to the (fictional) client. The results are communicated as a Business Consulting Report of 8 to 12 pages in length (excluding appendices). Students are to use SQL data analytic techniques discussed in tutorials for fraud detection work and use Excel data visualisations to highlight their findings in the report. These visualisations should be to a high standard. Software Required: PostgreSQL is available as open source software for installation on your own computer PostgreSQL is not installed on the University's computer laboratories Excel is available as part of the Office 365 package available to students free-of-charge for installation on their own computer Key to success in this assessment is a professional Business Consulting Report that demonstrates completeness, attention to detail, insightful analysis, and clear communication. AI Statement: This task has been designed to be challenging, authentic and complex. Whilst students may use AI technologies, successful completion of assessment in this course will require students to critically engage in specific contexts and tasks for which artificial intelligence will provide only limited support and guidance. A failure to reference generative AI use may constitute student misconduct under the Student Code of Conduct. To pass this assessment, students will be required to demonstrate detailed comprehension of their written submission independent of AI tools. Further information regarding this assessment is provided in the Assessment Guideline. Read full task description Hide full task description",

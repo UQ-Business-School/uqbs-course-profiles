@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR1004-60481-7660",
-  "scraped_at": "2026-11-22T11:29:08.702139+00:00",
+  "scraped_at": "2026-11-29T11:28:09.140162+00:00",
   "course_code": "TOUR1004",
   "class_code": "60481",
   "semester_code": "7660",
@@ -65,7 +65,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Test bank exercises",
       "weight": "10%",
       "due_date": "Week 3 Wed - Week 10 Wed; Weekly from Week 3 to Week 10.",
@@ -100,7 +100,7 @@
       "id": "assessment-detail-0",
       "title": "Test bank exercises",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "10%",
       "due_date": "Week 3 Wed - Week 10 Wed Weekly from Week 3 to Week 10.",
       "task_description": "The test-bank exercises, consisting of 7 chapters, are designed to assist students with self-practice and self-learning. Students can choose which chapters they want to complete and submit. Multiple attempts per chapter are allowed. Students will be awarded two (2) points upon completing one chapter (provided more than 80% of the questions have been answered correctly). A maximum of 10 points for this assessment in the final grade is awarded if students complete at least five (5) chapters throughout the semester. A test bank, consisting of practical questions that integrate economic concepts and tourism issues, is adopted to assist students with self-practice and self-learning. It includes (1) basic questions that allow students to better comprehend the theory and concepts, and (2) advanced applied questions that discuss the impacts of COVID-19, sustainability, and global mega trends on tourism, businesses, and policies. Students need to engage with the test bank weekly, starting from week 3 to week 10. Each weekly test bank, consisting of 10 multiple-choice questions and two to three open-ended questions, is designed to align with the lecture taught that week. This allows students to review the concepts and test their knowledge by working with the questions. Correct answers will be provided once students submit their responses. Read full task description Hide full task description",

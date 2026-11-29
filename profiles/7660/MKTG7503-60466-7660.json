@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG7503-60466-7660",
-  "scraped_at": "2026-11-22T11:24:58.218451+00:00",
+  "scraped_at": "2026-11-29T11:23:55.824629+00:00",
   "course_code": "MKTG7503",
   "class_code": "60466",
   "semester_code": "7660",
@@ -66,7 +66,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Presentation, Poster",
+      "category": "Presentation, Visual assessment",
       "title": "Assessment 1: Poster Presentation",
       "weight": "25%",
       "due_date": "Poster 7/09/2026 3:00 pm; Presentation During Tutorial 7/09/2026",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Assessment 2: Research Report (Group project)",
       "weight": "45%",
       "due_date": "23/10/2026 3:00 pm",
@@ -100,7 +100,7 @@
       "id": "assessment-detail-0",
       "title": "Assessment 1: Poster Presentation",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Presentation, Poster",
+      "category": "Presentation, Visual assessment",
       "weight": "25%",
       "due_date": "Poster 7/09/2026 3:00 pm Presentation During Tutorial 7/09/2026",
       "other_conditions": "Time limited. See the conditions definitions",
@@ -118,7 +118,7 @@
       "id": "assessment-detail-1",
       "title": "Assessment 2: Research Report (Group project)",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "45%",
       "due_date": "23/10/2026 3:00 pm",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

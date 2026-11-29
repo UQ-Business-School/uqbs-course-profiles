@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7303-60273-7460",
-  "scraped_at": "2026-11-22T11:21:09.342383+00:00",
+  "scraped_at": "2026-11-29T11:20:06.910100+00:00",
   "course_code": "MGTS7303",
   "class_code": "60273",
   "semester_code": "7460",
@@ -72,13 +72,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Case study analysis",
       "weight": "30% Individual",
       "due_date": "26/08/2024 1:00 pm"
     },
     {
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "title": "Simulation of strategic choice",
       "weight": "40% Group",
       "due_date": "2/09/2024 - 4/10/2024; Week 7, 8, 9 and 10 during semester.",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "title": "Reflection Report",
       "weight": "30% Individual",
       "due_date": "4/11/2024 1:00 pm"
@@ -98,7 +98,7 @@
       "id": "assessment-detail-0",
       "title": "Case study analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30% Individual",
       "due_date": "26/08/2024 1:00 pm",
       "learning_outcomes_assessed": "L01, L02, L05",
@@ -112,7 +112,7 @@
       "id": "assessment-detail-1",
       "title": "Simulation of strategic choice",
       "mode": "Activity/ Performance",
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "weight": "40% Group",
       "due_date": "2/09/2024 - 4/10/2024 Week 7, 8, 9 and 10 during semester.",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L06",
@@ -129,7 +129,7 @@
       "id": "assessment-detail-2",
       "title": "Reflection Report",
       "mode": "Activity/ Performance",
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "weight": "30% Individual",
       "due_date": "4/11/2024 1:00 pm",
       "learning_outcomes_assessed": "L02, L04",

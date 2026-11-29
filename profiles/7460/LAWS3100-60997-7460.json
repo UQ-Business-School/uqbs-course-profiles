@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/LAWS3100-60997-7460",
-  "scraped_at": "2026-11-22T11:18:48.971787+00:00",
+  "scraped_at": "2026-11-29T11:17:52.774675+00:00",
   "course_code": "LAWS3100",
   "class_code": "60997",
   "semester_code": "7460",
@@ -70,7 +70,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Tutorial assessment",
       "weight": "10%",
       "due_date": "Week 2 Mon - Week 13 Mon; See Task Description and Submission Guidelines",
@@ -102,7 +102,7 @@
       "id": "assessment-detail-0",
       "title": "Tutorial assessment",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "10%",
       "due_date": "Week 2 Mon - Week 13 Mon See Task Description and Submission Guidelines",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

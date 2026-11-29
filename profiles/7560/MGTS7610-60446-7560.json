@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7610-60446-7560",
-  "scraped_at": "2026-11-22T11:22:16.644568+00:00",
+  "scraped_at": "2026-11-29T11:21:14.711484+00:00",
   "course_code": "MGTS7610",
   "class_code": "60446",
   "semester_code": "7560",
@@ -122,7 +122,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Essay/ Critique, Participation/ Student contribution",
+      "category": "Written assessment, Essay/ Critique, Participation",
       "title": "Structured independent study (using RiPPLE)",
       "weight": "15%",
       "due_date": "Week 1 - Week 10; All tasks for this assessment item are due by 5:00pm at the end of indicated week.",
@@ -185,7 +185,7 @@
       "id": "assessment-detail-3",
       "title": "Structured independent study (using RiPPLE)",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Essay/ Critique, Participation/ Student contribution",
+      "category": "Written assessment, Essay/ Critique, Participation",
       "weight": "15%",
       "due_date": "Week 1 - Week 10 All tasks for this assessment item are due by 5:00pm at the end of indicated week.",
       "other_conditions": "Student specific, Peer assessed. See the conditions definitions",

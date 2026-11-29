@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM1201-60193-7460",
-  "scraped_at": "2026-11-22T11:04:59.154938+00:00",
+  "scraped_at": "2026-11-29T11:04:48.307917+00:00",
   "course_code": "BISM1201",
   "class_code": "60193",
   "semester_code": "7460",
@@ -60,7 +60,7 @@
       "due_date": "30/08/2024 3:00 pm"
     },
     {
-      "category": "Notebook/ Logbook, Practical/ Demonstration, Tutorial/ Problem Set",
+      "category": "Notebook/ Logbook, Practical/ Demonstration, Problem set",
       "title": "Excel Workbook",
       "weight": "20%",
       "due_date": "4/10/2024 3:00 pm"
@@ -91,7 +91,7 @@
       "id": "assessment-detail-1",
       "title": "Excel Workbook",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Notebook/ Logbook, Practical/ Demonstration, Tutorial/ Problem Set",
+      "category": "Notebook/ Logbook, Practical/ Demonstration, Problem set",
       "weight": "20%",
       "due_date": "4/10/2024 3:00 pm",
       "learning_outcomes_assessed": "L02, L03",

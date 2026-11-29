@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/RBUS3999-80090-7680",
-  "scraped_at": "2026-11-22T11:25:57.404872+00:00",
+  "scraped_at": "2026-11-29T11:24:55.274533+00:00",
   "course_code": "RBUS3999",
   "class_code": "80090",
   "semester_code": "7680",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Portfolio, Reflection",
+      "category": "Essay/ Critique, Progressive assessment, Reflection",
       "title": "A3. Professional Development Plan",
       "weight": "50%",
       "due_date": "10/02/2027 5:00 pm"
@@ -134,7 +134,7 @@
       "id": "assessment-detail-2",
       "title": "A3. Professional Development Plan",
       "mode": "Written",
-      "category": "Essay/ Critique, Portfolio, Reflection",
+      "category": "Essay/ Critique, Progressive assessment, Reflection",
       "weight": "50%",
       "due_date": "10/02/2027 5:00 pm",
       "other_conditions": "Work integrated learning. See the conditions definitions",

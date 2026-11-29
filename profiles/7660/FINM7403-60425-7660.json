@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM7403-60425-7660",
-  "scraped_at": "2026-11-22T11:16:09.354394+00:00",
+  "scraped_at": "2026-11-29T11:15:16.606008+00:00",
   "course_code": "FINM7403",
   "class_code": "60425",
   "semester_code": "7660",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "category": "Presentation, Role play/ Simulation",
+      "category": "Presentation, Simulation",
       "title": "Simulated Portfolio - Part A - Pitch Deck, Presentation and Peer Assessment",
       "weight": "23%",
       "due_date": "Pitch Deck - Friday 5:00PM - Week 9 Fri; Presentation During Tutorial Class - Week 8 - Week 9; Peer Evaluation - 5:00 PM - Week 10 Fri",
@@ -127,7 +127,7 @@
       "id": "assessment-detail-1",
       "title": "Simulated Portfolio - Part A - Pitch Deck, Presentation and Peer Assessment",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Presentation, Role play/ Simulation",
+      "category": "Presentation, Simulation",
       "weight": "23%",
       "due_date": "Pitch Deck - Friday 5:00PM - Week 9 Fri Presentation During Tutorial Class - Week 8 - Week 9 Peer Evaluation - 5:00 PM - Week 10 Fri",
       "other_conditions": "Time limited, Peer assessed, Work integrated learning, Secure. See the conditions definitions",

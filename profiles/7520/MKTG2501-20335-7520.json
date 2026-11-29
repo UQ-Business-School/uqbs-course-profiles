@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG2501-20335-7520",
-  "scraped_at": "2026-11-22T11:24:03.041168+00:00",
+  "scraped_at": "2026-11-29T11:22:59.574497+00:00",
   "course_code": "MKTG2501",
   "class_code": "20335",
   "semester_code": "7520",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Portfolio",
+      "category": "Written assessment, Presentation, Progressive assessment",
       "title": "Consumer Behaviour Case Study",
       "weight": "40%",
       "due_date": "Planning document submitted in Week 7 Monday 1pm - 11/04/2025; Team presentations completed during tutorials in Week 12 or 13 - Week 12 - Week 13",
@@ -157,7 +157,7 @@
       "id": "assessment-detail-2",
       "title": "Consumer Behaviour Case Study",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation, Portfolio",
+      "category": "Written assessment, Presentation, Progressive assessment",
       "weight": "40%",
       "due_date": "Planning document submitted in Week 7 Monday 1pm - 11/04/2025 Team presentations completed during tutorials in Week 12 or 13 - Week 12 - Week 13",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

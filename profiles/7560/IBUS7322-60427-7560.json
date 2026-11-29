@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/IBUS7322-60427-7560",
-  "scraped_at": "2026-11-22T11:18:39.625382+00:00",
+  "scraped_at": "2026-11-29T11:17:42.141534+00:00",
   "course_code": "IBUS7322",
   "class_code": "60427",
   "semester_code": "7560",
@@ -61,7 +61,7 @@
       "due_date": "15/10/2025 4:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "International Service Operations Team Oral Presentation",
       "weight": "25%",
       "due_date": "Week 5 - Week 12; Each team will be allocated a seminar week to present.",
@@ -100,7 +100,7 @@
       "id": "assessment-detail-1",
       "title": "International Service Operations Team Oral Presentation",
       "mode": "Oral",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "25%",
       "due_date": "Week 5 - Week 12 Each team will be allocated a seminar week to present.",
       "other_conditions": "Peer assessed, Peer assessment factor. See the conditions definitions",

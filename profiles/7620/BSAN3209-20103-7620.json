@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN3209-20103-7620",
-  "scraped_at": "2026-11-22T11:07:46.136425+00:00",
+  "scraped_at": "2026-11-29T11:07:14.997664+00:00",
   "course_code": "BSAN3209",
   "class_code": "20103",
   "semester_code": "7620",
@@ -65,19 +65,19 @@
   ],
   "assessment_summary": [
     {
-      "category": "Computer Code, Paper/ Report/ Annotation, Project",
+      "category": "Computer Code, Written assessment, Project",
       "title": "A1 - Basic Optimisation Project",
       "weight": "35%",
       "due_date": "2/04/2026 5:00 pm"
     },
     {
-      "category": "Computer Code, Paper/ Report/ Annotation, Project",
+      "category": "Computer Code, Written assessment, Project",
       "title": "A2 - Advanced Optimization Project",
       "weight": "35%",
       "due_date": "Week 12, Fri 5:00 pm"
     },
     {
-      "category": "Computer Code, Paper/ Report/ Annotation, Examination",
+      "category": "Computer Code, Written assessment, Examination",
       "title": "A3 - Final Examination",
       "weight": "30%",
       "due_date": "End of Semester Exam Period; 6/06/2026 - 20/06/2026",
@@ -92,7 +92,7 @@
       "id": "assessment-detail-0",
       "title": "A1 - Basic Optimisation Project",
       "mode": "Written",
-      "category": "Computer Code, Paper/ Report/ Annotation, Project",
+      "category": "Computer Code, Written assessment, Project",
       "weight": "35%",
       "due_date": "2/04/2026 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -106,7 +106,7 @@
       "id": "assessment-detail-1",
       "title": "A2 - Advanced Optimization Project",
       "mode": "Written",
-      "category": "Computer Code, Paper/ Report/ Annotation, Project",
+      "category": "Computer Code, Written assessment, Project",
       "weight": "35%",
       "due_date": "Week 12, Fri 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -120,7 +120,7 @@
       "id": "assessment-detail-2",
       "title": "A3 - Final Examination",
       "mode": "Written",
-      "category": "Computer Code, Paper/ Report/ Annotation, Examination",
+      "category": "Computer Code, Written assessment, Examination",
       "weight": "30%",
       "due_date": "End of Semester Exam Period 6/06/2026 - 20/06/2026",
       "other_conditions": "Time limited, Secure. See the conditions definitions",

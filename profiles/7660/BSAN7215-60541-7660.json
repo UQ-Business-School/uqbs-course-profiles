@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN7215-60541-7660",
-  "scraped_at": "2026-11-22T11:09:05.742999+00:00",
+  "scraped_at": "2026-11-29T11:08:33.757115+00:00",
   "course_code": "BSAN7215",
   "class_code": "60541",
   "semester_code": "7660",
@@ -55,7 +55,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "title": "Prototype",
       "weight": "20%",
       "due_date": "21/08/2026 4:00 pm"
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Industry Report",
       "weight": "30%",
       "due_date": "30/10/2026 4:00 pm"
@@ -90,7 +90,7 @@
       "id": "assessment-detail-0",
       "title": "Prototype",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "weight": "20%",
       "due_date": "21/08/2026 4:00 pm",
       "learning_outcomes_assessed": "L01",
@@ -122,7 +122,7 @@
       "id": "assessment-detail-2",
       "title": "Industry Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "30/10/2026 4:00 pm",
       "learning_outcomes_assessed": "L01, L02",

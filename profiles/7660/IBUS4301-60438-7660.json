@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/IBUS4301-60438-7660",
-  "scraped_at": "2026-11-22T11:18:12.558292+00:00",
+  "scraped_at": "2026-11-29T11:17:15.804608+00:00",
   "course_code": "IBUS4301",
   "class_code": "60438",
   "semester_code": "7660",
@@ -59,13 +59,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Thesis",
+      "category": "Written assessment, Thesis",
       "title": "Research Proposal Development",
       "weight": "50%",
       "due_date": "9/11/2026 4:00 pm"
     },
     {
-      "category": "Essay/ Critique, Participation/ Student contribution, Presentation",
+      "category": "Essay/ Critique, Participation, Presentation",
       "title": "Discussion: Leadership, Moderation, Participation",
       "weight": "30%",
       "due_date": "Block 1: Week 2 - Week 3; Block 2: Week 4 - Week 5; Block 3: Week 6 - Week 7; Block 4: Week 8 - Week 9; Block 5: Week 10 - Week 11; Block 6: Week 12 - Week 13; Review due prior to discussion session of each Block",
@@ -87,7 +87,7 @@
       "id": "assessment-detail-0",
       "title": "Research Proposal Development",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Thesis",
+      "category": "Written assessment, Thesis",
       "weight": "50%",
       "due_date": "9/11/2026 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",
@@ -101,7 +101,7 @@
       "id": "assessment-detail-1",
       "title": "Discussion: Leadership, Moderation, Participation",
       "mode": "Oral, Written",
-      "category": "Essay/ Critique, Participation/ Student contribution, Presentation",
+      "category": "Essay/ Critique, Participation, Presentation",
       "weight": "30%",
       "due_date": "Block 1: Week 2 - Week 3 Block 2: Week 4 - Week 5 Block 3: Week 6 - Week 7 Block 4: Week 8 - Week 9 Block 5: Week 10 - Week 11 Block 6: Week 12 - Week 13 Review due prior to discussion session of each Block",
       "other_conditions": "Peer assessed, Peer assessment factor, Longitudinal, Secure. See the conditions definitions",

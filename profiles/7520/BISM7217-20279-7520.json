@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7217-20279-7520",
-  "scraped_at": "2026-11-22T11:06:37.881045+00:00",
+  "scraped_at": "2026-11-29T11:06:13.168358+00:00",
   "course_code": "BISM7217",
   "class_code": "20279",
   "semester_code": "7520",
@@ -82,7 +82,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Tutorial/ Problem Set",
+      "category": "Participation, Problem set",
       "title": "ML Mastery Quizzes",
       "weight": "15%",
       "due_date": "3/03/2025 - 18/04/2025; During Tutorials",
@@ -112,7 +112,7 @@
       "id": "assessment-detail-0",
       "title": "ML Mastery Quizzes",
       "mode": "Activity/ Performance",
-      "category": "Participation/ Student contribution, Tutorial/ Problem Set",
+      "category": "Participation, Problem set",
       "weight": "15%",
       "due_date": "3/03/2025 - 18/04/2025 During Tutorials",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

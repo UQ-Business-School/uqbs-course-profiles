@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7233-60402-7660",
-  "scraped_at": "2026-11-22T11:06:50.191061+00:00",
+  "scraped_at": "2026-11-29T11:06:24.425192+00:00",
   "course_code": "BISM7233",
   "class_code": "60402",
   "semester_code": "7660",
@@ -69,13 +69,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "title": "Data Visualisation with Power BI",
       "weight": "20%",
       "due_date": "14/09/2026 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration",
+      "category": "Written assessment, Practical/ Demonstration",
       "title": "Business Analytics Case Study",
       "weight": "40%",
       "due_date": "26/10/2026 2:00 pm"
@@ -96,7 +96,7 @@
       "id": "assessment-detail-0",
       "title": "Data Visualisation with Power BI",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "weight": "20%",
       "due_date": "14/09/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",
@@ -110,7 +110,7 @@
       "id": "assessment-detail-1",
       "title": "Business Analytics Case Study",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration",
+      "category": "Written assessment, Practical/ Demonstration",
       "weight": "40%",
       "due_date": "26/10/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L05",

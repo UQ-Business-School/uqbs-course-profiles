@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN2201-60391-7560",
-  "scraped_at": "2026-11-22T11:07:23.681507+00:00",
+  "scraped_at": "2026-11-29T11:06:55.364837+00:00",
   "course_code": "BSAN2201",
   "class_code": "60391",
   "semester_code": "7560",
@@ -78,7 +78,7 @@
       "due_date": "12/09/2025 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Assignment 2 (A2)",
       "weight": "60%",
       "due_date": "31/10/2025 5:00 pm"
@@ -109,7 +109,7 @@
       "id": "assessment-detail-1",
       "title": "Assignment 2 (A2)",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "60%",
       "due_date": "31/10/2025 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

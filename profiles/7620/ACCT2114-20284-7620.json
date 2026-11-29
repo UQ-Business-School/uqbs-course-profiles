@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT2114-20284-7620",
-  "scraped_at": "2026-11-22T11:02:20.088775+00:00",
+  "scraped_at": "2026-11-29T11:02:13.727842+00:00",
   "course_code": "ACCT2114",
   "class_code": "20284",
   "semester_code": "7620",
@@ -66,7 +66,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "title": "Team Project Report on Financial Projections",
       "weight": "40%",
       "due_date": "20/04/2026 3:00 pm",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "title": "Simulation Game",
       "weight": "10%",
       "due_date": "13/05/2026 3:00 pm; During your assigned class."
@@ -105,7 +105,7 @@
       "id": "assessment-detail-0",
       "title": "Team Project Report on Financial Projections",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "weight": "40%",
       "due_date": "20/04/2026 3:00 pm",
       "other_conditions": "Peer assessment factor. See the conditions definitions",
@@ -123,7 +123,7 @@
       "id": "assessment-detail-1",
       "title": "Simulation Game",
       "mode": "Activity/ Performance",
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "weight": "10%",
       "due_date": "13/05/2026 3:00 pm During your assigned class.",
       "learning_outcomes_assessed": "L02",

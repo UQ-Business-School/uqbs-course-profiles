@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/LAWS7012-60353-7560",
-  "scraped_at": "2026-11-22T11:19:09.686341+00:00",
+  "scraped_at": "2026-11-29T11:18:11.727917+00:00",
   "course_code": "LAWS7012",
   "class_code": "60353",
   "semester_code": "7560",
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Legal Hypothetical",
       "weight": "25%",
       "due_date": "16/10/2025 5:00 pm",
@@ -118,7 +118,7 @@
       "id": "assessment-detail-1",
       "title": "Legal Hypothetical",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "16/10/2025 5:00 pm",
       "task_description": "The assignment is of a legal hypothetical/case study style. It will cover material from the course (in particular, Topics 8 and 9 ; that is, capital gains tax ); however, students will be required to undertake further research in order to identify the applicable law. The advisory maximum word limit is 2,000 words (not including the words that form part of the provided answer template document) ; however, note that as a guide it is possible to provide a comprehensive yet succinct answer in around 1,300 to 1,700 words. The assignment facts and answer template document will be released at the start of the Mid-semester break, which means that students will have just over two weeks to complete the supplied answer template. Although this is a very generous amount of time, students are encouraged to begin working on their assignment early so they have plenty of time to proofread it and double-check any calculations before the due date. NOTE: The Assignment is an INDIVIDUAL assessment activity. That is, students must work by themselves on all aspects of their assignment submission including their analysis of the facts, research undertaken, application of the law, and write-up of their answer. Artificial Intelligence (AI) and Machine Translation (MT) are emerging tools that may support students in completing this assessment task. Students may appropriately use AI and/or MT in completing this assessment task. Students must clearly reference any use of AI or MT in each instance. A failure to reference generative AI or MT use may constitute student misconduct under the Student Code of Conduct . Read full task description Hide full task description",

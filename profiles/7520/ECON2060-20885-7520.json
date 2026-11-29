@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2060-20885-7520",
-  "scraped_at": "2026-11-22T11:10:07.478348+00:00",
+  "scraped_at": "2026-11-29T11:09:30.005283+00:00",
   "course_code": "ECON2060",
   "class_code": "20885",
   "semester_code": "7520",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution",
+      "category": "Written assessment, Participation",
       "title": "Research Proposal Snapshot and Peer Review",
       "weight": "10% - Snapshot 7%, Peer Review 3%",
       "due_date": "Submission of Research Proposal Snapshot 16/05/2025 5:00 pm; Submission of 3 Peer Reviews 23/05/2025 5:00 pm",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Behavioural Economics Research Proposal",
       "weight": "50%",
       "due_date": "9/06/2025 1:00 pm",
@@ -138,7 +138,7 @@
       "id": "assessment-detail-1",
       "title": "Research Proposal Snapshot and Peer Review",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution",
+      "category": "Written assessment, Participation",
       "weight": "10% - Snapshot 7%, Peer Review 3%",
       "due_date": "Submission of Research Proposal Snapshot 16/05/2025 5:00 pm Submission of 3 Peer Reviews 23/05/2025 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",
@@ -155,7 +155,7 @@
       "id": "assessment-detail-2",
       "title": "Behavioural Economics Research Proposal",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "50%",
       "due_date": "9/06/2025 1:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

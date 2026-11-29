@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM2411-20326-7620",
-  "scraped_at": "2026-11-22T11:13:25.330425+00:00",
+  "scraped_at": "2026-11-29T11:12:42.276081+00:00",
   "course_code": "FINM2411",
   "class_code": "20326",
   "semester_code": "7620",
@@ -71,7 +71,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Computer Code, Tutorial/ Problem Set",
+      "category": "Computer Code, Problem set",
       "title": "Python case project",
       "weight": "10%",
       "due_date": "25/03/2026 3:00 pm",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "NPV case project",
       "weight": "20%",
       "due_date": "Report - 3PM - 29/04/2026; Presentation times arranged via Blackboard Week 10 - Week 11",
@@ -100,7 +100,7 @@
       ]
     },
     {
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "title": "Efficient frontier case",
       "weight": "10%",
       "due_date": "27/05/2026 3:00 pm",
@@ -124,7 +124,7 @@
       "id": "assessment-detail-0",
       "title": "Python case project",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Computer Code, Tutorial/ Problem Set",
+      "category": "Computer Code, Problem set",
       "weight": "10%",
       "due_date": "25/03/2026 3:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -161,7 +161,7 @@
       "id": "assessment-detail-2",
       "title": "NPV case project",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "20%",
       "due_date": "Report - 3PM - 29/04/2026 Presentation times arranged via Blackboard Week 10 - Week 11",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -180,7 +180,7 @@
       "id": "assessment-detail-3",
       "title": "Efficient frontier case",
       "mode": "Written",
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "weight": "10%",
       "due_date": "27/05/2026 3:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

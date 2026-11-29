@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR1002-60480-7660",
-  "scraped_at": "2026-11-22T11:29:00.135088+00:00",
+  "scraped_at": "2026-11-29T11:28:01.496494+00:00",
   "course_code": "TOUR1002",
   "class_code": "60480",
   "semester_code": "7660",
@@ -56,7 +56,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Visitor Experience Appraisal Vlog",
       "weight": "25%",
       "due_date": "28/08/2026 2:00 pm; Both vlog and the one-page document are due on the same date, same time.",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "In-class Tutorial Worksheets",
       "weight": "30%",
       "due_date": "Practice round - Due during tutorials. Formative (Not Graded). Week 6,; Part 1 Tutorial Worksheets - Due during tutorials. 10% Week 7,; Part 2 Tutorial Worksheets - Due during tutorials. 10% Week 8,; Part 3 Tutorial Worksheets - Due during tutorials. 10% Week 9,; Part 3 Tutorial Worksheets - Due during tutorials. 10% Week 11,",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Visitor Experience Redesign Report",
       "weight": "45%",
       "due_date": "30/10/2026 4:00 pm",
@@ -89,7 +89,7 @@
       "id": "assessment-detail-0",
       "title": "Visitor Experience Appraisal Vlog",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "25%",
       "due_date": "28/08/2026 2:00 pm Both vlog and the one-page document are due on the same date, same time.",
       "learning_outcomes_assessed": "L01, L02",
@@ -106,7 +106,7 @@
       "id": "assessment-detail-1",
       "title": "In-class Tutorial Worksheets",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "30%",
       "due_date": "Practice round - Due during tutorials. Formative (Not Graded). Week 6, Part 1 Tutorial Worksheets - Due during tutorials. 10% Week 7, Part 2 Tutorial Worksheets - Due during tutorials. 10% Week 8, Part 3 Tutorial Worksheets - Due during tutorials. 10% Week 9, Part 3 Tutorial Worksheets - Due during tutorials. 10% Week 11,",
       "other_conditions": "Secure. See the conditions definitions",
@@ -125,7 +125,7 @@
       "id": "assessment-detail-2",
       "title": "Visitor Experience Redesign Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "45%",
       "due_date": "30/10/2026 4:00 pm",
       "learning_outcomes_assessed": "L03, L04",

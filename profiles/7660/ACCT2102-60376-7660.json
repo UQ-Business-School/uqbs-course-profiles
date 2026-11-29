@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT2102-60376-7660",
-  "scraped_at": "2026-11-22T11:02:02.252488+00:00",
+  "scraped_at": "2026-11-29T11:01:56.855238+00:00",
   "course_code": "ACCT2102",
   "class_code": "60376",
   "semester_code": "7660",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Case Study",
       "weight": "20%",
       "due_date": "12/10/2026 1:00 pm",
@@ -115,7 +115,7 @@
       "id": "assessment-detail-1",
       "title": "Case Study",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "12/10/2026 1:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

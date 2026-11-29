@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR7020-60483-7660",
-  "scraped_at": "2026-11-22T11:29:28.554987+00:00",
+  "scraped_at": "2026-11-29T11:28:28.225603+00:00",
   "course_code": "TOUR7020",
   "class_code": "60483",
   "semester_code": "7660",
@@ -57,19 +57,19 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Desk Audit",
       "weight": "20%",
       "due_date": "28/08/2026 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Impact Analysis",
       "weight": "40%",
       "due_date": "25/09/2026 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution",
+      "category": "Written assessment, Participation",
       "title": "System Report",
       "weight": "40%",
       "due_date": "Formative Buddycheck - in class Week 11 - Week 11 Tue; Oral Check-In outside of class. Day and time TBA. Week 13 Mon - Week 13 Fri; System Report - 2:00pm Tuesday - 10/11/2026; Buddycheck - 5:00pm Tuesday - 10/11/2026; Oral Check-in last opportunity. Time and location TBA. Wednesday - 11/11/2026; See full explanation in Assessment Helper.",
@@ -85,7 +85,7 @@
       "id": "assessment-detail-0",
       "title": "Desk Audit",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "28/08/2026 2:00 pm",
       "task_description": "Note : Assessment 1 (Desk Audit) and Assessment 2 (Impact Analysis) are related. The planning and feedback from Assessment 1 will be used by you to develop Assessment 2 Assessment 1 - Desk Audit Individual task. 800-1000 words (excluding Title Page, AI/MT Statement, Table of Contents, Reference List) As an expert in sustainability, you have been engaged by the management team of a tourism/ hospitality/ event (T/H/E) activity to evaluate the sustainability of the activity. Your first task is to complete a desk audit of your activity to make an initial assessment of its sustainability status. Your task: Identify a T/H/E activity (hereafter activity) that you will evaluate. This can be an accommodation establishment; an event/ event venue; or a tourist attraction. Each activity can only be chosen by one student. Do NOT choose South Bank (Brisbane), a casino, or Lady Elliot Island Eco Resort. By Week 3 you MUST get your activity approved by the teaching team. Prepare a desk audit of your activity. Using secondary information (e.g. internet sites, publicly available reports) prepare a document that: Describes your activity. Justifies what the term ‘sustainability’ means to you. Provides your initial evaluation of the sustainability status of your activity. IMPORTANT: You can NOT approach employees, management or visitors to your activity. This is a breach of UQ policy. This assessment is based on information you find from your desk research (publicly available information). You will not be conducting surveys, interviewing people or visiting your activity. See the Assessment Helper for a detailed explanation of the requirements of this assessment task. Format : Referencing: APA7 Font size: 11 point Font type: Calibri; Times New Roman; Arial Line spacing: 1.5 spacing See the Marking Rubric for full details of the marking criteria. Read full task description Hide full task description",
@@ -98,7 +98,7 @@
       "id": "assessment-detail-1",
       "title": "Impact Analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "25/09/2026 2:00 pm",
       "task_description": "Note : Assessment 1 (Desk Audit) and Assessment 2 (Impact Analysis) are related. The planning and feedback from Assessment 1 will be used by you to develop Assessment 2 Assessment 2 - Impact Analysis Individual task 2000 words (excluding Title Page; AI/MT Statement; Table of Contents; Reference List; Appendices) Building on your Desk Audit (Assessment 1) you are required to visit your T/H/E activity (hereafter activity) to identify and assess impacts. This assessment requires you to determine if the findings of your desk audit are consistent with your observations at the activity. Then prepare a more complete evaluation of the status of sustainability, including recommendations, for the manager of your activity. Your task: 1. Visit your activity from your Desk Audit (Assessment 1) to identify impacts. 2. Gather evidence of the impacts. This will primarily be photos that you take. At least one photo must include you (a selfie). 3. Analyse the information you have gathered in conjunction with the information from your Desk Audit . 4. Prepare an Impact Analysis for the manager of your activity. Your Impact Analysis must include the following sections: Title Page AI/MT Statement Table of Contents Introduction Sustainability Status Recommendations Reference List Appendices IMPORTANT: You can NOT approach employees, management or visitors to your activity. This is a breach of UQ policy. This assessment is based on your observations and information you find from your desk research (publicly available information). You will not be conducting surveys or interviewing people. See the Assessment Helper for a detailed explanation of the requirements of this assessment task. Formatting: Referencing: APA7 Font size: 11 point Font type: Calibri; Times New Roman; Arial Line spacing: 1.5 spacing See the Marking Rubric for full details of the marking criteria. Read full task description Hide full task description",
@@ -111,7 +111,7 @@
       "id": "assessment-detail-2",
       "title": "System Report",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution",
+      "category": "Written assessment, Participation",
       "weight": "40%",
       "due_date": "Formative Buddycheck - in class Week 11 - Week 11 Tue Oral Check-In outside of class. Day and time TBA. Week 13 Mon - Week 13 Fri System Report - 2:00pm Tuesday - 10/11/2026 Buddycheck - 5:00pm Tuesday - 10/11/2026 Oral Check-in last opportunity. Time and location TBA. Wednesday - 11/11/2026 See full explanation in Assessment Helper.",
       "other_conditions": "Peer assessment factor, Secure. See the conditions definitions",

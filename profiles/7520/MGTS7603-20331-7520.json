@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7603-20331-7520",
-  "scraped_at": "2026-11-22T11:21:43.656227+00:00",
+  "scraped_at": "2026-11-29T11:20:41.797091+00:00",
   "course_code": "MGTS7603",
   "class_code": "20331",
   "semester_code": "7520",
@@ -78,19 +78,19 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A1: Critique of SHRM Frameworks Report",
       "weight": "30%",
       "due_date": "9/04/2025 3:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A2: Strategic Career Plan Report",
       "weight": "30%",
       "due_date": "14/05/2025 3:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A3: Current Issues in SHRM in Organisations",
       "weight": "40%",
       "due_date": "11/06/2025 3:00 pm"
@@ -101,7 +101,7 @@
       "id": "assessment-detail-0",
       "title": "A1: Critique of SHRM Frameworks Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "9/04/2025 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -115,7 +115,7 @@
       "id": "assessment-detail-1",
       "title": "A2: Strategic Career Plan Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "14/05/2025 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -129,7 +129,7 @@
       "id": "assessment-detail-2",
       "title": "A3: Current Issues in SHRM in Organisations",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "11/06/2025 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

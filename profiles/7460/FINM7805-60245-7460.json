@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM7805-60245-7460",
-  "scraped_at": "2026-11-22T11:16:42.343991+00:00",
+  "scraped_at": "2026-11-29T11:15:49.562827+00:00",
   "course_code": "FINM7805",
   "class_code": "60245",
   "semester_code": "7460",
@@ -67,13 +67,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Examination, Tutorial/ Problem Set",
+      "category": "Examination, Problem set",
       "title": "Assessment 1: In-Semester Exam",
       "weight": "30%",
       "due_date": "29/10/2024; Released at 6pm Tuesday 29th and Due 9pm Tuesday 29th."
     },
     {
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "title": "Assessment 2: Team Assignment",
       "weight": "30%",
       "due_date": "15/11/2024 5:30 pm",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Problem set",
       "title": "Assessment 3: Take Home Assessment",
       "weight": "40%",
       "due_date": "4/11/2024 - 5/11/2024; From; 12pm on Monday 4; th; November 2024; . The assessment is due at; 12pm on Tuesday 5; th; November 2024 (AEST); .",
@@ -96,7 +96,7 @@
       "id": "assessment-detail-0",
       "title": "Assessment 1: In-Semester Exam",
       "mode": "Written",
-      "category": "Examination, Tutorial/ Problem Set",
+      "category": "Examination, Problem set",
       "weight": "30%",
       "due_date": "29/10/2024 Released at 6pm Tuesday 29th and Due 9pm Tuesday 29th.",
       "other_conditions": "Time limited. See the conditions definitions",
@@ -111,7 +111,7 @@
       "id": "assessment-detail-1",
       "title": "Assessment 2: Team Assignment",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "weight": "30%",
       "due_date": "15/11/2024 5:30 pm",
       "other_conditions": "Peer assessed, Longitudinal. See the conditions definitions",
@@ -128,7 +128,7 @@
       "id": "assessment-detail-2",
       "title": "Assessment 3: Take Home Assessment",
       "mode": "Written",
-      "category": "Essay/ Critique, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Problem set",
       "weight": "40%",
       "due_date": "4/11/2024 - 5/11/2024 From 12pm on Monday 4 th November 2024 . The assessment is due at 12pm on Tuesday 5 th November 2024 (AEST) .",
       "other_conditions": "Time limited. See the conditions definitions",

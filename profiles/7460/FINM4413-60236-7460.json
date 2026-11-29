@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM4413-60236-7460",
-  "scraped_at": "2026-11-22T11:14:54.649724+00:00",
+  "scraped_at": "2026-11-29T11:14:03.759744+00:00",
   "course_code": "FINM4413",
   "class_code": "60236",
   "semester_code": "7460",
@@ -65,7 +65,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Case study",
       "weight": "30%",
       "due_date": "26/08/2024 3:00 pm"
@@ -93,7 +93,7 @@
       "id": "assessment-detail-0",
       "title": "Case study",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "26/08/2024 3:00 pm",
       "learning_outcomes_assessed": "L01",

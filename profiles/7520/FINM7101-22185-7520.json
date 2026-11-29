@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM7101-22185-7520",
-  "scraped_at": "2026-11-22T11:15:07.965702+00:00",
+  "scraped_at": "2026-11-29T11:14:16.655483+00:00",
   "course_code": "FINM7101",
   "class_code": "22185",
   "semester_code": "7520",
@@ -54,19 +54,19 @@
   ],
   "assessment_summary": [
     {
-      "category": "Computer Code, Paper/ Report/ Annotation, Tutorial/ Problem Set",
+      "category": "Computer Code, Written assessment, Problem set",
       "title": "A1: Data Analytics Task",
       "weight": "30%",
       "due_date": "14/02/2025 5:00 pm"
     },
     {
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "title": "A2: Financial valuation",
       "weight": "30%",
       "due_date": "7/03/2025 5:00 pm"
     },
     {
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "title": "A3: Team financial modelling exercise",
       "weight": "40%",
       "due_date": "7/03/2025 5:00 pm",
@@ -80,7 +80,7 @@
       "id": "assessment-detail-0",
       "title": "A1: Data Analytics Task",
       "mode": "Written",
-      "category": "Computer Code, Paper/ Report/ Annotation, Tutorial/ Problem Set",
+      "category": "Computer Code, Written assessment, Problem set",
       "weight": "30%",
       "due_date": "14/02/2025 5:00 pm",
       "learning_outcomes_assessed": "L01, L02",
@@ -94,7 +94,7 @@
       "id": "assessment-detail-1",
       "title": "A2: Financial valuation",
       "mode": "Written",
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "weight": "30%",
       "due_date": "7/03/2025 5:00 pm",
       "learning_outcomes_assessed": "L01, L03",
@@ -108,7 +108,7 @@
       "id": "assessment-detail-2",
       "title": "A3: Team financial modelling exercise",
       "mode": "Written",
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "weight": "40%",
       "due_date": "7/03/2025 5:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

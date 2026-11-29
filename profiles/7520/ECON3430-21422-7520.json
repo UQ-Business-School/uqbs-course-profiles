@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3430-21422-7520",
-  "scraped_at": "2026-11-22T11:11:04.634598+00:00",
+  "scraped_at": "2026-11-29T11:10:27.623193+00:00",
   "course_code": "ECON3430",
   "class_code": "21422",
   "semester_code": "7520",
@@ -97,13 +97,13 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Start-up company report: First draft",
       "weight": "30% (0% if not the highest marked draft)",
       "due_date": "28/04/2025 1:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Start-up company report: Final draft",
       "weight": "30% (0% if not the highest marked draft)",
       "due_date": "2/06/2025 1:00 pm"
@@ -154,7 +154,7 @@
       "id": "assessment-detail-2",
       "title": "Start-up company report: First draft",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30% (0% if not the highest marked draft)",
       "due_date": "28/04/2025 1:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05, L06",
@@ -168,7 +168,7 @@
       "id": "assessment-detail-3",
       "title": "Start-up company report: Final draft",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30% (0% if not the highest marked draft)",
       "due_date": "2/06/2025 1:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05, L06",

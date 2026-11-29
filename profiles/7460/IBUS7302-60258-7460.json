@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/IBUS7302-60258-7460",
-  "scraped_at": "2026-11-22T11:18:13.908508+00:00",
+  "scraped_at": "2026-11-29T11:17:17.554531+00:00",
   "course_code": "IBUS7302",
   "class_code": "60258",
   "semester_code": "7460",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Case/Topic Analysis Assignment",
       "weight": "25%",
       "due_date": "8/10/2024 - 25/10/2024",
@@ -124,7 +124,7 @@
       "id": "assessment-detail-1",
       "title": "Case/Topic Analysis Assignment",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "25%",
       "due_date": "8/10/2024 - 25/10/2024",
       "other_conditions": "Peer assessed. See the conditions definitions",

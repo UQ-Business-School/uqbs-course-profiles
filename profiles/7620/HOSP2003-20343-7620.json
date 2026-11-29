@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/HOSP2003-20343-7620",
-  "scraped_at": "2026-11-22T11:17:01.513962+00:00",
+  "scraped_at": "2026-11-29T11:16:06.798435+00:00",
   "course_code": "HOSP2003",
   "class_code": "20343",
   "semester_code": "7620",
@@ -59,7 +59,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Feasibility Analysis of Start Up",
       "weight": "30%",
       "due_date": "2/04/2026 3:00 pm; Submit via Blackboard",
@@ -68,7 +68,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Business Plan for Start Up",
       "weight": "30%",
       "due_date": "8/05/2026 3:00 pm",
@@ -92,7 +92,7 @@
       "id": "assessment-detail-0",
       "title": "Feasibility Analysis of Start Up",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "2/04/2026 3:00 pm Submit via Blackboard",
       "learning_outcomes_assessed": "L01, L02, L03",
@@ -109,7 +109,7 @@
       "id": "assessment-detail-1",
       "title": "Business Plan for Start Up",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "8/05/2026 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L04, L05",

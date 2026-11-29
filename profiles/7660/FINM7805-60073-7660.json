@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM7805-60073-7660",
-  "scraped_at": "2026-11-22T11:16:53.153956+00:00",
+  "scraped_at": "2026-11-29T11:15:58.953182+00:00",
   "course_code": "FINM7805",
   "class_code": "60073",
   "semester_code": "7660",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A3: Real-World Financial Problem Report",
       "weight": "40%",
       "due_date": "9/11/2026 5:30 pm",
@@ -134,7 +134,7 @@
       "id": "assessment-detail-2",
       "title": "A3: Real-World Financial Problem Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "9/11/2026 5:30 pm",
       "task_description": "In this assessment, students are required to identify a real-world financial problem that pertains to the prescribed topic(s) as indicated on the task description page on Blackboard. The selected financial problem should be current, relevant, and associated with a specific firm, industry, or market. The task involves analysing the problem using financial theories and models covered in-class and providing practical recommendations for resolving the issue. You will be assessed on the accuracy and clarity of answers. More details will be provided on Blackboard prior to the assessment release date. Read full task description Hide full task description",

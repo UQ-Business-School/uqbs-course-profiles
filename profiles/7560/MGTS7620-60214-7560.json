@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7620-60214-7560",
-  "scraped_at": "2026-11-22T11:22:44.559965+00:00",
+  "scraped_at": "2026-11-29T11:21:43.771674+00:00",
   "course_code": "MGTS7620",
   "class_code": "60214",
   "semester_code": "7560",
@@ -64,7 +64,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Role play/ Simulation",
+      "category": "Written assessment, Simulation",
       "title": "Peer-mentoring",
       "weight": "50%",
       "due_date": "15/09/2025 5:00 pm"
@@ -84,7 +84,7 @@
       "id": "assessment-detail-0",
       "title": "Peer-mentoring",
       "mode": "Activity/ Performance, Written",
-      "category": "Paper/ Report/ Annotation, Role play/ Simulation",
+      "category": "Written assessment, Simulation",
       "weight": "50%",
       "due_date": "15/09/2025 5:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR3008-20386-7620",
-  "scraped_at": "2026-11-22T11:29:11.402683+00:00",
+  "scraped_at": "2026-11-29T11:28:12.691270+00:00",
   "course_code": "TOUR3008",
   "class_code": "20386",
   "semester_code": "7620",
@@ -67,7 +67,7 @@
       "due_date": "Week 4 - Week 5; In class - During week 4 and week 5. Students will be expected to respond to questions."
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Service Experience Report",
       "weight": "20%",
       "due_date": "15/05/2026 2:00 pm; Subject to change depending on timetable"
@@ -102,7 +102,7 @@
       "id": "assessment-detail-1",
       "title": "Service Experience Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "15/05/2026 2:00 pm Subject to change depending on timetable",
       "other_conditions": "Longitudinal. See the conditions definitions",

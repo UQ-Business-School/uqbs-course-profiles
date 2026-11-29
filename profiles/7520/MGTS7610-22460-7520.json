@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7610-22460-7520",
-  "scraped_at": "2026-11-22T11:22:15.205991+00:00",
+  "scraped_at": "2026-11-29T11:21:13.326976+00:00",
   "course_code": "MGTS7610",
   "class_code": "22460",
   "semester_code": "7520",
@@ -100,7 +100,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Portfolio, Reflection",
+      "category": "Progressive assessment, Reflection",
       "title": "Business writing portfolio",
       "weight": "40%",
       "due_date": "2/04/2025 4:00 pm"
@@ -127,7 +127,7 @@
       "id": "assessment-detail-0",
       "title": "Business writing portfolio",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Portfolio, Reflection",
+      "category": "Progressive assessment, Reflection",
       "weight": "40%",
       "due_date": "2/04/2025 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",

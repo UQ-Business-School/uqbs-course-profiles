@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ADVT7509-64214-7460",
-  "scraped_at": "2026-11-22T11:04:39.873382+00:00",
+  "scraped_at": "2026-11-29T11:04:29.296381+00:00",
   "course_code": "ADVT7509",
   "class_code": "64214",
   "semester_code": "7460",
@@ -68,19 +68,19 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Essay/ Critique",
+      "category": "Written assessment, Essay/ Critique",
       "title": "Creative Strategy Analysis",
       "weight": "25%",
       "due_date": "30/08/2024 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Essay/ Critique, Portfolio",
+      "category": "Written assessment, Essay/ Critique, Progressive assessment",
       "title": "Creative Strategy Portfolio",
       "weight": "35%",
       "due_date": "4/10/2024 5:00 pm"
     },
     {
-      "category": "Portfolio, Product/ Design, Project",
+      "category": "Progressive assessment, Product/ Design, Project",
       "title": "Creative Strategy Campaign Development",
       "weight": "40%",
       "due_date": "25/10/2024 5:00 pm"
@@ -91,7 +91,7 @@
       "id": "assessment-detail-0",
       "title": "Creative Strategy Analysis",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Essay/ Critique",
+      "category": "Written assessment, Essay/ Critique",
       "weight": "25%",
       "due_date": "30/08/2024 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",
@@ -105,7 +105,7 @@
       "id": "assessment-detail-1",
       "title": "Creative Strategy Portfolio",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Essay/ Critique, Portfolio",
+      "category": "Written assessment, Essay/ Critique, Progressive assessment",
       "weight": "35%",
       "due_date": "4/10/2024 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -119,7 +119,7 @@
       "id": "assessment-detail-2",
       "title": "Creative Strategy Campaign Development",
       "mode": "Activity/ Performance, Oral, Product/ Artefact/ Multimedia",
-      "category": "Portfolio, Product/ Design, Project",
+      "category": "Progressive assessment, Product/ Design, Project",
       "weight": "40%",
       "due_date": "25/10/2024 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

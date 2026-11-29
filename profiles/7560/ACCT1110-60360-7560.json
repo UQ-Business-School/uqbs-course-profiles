@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT1110-60360-7560",
-  "scraped_at": "2026-11-22T11:01:44.907954+00:00",
+  "scraped_at": "2026-11-29T11:01:40.035668+00:00",
   "course_code": "ACCT1110",
   "class_code": "60360",
   "semester_code": "7560",
@@ -64,7 +64,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Individual Take Home Assignment",
       "weight": "15% (Topics 1 and 2)",
       "due_date": "21/08/2025 1:00 pm"
@@ -95,7 +95,7 @@
       "id": "assessment-detail-0",
       "title": "Individual Take Home Assignment",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "15% (Topics 1 and 2)",
       "due_date": "21/08/2025 1:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

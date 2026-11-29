@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS3603-60449-7660",
-  "scraped_at": "2026-11-22T11:20:25.775928+00:00",
+  "scraped_at": "2026-11-29T11:19:24.938236+00:00",
   "course_code": "MGTS3603",
   "class_code": "60449",
   "semester_code": "7660",
@@ -66,7 +66,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Practical/ Demonstration, Portfolio",
+      "category": "Practical/ Demonstration, Progressive assessment",
       "title": "Weekly Portfolio (Group)",
       "weight": "35%",
       "due_date": "Week 2 Mon - Week 12 Mon",
@@ -102,7 +102,7 @@
       "id": "assessment-detail-0",
       "title": "Weekly Portfolio (Group)",
       "mode": "Written",
-      "category": "Practical/ Demonstration, Portfolio",
+      "category": "Practical/ Demonstration, Progressive assessment",
       "weight": "35%",
       "due_date": "Week 2 Mon - Week 12 Mon",
       "other_conditions": "Time limited, Secure. See the conditions definitions",

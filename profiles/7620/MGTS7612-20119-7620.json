@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7612-20119-7620",
-  "scraped_at": "2026-11-22T11:22:28.273084+00:00",
+  "scraped_at": "2026-11-29T11:21:27.644604+00:00",
   "course_code": "MGTS7612",
   "class_code": "20119",
   "semester_code": "7620",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "category": "Presentation, Portfolio",
+      "category": "Presentation, Progressive assessment",
       "title": "Recruitment & Selection Strategy Portfolio (Group)",
       "weight": "40%",
       "due_date": "Presentation video - 5/05/2026 1:00 pm; The Team Viva interview takes place during the Seminar Week 11, Mon",
@@ -117,7 +117,7 @@
       "id": "assessment-detail-1",
       "title": "Recruitment & Selection Strategy Portfolio (Group)",
       "mode": "Oral, Written",
-      "category": "Presentation, Portfolio",
+      "category": "Presentation, Progressive assessment",
       "weight": "40%",
       "due_date": "Presentation video - 5/05/2026 1:00 pm The Team Viva interview takes place during the Seminar Week 11, Mon",
       "other_conditions": "Peer assessed, Longitudinal, Secure. See the conditions definitions",

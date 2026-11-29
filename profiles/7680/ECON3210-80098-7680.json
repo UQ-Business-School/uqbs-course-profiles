@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3210-80098-7680",
-  "scraped_at": "2026-11-22T11:10:55.861221+00:00",
+  "scraped_at": "2026-11-29T11:10:18.513773+00:00",
   "course_code": "ECON3210",
   "class_code": "80098",
   "semester_code": "7680",
@@ -76,7 +76,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "title": "Tutorial engagement tests",
       "weight": "20% (Best 8 of 13)",
       "due_date": "Due during tutorials in Week 1 to Week 8",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Examination, Quiz, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Examination, Quiz, Problem set",
       "title": "In-semester Exam",
       "weight": "20%",
       "due_date": "9/01/2027 11:00 am; The In-semester exam will take place on Saturday 9th January 2027 11am (venue to be confirmed).; Very strict rules apply for the single-sided A4 handwritten sheet. A document listing the requirements is available in the Assessment folder on the course Blackboard.",
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Examination, Quiz, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Examination, Quiz, Problem set",
       "title": "End-of-semester Exam",
       "weight": "60%",
       "due_date": "End of Semester Exam Period; 6/02/2027 - 13/02/2027; Very strict rules apply for the double-sided A4 handwritten sheet. A document listing the requirements is available in the Assessment folder on the course Blackboard.",
@@ -110,7 +110,7 @@
       "id": "assessment-detail-0",
       "title": "Tutorial engagement tests",
       "mode": "Written",
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "weight": "20% (Best 8 of 13)",
       "due_date": "Due during tutorials in Week 1 to Week 8",
       "other_conditions": "Time limited, Secure. See the conditions definitions",
@@ -128,7 +128,7 @@
       "id": "assessment-detail-1",
       "title": "In-semester Exam",
       "mode": "Written",
-      "category": "Essay/ Critique, Examination, Quiz, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Examination, Quiz, Problem set",
       "weight": "20%",
       "due_date": "9/01/2027 11:00 am The In-semester exam will take place on Saturday 9th January 2027 11am (venue to be confirmed). Very strict rules apply for the single-sided A4 handwritten sheet. A document listing the requirements is available in the Assessment folder on the course Blackboard.",
       "other_conditions": "Time limited, Secure. See the conditions definitions",
@@ -147,7 +147,7 @@
       "id": "assessment-detail-2",
       "title": "End-of-semester Exam",
       "mode": "Written",
-      "category": "Essay/ Critique, Examination, Quiz, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Examination, Quiz, Problem set",
       "weight": "60%",
       "due_date": "End of Semester Exam Period 6/02/2027 - 13/02/2027 Very strict rules apply for the double-sided A4 handwritten sheet. A document listing the requirements is available in the Assessment folder on the course Blackboard.",
       "other_conditions": "Time limited, Secure. See the conditions definitions",

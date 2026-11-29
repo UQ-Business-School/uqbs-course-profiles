@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/EIBS7303-60216-7460",
-  "scraped_at": "2026-11-22T11:12:20.309366+00:00",
+  "scraped_at": "2026-11-29T11:11:40.591816+00:00",
   "course_code": "EIBS7303",
   "class_code": "60216",
   "semester_code": "7460",
@@ -67,7 +67,7 @@
       "due_date": "19/08/2024 3:00 pm; 30/09/2024 3:00 pm; 4/11/2024 3:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Building Innovation Capability",
       "weight": "40%",
       "due_date": "25/10/2024 3:00 pm",
@@ -96,7 +96,7 @@
       "id": "assessment-detail-1",
       "title": "Building Innovation Capability",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "25/10/2024 3:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT7106-80178-7580",
-  "scraped_at": "2026-11-22T11:03:41.213508+00:00",
+  "scraped_at": "2026-11-29T11:03:32.413150+00:00",
   "course_code": "ACCT7106",
   "class_code": "80178",
   "semester_code": "7580",
@@ -65,7 +65,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Financial Statement Analysis Project",
       "weight": "40%",
       "due_date": "10/12/2025 4:00 pm"
@@ -86,7 +86,7 @@
       "id": "assessment-detail-0",
       "title": "Financial Statement Analysis Project",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "10/12/2025 4:00 pm",
       "learning_outcomes_assessed": "L02, L03",

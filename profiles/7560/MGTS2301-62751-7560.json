@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS2301-62751-7560",
-  "scraped_at": "2026-11-22T11:19:39.019546+00:00",
+  "scraped_at": "2026-11-29T11:18:40.035350+00:00",
   "course_code": "MGTS2301",
   "class_code": "62751",
   "semester_code": "7560",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Role play/ Simulation",
+      "category": "Written assessment, Presentation, Simulation",
       "title": "Assessment 2: Strategic Simulation and Audit Presentation",
       "weight": "40%",
       "due_date": "1/08/2025 5:00 pm",
@@ -115,7 +115,7 @@
       "id": "assessment-detail-1",
       "title": "Assessment 2: Strategic Simulation and Audit Presentation",
       "mode": "Oral, Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation, Role play/ Simulation",
+      "category": "Written assessment, Presentation, Simulation",
       "weight": "40%",
       "due_date": "1/08/2025 5:00 pm",
       "task_description": "Materials will be available the day before - 31 July 2025. Format: complete group report (written) and deliver presentation of report, including Q&A Formative: students develop a brief strategic plan for their simulation company to guide their decision-making. Plan won’t be marked separately, but will be part of final audit. Submission: by module 8 (2nd session of students playing the simulation) Peer assessment: assignment involves peer assessment to moderate group marks. Rationale: simulation provide students a WIL experience that lays the foundation for their degree. The focus of the assessment will be on their plan, actions, and recommendations in front of an industry audience. Artificial Intelligence (AI) and Machine Translation (MT) are emerging tools that may support students in completing this assessment task. Students may appropriately use AI and/or MT in completing this assessment task. Students must clearly reference any use of AI or MT in each instance. A failure to reference generative AI or MT use may constitute student misconduct under the Student Code of Conduct. Read full task description Hide full task description",

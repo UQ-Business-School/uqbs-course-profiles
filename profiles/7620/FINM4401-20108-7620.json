@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM4401-20108-7620",
-  "scraped_at": "2026-11-22T11:14:44.955065+00:00",
+  "scraped_at": "2026-11-29T11:13:54.184711+00:00",
   "course_code": "FINM4401",
   "class_code": "20108",
   "semester_code": "7620",
@@ -68,7 +68,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Literature Review & Research Proposal",
       "weight": "25%",
       "due_date": "8/05/2026 3:00 pm",
@@ -112,7 +112,7 @@
       "id": "assessment-detail-1",
       "title": "Literature Review & Research Proposal",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "8/05/2026 3:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

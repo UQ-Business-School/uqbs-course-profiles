@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7618-60090-7660",
-  "scraped_at": "2026-11-22T11:22:38.260715+00:00",
+  "scraped_at": "2026-11-29T11:21:37.078874+00:00",
   "course_code": "MGTS7618",
   "class_code": "60090",
   "semester_code": "7660",
@@ -59,7 +59,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "Wise Leadership Social Entrepreneurship Initiative",
       "weight": "35%",
       "due_date": "Practice Presentation (5%) - Week 9 Fri; Presentation (30%) Week 11 Fri - Week 12 Fri; The Practice Presentation will be during your assigned tutorial in week 9.; The Final Presentation will be during your assigned tutorial session in Week 11 or 12.",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Tutorial/ Problem Set",
+      "category": "Written assessment, Problem set",
       "title": "Preparing Your Path Ahead to Wise Leadership",
       "weight": "25%",
       "due_date": "Weekly Mind Map (16% total) Due Before Lecture Week 2 - Week 11; Final Summary Report Due 5pm - Week 13 Fri; **Individual mind maps due each week before lecture (Weeks 2 - 11 only)**"
@@ -90,7 +90,7 @@
       "id": "assessment-detail-0",
       "title": "Wise Leadership Social Entrepreneurship Initiative",
       "mode": "Oral",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "35%",
       "due_date": "Practice Presentation (5%) - Week 9 Fri Presentation (30%) Week 11 Fri - Week 12 Fri The Practice Presentation will be during your assigned tutorial in week 9. The Final Presentation will be during your assigned tutorial session in Week 11 or 12.",
       "other_conditions": "Time limited, Peer assessment factor. See the conditions definitions",
@@ -109,7 +109,7 @@
       "id": "assessment-detail-1",
       "title": "Preparing Your Path Ahead to Wise Leadership",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Tutorial/ Problem Set",
+      "category": "Written assessment, Problem set",
       "weight": "25%",
       "due_date": "Weekly Mind Map (16% total) Due Before Lecture Week 2 - Week 11 Final Summary Report Due 5pm - Week 13 Fri **Individual mind maps due each week before lecture (Weeks 2 - 11 only)**",
       "learning_outcomes_assessed": "L01, L02, L03, L05",

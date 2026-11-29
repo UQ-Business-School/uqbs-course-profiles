@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7610-60459-7660",
-  "scraped_at": "2026-11-22T11:22:19.432724+00:00",
+  "scraped_at": "2026-11-29T11:21:17.463317+00:00",
   "course_code": "MGTS7610",
   "class_code": "60459",
   "semester_code": "7660",
@@ -80,7 +80,7 @@
       "due_date": "12/10/2026 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution",
+      "category": "Written assessment, Participation",
       "title": "Structured independent study (using RiPPLE)",
       "weight": "15%",
       "due_date": "Week 2 - Week 9; All tasks for this assessment item are due by 5:00pm at the end of indicated week.",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "category": "Participation/ Student contribution, Role play/ Simulation",
+      "category": "Participation, Simulation",
       "title": "Interactive Oral Assessment",
       "weight": "30%",
       "due_date": "Written Proposal - 5pm 30/10/2026; Oral Presentation Exam week 1 - Exam week 2",
@@ -138,7 +138,7 @@
       "id": "assessment-detail-2",
       "title": "Structured independent study (using RiPPLE)",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution",
+      "category": "Written assessment, Participation",
       "weight": "15%",
       "due_date": "Week 2 - Week 9 All tasks for this assessment item are due by 5:00pm at the end of indicated week.",
       "other_conditions": "Peer assessed, Longitudinal. See the conditions definitions",
@@ -155,7 +155,7 @@
       "id": "assessment-detail-3",
       "title": "Interactive Oral Assessment",
       "mode": "Oral, Written",
-      "category": "Participation/ Student contribution, Role play/ Simulation",
+      "category": "Participation, Simulation",
       "weight": "30%",
       "due_date": "Written Proposal - 5pm 30/10/2026 Oral Presentation Exam week 1 - Exam week 2",
       "other_conditions": "Time limited. See the conditions definitions",

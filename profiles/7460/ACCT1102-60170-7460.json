@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT1102-60170-7460",
-  "scraped_at": "2026-11-22T11:01:34.326264+00:00",
+  "scraped_at": "2026-11-29T11:01:29.976223+00:00",
   "course_code": "ACCT1102",
   "class_code": "60170",
   "semester_code": "7460",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Product/ Design, Project",
+      "category": "Written assessment, Presentation, Product/ Design, Project",
       "title": "Group Assignment",
       "weight": "20%",
       "due_date": "Week 4 Thu - Week 12 Fri",
@@ -133,7 +133,7 @@
       "id": "assessment-detail-1",
       "title": "Group Assignment",
       "mode": "Oral, Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation, Product/ Design, Project",
+      "category": "Written assessment, Presentation, Product/ Design, Project",
       "weight": "20%",
       "due_date": "Week 4 Thu - Week 12 Fri",
       "other_conditions": "Peer assessed. See the conditions definitions",

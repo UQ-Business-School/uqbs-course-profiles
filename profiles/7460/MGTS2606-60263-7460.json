@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS2606-60263-7460",
-  "scraped_at": "2026-11-22T11:19:52.391030+00:00",
+  "scraped_at": "2026-11-29T11:18:52.605957+00:00",
   "course_code": "MGTS2606",
   "class_code": "60263",
   "semester_code": "7460",
@@ -71,7 +71,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Effective meeting communication",
       "weight": "10%",
       "due_date": "19/08/2024 4:00 pm",
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Portfolio",
+      "category": "Essay/ Critique, Progressive assessment",
       "title": "Business writing mini-portfolio",
       "weight": "40%",
       "due_date": "12/09/2024 4:00 pm"
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "category": "Poster, Reflection",
+      "category": "Visual assessment, Reflection",
       "title": "Personal ethical communication plan",
       "weight": "20%",
       "due_date": "24/10/2024 4:00 pm"
@@ -106,7 +106,7 @@
       "id": "assessment-detail-0",
       "title": "Effective meeting communication",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "10%",
       "due_date": "19/08/2024 4:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -124,7 +124,7 @@
       "id": "assessment-detail-1",
       "title": "Business writing mini-portfolio",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Essay/ Critique, Portfolio",
+      "category": "Essay/ Critique, Progressive assessment",
       "weight": "40%",
       "due_date": "12/09/2024 4:00 pm",
       "learning_outcomes_assessed": "L02, L03, L05",
@@ -156,7 +156,7 @@
       "id": "assessment-detail-3",
       "title": "Personal ethical communication plan",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Poster, Reflection",
+      "category": "Visual assessment, Reflection",
       "weight": "20%",
       "due_date": "24/10/2024 4:00 pm",
       "learning_outcomes_assessed": "L01, L05",

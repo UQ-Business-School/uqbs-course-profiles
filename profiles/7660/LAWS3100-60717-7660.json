@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/LAWS3100-60717-7660",
-  "scraped_at": "2026-11-22T11:18:55.964773+00:00",
+  "scraped_at": "2026-11-29T11:17:58.864077+00:00",
   "course_code": "LAWS3100",
   "class_code": "60717",
   "semester_code": "7660",
@@ -73,7 +73,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Assessable IL&AC Tutorial Submissions",
       "weight": "20%",
       "due_date": "10/08/2026 - 19/10/2026",
@@ -105,7 +105,7 @@
       "id": "assessment-detail-0",
       "title": "Assessable IL&AC Tutorial Submissions",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "20%",
       "due_date": "10/08/2026 - 19/10/2026",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

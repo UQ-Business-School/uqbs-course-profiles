@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON1310-20879-7520",
-  "scraped_at": "2026-11-22T11:09:30.877404+00:00",
+  "scraped_at": "2026-11-29T11:08:56.857530+00:00",
   "course_code": "ECON1310",
   "class_code": "20879",
   "semester_code": "7520",
@@ -146,7 +146,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution",
+      "category": "Participation",
       "title": "In-Tutorial Assessment",
       "weight": "25% (Best 7 out of 10 tutorials, from only Tutorial 3 through to Tutorial 12)",
       "due_date": "During a student's signed on tutorial 3/03/2025 - 30/05/2025; At the end of each tutorial.",
@@ -156,7 +156,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "The Islands Research Project",
       "weight": "30%",
       "due_date": "17/04/2025 4:00 pm"
@@ -178,7 +178,7 @@
       "id": "assessment-detail-0",
       "title": "In-Tutorial Assessment",
       "mode": "Written",
-      "category": "Participation/ Student contribution",
+      "category": "Participation",
       "weight": "25% (Best 7 out of 10 tutorials, from only Tutorial 3 through to Tutorial 12)",
       "due_date": "During a student's signed on tutorial 3/03/2025 - 30/05/2025 At the end of each tutorial.",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -196,7 +196,7 @@
       "id": "assessment-detail-1",
       "title": "The Islands Research Project",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "30%",
       "due_date": "17/04/2025 4:00 pm",
       "other_conditions": "Student specific. See the conditions definitions",

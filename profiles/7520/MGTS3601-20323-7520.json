@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS3601-20323-7520",
-  "scraped_at": "2026-11-22T11:20:14.452574+00:00",
+  "scraped_at": "2026-11-29T11:19:14.654935+00:00",
   "course_code": "MGTS3601",
   "class_code": "20323",
   "semester_code": "7520",
@@ -63,7 +63,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Industry Change Management Case Study",
       "weight": "20%",
       "due_date": "19/03/2025 1:00 pm"
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Organisational Design Consulting Report",
       "weight": "40%",
       "due_date": "9/06/2025 1:00 pm",
@@ -93,7 +93,7 @@
       "id": "assessment-detail-0",
       "title": "Industry Change Management Case Study",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "19/03/2025 1:00 pm",
       "learning_outcomes_assessed": "L01",
@@ -125,7 +125,7 @@
       "id": "assessment-detail-2",
       "title": "Organisational Design Consulting Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "40%",
       "due_date": "9/06/2025 1:00 pm",
       "task_description": "This GROUP report will involve you working in your groups to create a written report based on the real industry case study. You will use relevant frameworks, theories and evidence from the literature to provide a comprehensive, evidence-based, intervention and recommendation plan. You are also required to complete a Buddycheck peer evaluation of the participation and contribution of each member of your group by this deadline. The results of the peer assessment will be weighted and could impact your individual final mark for this assessment. AI Statement: This assessment task evaluates students' abilities, skills and knowledge without the aid of generative Artificial Intelligence (AI). Students are advised that the use of AI technologies to develop responses is strictly prohibited and may constitute student misconduct under the Student Code of Conduct. Read full task description Hide full task description",

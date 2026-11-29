@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7807-60205-7460",
-  "scraped_at": "2026-11-22T11:06:59.634059+00:00",
+  "scraped_at": "2026-11-29T11:06:32.947071+00:00",
   "course_code": "BISM7807",
   "class_code": "60205",
   "semester_code": "7460",
@@ -71,7 +71,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Team Case Study Presentation and Report",
       "weight": "30%",
       "due_date": "11/09/2024 - 30/10/2024; Dates will depend on the number of groups which depends on the class size",
@@ -80,13 +80,13 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Individual Operational Audit Report",
       "weight": "40%",
       "due_date": "28/10/2024 1:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Individual Take-Home Assessment",
       "weight": "30%",
       "due_date": "9/11/2024 - 10/11/2024; This assessment item will become available at 1pm on Saturday, November 9th and must be completed by 1pm on Sunday, November 10th."
@@ -97,7 +97,7 @@
       "id": "assessment-detail-0",
       "title": "Team Case Study Presentation and Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "30%",
       "due_date": "11/09/2024 - 30/10/2024 Dates will depend on the number of groups which depends on the class size",
       "other_conditions": "Peer assessment factor. See the conditions definitions",
@@ -115,7 +115,7 @@
       "id": "assessment-detail-1",
       "title": "Individual Operational Audit Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "28/10/2024 1:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -129,7 +129,7 @@
       "id": "assessment-detail-2",
       "title": "Individual Take-Home Assessment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "9/11/2024 - 10/11/2024 This assessment item will become available at 1pm on Saturday, November 9th and must be completed by 1pm on Sunday, November 10th.",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

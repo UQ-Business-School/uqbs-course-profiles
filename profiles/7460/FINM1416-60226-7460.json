@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM1416-60226-7460",
-  "scraped_at": "2026-11-22T11:13:15.399424+00:00",
+  "scraped_at": "2026-11-29T11:12:33.615684+00:00",
   "course_code": "FINM1416",
   "class_code": "60226",
   "semester_code": "7460",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution, Practical/ Demonstration, Product/ Design",
+      "category": "Written assessment, Participation, Practical/ Demonstration, Product/ Design",
       "title": "Assignments",
       "weight": "45% Best 3 of 4",
       "due_date": "The objective of the firm Week 3 - Week 4 Mon; Time value of money Week 7 - Week 8 Mon; Valuation Week 9 - Week 10 Mon; Capital Budgeting Week 11 - Week 12 Mon; Individual component due; by Monday 8:00AM; in the; workshop week; Group component during scheduled workshop",
@@ -134,7 +134,7 @@
       "id": "assessment-detail-1",
       "title": "Assignments",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution, Practical/ Demonstration, Product/ Design",
+      "category": "Written assessment, Participation, Practical/ Demonstration, Product/ Design",
       "weight": "45% Best 3 of 4",
       "due_date": "The objective of the firm Week 3 - Week 4 Mon Time value of money Week 7 - Week 8 Mon Valuation Week 9 - Week 10 Mon Capital Budgeting Week 11 - Week 12 Mon Individual component due by Monday 8:00AM in the workshop week Group component during scheduled workshop",
       "other_conditions": "Peer assessed, Peer assessment factor. See the conditions definitions",

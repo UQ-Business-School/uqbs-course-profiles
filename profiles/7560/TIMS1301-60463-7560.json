@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS1301-60463-7560",
-  "scraped_at": "2026-11-22T11:27:40.885985+00:00",
+  "scraped_at": "2026-11-29T11:26:44.843320+00:00",
   "course_code": "TIMS1301",
   "class_code": "60463",
   "semester_code": "7560",
@@ -54,13 +54,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration",
+      "category": "Written assessment, Practical/ Demonstration",
       "title": "Understanding the customer problem",
       "weight": "30%",
       "due_date": "29/08/2025 1:00 pm"
     },
     {
-      "category": "Presentation, Poster",
+      "category": "Presentation, Visual assessment",
       "title": "Developing a Business Opportunity Pitch & Journey",
       "weight": "40%",
       "due_date": "Slides 24/10/2025 5:00 pm; Pitch Day 25/10/2025 8:00 am",
@@ -85,7 +85,7 @@
       "id": "assessment-detail-0",
       "title": "Understanding the customer problem",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration",
+      "category": "Written assessment, Practical/ Demonstration",
       "weight": "30%",
       "due_date": "29/08/2025 1:00 pm",
       "other_conditions": "Student specific. See the conditions definitions",
@@ -100,7 +100,7 @@
       "id": "assessment-detail-1",
       "title": "Developing a Business Opportunity Pitch & Journey",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Presentation, Poster",
+      "category": "Presentation, Visual assessment",
       "weight": "40%",
       "due_date": "Slides 24/10/2025 5:00 pm Pitch Day 25/10/2025 8:00 am",
       "other_conditions": "Peer assessed. See the conditions definitions",

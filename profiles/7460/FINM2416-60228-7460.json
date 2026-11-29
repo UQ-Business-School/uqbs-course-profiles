@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM2416-60228-7460",
-  "scraped_at": "2026-11-22T11:13:39.604808+00:00",
+  "scraped_at": "2026-11-29T11:12:53.205687+00:00",
   "course_code": "FINM2416",
   "class_code": "60228",
   "semester_code": "7460",
@@ -73,7 +73,7 @@
       "due_date": "In-semester Saturday; 31/08/2024 - 14/09/2024; Centrally timetabled exam on one of the following days: 31/08/2024, 07/09/2024 or 14/09/2024"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Free Cash Flow Valuation of a Company",
       "weight": "25%",
       "due_date": "18/09/2024 1:00 pm"
@@ -105,7 +105,7 @@
       "id": "assessment-detail-1",
       "title": "Free Cash Flow Valuation of a Company",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "18/09/2024 1:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2420-60727-7560",
-  "scraped_at": "2026-11-22T11:10:29.583979+00:00",
+  "scraped_at": "2026-11-29T11:09:53.070066+00:00",
   "course_code": "ECON2420",
   "class_code": "60727",
   "semester_code": "7560",
@@ -82,7 +82,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Problem Set",
       "weight": "30%",
       "due_date": "29/08/2025 4:00 pm"
@@ -124,7 +124,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Assignment",
       "weight": "40%",
       "due_date": "31/10/2025 4:00 pm"
@@ -135,7 +135,7 @@
       "id": "assessment-detail-0",
       "title": "Problem Set",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "30%",
       "due_date": "29/08/2025 4:00 pm",
       "task_description": "This is a set of problems and questions requiring explanations and calculations. They are based on lectures and tutorials 1 to 3 inclusive. Note on use of AI in this assessment. Artificial Intelligence (AI) and Machine Translation (MT) are emerging tools that may support students in completing this assessment task. Students may appropriately use AI and/or MT in completing this assessment task. Students must clearly reference any use of AI or MT in each instance. A failure to reference generative AI or MT use may constitute student misconduct under the Student Code of Conduct. Read full task description Hide full task description",
@@ -220,7 +220,7 @@
       "id": "assessment-detail-5",
       "title": "Assignment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "31/10/2025 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05, L06",

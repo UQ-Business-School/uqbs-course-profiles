@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG3504-20337-7520",
-  "scraped_at": "2026-11-22T11:24:25.065453+00:00",
+  "scraped_at": "2026-11-29T11:23:21.683751+00:00",
   "course_code": "MKTG3504",
   "class_code": "20337",
   "semester_code": "7520",
@@ -70,7 +70,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Data Literacy and Ethics",
       "weight": "25%",
       "due_date": "21/03/2025 2:00 pm"
@@ -92,13 +92,13 @@
       "due_date": ""
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "title": "Research Project Report - Individual Case Track",
       "weight": "50%",
       "due_date": "Milestone 1 (3%) 24/03/2025 2:00 pm; Milestone 2 (4%) 7/04/2025 2:00 pm; Milestone 3 (3%) 28/04/2025 2:00 pm; Final Report (30%) 30/05/2025 2:00 pm; Recorded Presentation (10%) 11/06/2025 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "title": "Research Project Report - Group Track",
       "weight": "50%",
       "due_date": "Milestone 1 (3%) - Due 24 hours Prior to Tutorial Week 5 Mon - Week 5 Fri; Milestone 2 (4%) - Due 24 hours Prior to Tutorial Week 7 Mon - Week 7 Fri; Milestone 3 (3%) - Due 2PM - 28/04/2025; Final Report (30%) - Due 2PM - 30/05/2025; Recorded Presentation (10%) - Due 2pm 11/06/2025",
@@ -112,7 +112,7 @@
       "id": "assessment-detail-0",
       "title": "Data Literacy and Ethics",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "21/03/2025 2:00 pm",
       "learning_outcomes_assessed": "L02, L04, L05",
@@ -154,7 +154,7 @@
       "id": "assessment-detail-3",
       "title": "Research Project Report - Individual Case Track",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "weight": "50%",
       "due_date": "Milestone 1 (3%) 24/03/2025 2:00 pm Milestone 2 (4%) 7/04/2025 2:00 pm Milestone 3 (3%) 28/04/2025 2:00 pm Final Report (30%) 30/05/2025 2:00 pm Recorded Presentation (10%) 11/06/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -168,7 +168,7 @@
       "id": "assessment-detail-4",
       "title": "Research Project Report - Group Track",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "weight": "50%",
       "due_date": "Milestone 1 (3%) - Due 24 hours Prior to Tutorial Week 5 Mon - Week 5 Fri Milestone 2 (4%) - Due 24 hours Prior to Tutorial Week 7 Mon - Week 7 Fri Milestone 3 (3%) - Due 2PM - 28/04/2025 Final Report (30%) - Due 2PM - 30/05/2025 Recorded Presentation (10%) - Due 2pm 11/06/2025",
       "other_conditions": "Peer assessed. See the conditions definitions",

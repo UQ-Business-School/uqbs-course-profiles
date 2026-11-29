@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3210-80181-7480",
-  "scraped_at": "2026-11-22T11:10:50.065598+00:00",
+  "scraped_at": "2026-11-29T11:10:12.974212+00:00",
   "course_code": "ECON3210",
   "class_code": "80181",
   "semester_code": "7480",
@@ -76,7 +76,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Essay/ Critique, Quiz, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Quiz, Problem set",
       "title": "open book unsupervised no timer",
       "weight": "20%",
       "due_date": "13/12/2024 - 16/12/2024; The Bb test must be submitted by 10am on Monday 16th December 2024.",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Quiz, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Quiz, Problem set",
       "title": "Online Open book unsupervised timed exam",
       "weight": "35%",
       "due_date": "2/01/2025 11:55 am; The Bb test must be started at 10:00am and submitted by 11:55am on Thursday 2nd January 2025",
@@ -108,7 +108,7 @@
       "id": "assessment-detail-0",
       "title": "open book unsupervised no timer",
       "mode": "Written",
-      "category": "Essay/ Critique, Quiz, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Quiz, Problem set",
       "weight": "20%",
       "due_date": "13/12/2024 - 16/12/2024 The Bb test must be submitted by 10am on Monday 16th December 2024.",
       "task_description": "This is a Bb test without a timer, available over a 3 day window from Friday 13th December 2024 10am to Monday 16th December 2024 10am. It covers topics 0, 1, 2 and 3 and comprises Part A) a few MCQ Part B) short exercises of the same nature as in tutorials with, however, different questions and Part C) critical writing questions with one statement to assess as true, false or unclear (and more importantly to justify) and 1 short extract/issue taken from media to explain and assess using the content of the course. The writing standards are very high in this course. Very precise and complete answers are expected, with concepts to be defined before being used, choice of approach to be justified, all stages of calculation to be shown, and result to be interpreted. Giving directly a result with no details and explanations will give students half the marks at the most. More information will be provided closer to the date. See more information and advice on assignment format on Bb under Assessment closer to the date. This assessment task evaluates students' abilities, skills and knowledge without the aid of Artificial Intelligence (AI). Students are advised that the use of AI technologies to develop responses is strictly prohibited and may constitute student misconduct under the Student Code of Conduct. Read full task description Hide full task description",
@@ -124,7 +124,7 @@
       "id": "assessment-detail-1",
       "title": "Online Open book unsupervised timed exam",
       "mode": "Written",
-      "category": "Essay/ Critique, Quiz, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Quiz, Problem set",
       "weight": "35%",
       "due_date": "2/01/2025 11:55 am The Bb test must be started at 10:00am and submitted by 11:55am on Thursday 2nd January 2025",
       "task_description": "This assessment is a open-book, unsupervised online exam with a timer of 115 minutes (10min reading time + 90min working time + 15min uploading time). Students must advise of and seek permission from employers for their study and examination commitments at the beginning of the semester as the usual demands of employment are not grounds for a deferred exam to be approved. The exam covers topics 3-6. Note that topic 3 is assessed twice. The exam comprises 1) MCQ of the same nature of online tests 2) exercises of the same nature as in tutorials with, however, different questions and 3) critical writing questions around statements to assess as true, false or unclear (and more importantly to justify) and extracts taken from the media to explain and assess with the content of the course. The writing standards are very high in the course. Very precise and complete answers are expected, with concepts to be defined before being used, choice of approach to be justified, all stages of calculation to be shown, and result to be interpreted. Giving directly a result with no details and explanations will give students half the marks at most. More information will be provided closer to the date. See more information and advice on the mid-term exam format on Bb under Assessment closer to the date. This assessment task evaluates students' abilities, skills and knowledge without the aid of Artificial Intelligence (AI). Students are advised that the use of AI technologies to develop responses is strictly prohibited and may constitute student misconduct under the Student Code of Conduct. Read full task description Hide full task description",

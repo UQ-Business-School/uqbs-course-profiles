@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM3208-60383-7560",
-  "scraped_at": "2026-11-22T11:05:43.386149+00:00",
+  "scraped_at": "2026-11-29T11:05:28.514009+00:00",
   "course_code": "BISM3208",
   "class_code": "60383",
   "semester_code": "7560",
@@ -86,7 +86,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "Emerging Technology: Team presentation",
       "weight": "10%",
       "due_date": "Week 3 - Week 7; Team presentation will be held during class of your assigned week. The slides for the presentation to be submitted 48 hours prior to the start of the seminar during which the presentation will take place.",
@@ -104,7 +104,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Product/ Design, Project",
+      "category": "Written assessment, Presentation, Product/ Design, Project",
       "title": "Digital Transformation Hackathon",
       "weight": "45%",
       "due_date": "Presentation During Class Week 12,; Written Report Week 13, Fri 4:00 pm",
@@ -119,7 +119,7 @@
       "id": "assessment-detail-0",
       "title": "Emerging Technology: Team presentation",
       "mode": "Oral",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "10%",
       "due_date": "Week 3 - Week 7 Team presentation will be held during class of your assigned week. The slides for the presentation to be submitted 48 hours prior to the start of the seminar during which the presentation will take place.",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -152,7 +152,7 @@
       "id": "assessment-detail-2",
       "title": "Digital Transformation Hackathon",
       "mode": "Oral, Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation, Product/ Design, Project",
+      "category": "Written assessment, Presentation, Product/ Design, Project",
       "weight": "45%",
       "due_date": "Presentation During Class Week 12, Written Report Week 13, Fri 4:00 pm",
       "other_conditions": "Peer assessed, Work integrated learning. See the conditions definitions",

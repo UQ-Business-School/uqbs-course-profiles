@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7301-60272-7460",
-  "scraped_at": "2026-11-22T11:21:01.457831+00:00",
+  "scraped_at": "2026-11-29T11:19:59.655261+00:00",
   "course_code": "MGTS7301",
   "class_code": "60272",
   "semester_code": "7460",
@@ -59,13 +59,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Reflection, Role play/ Simulation",
+      "category": "Reflection, Simulation",
       "title": "Strategic analysis reflections",
       "weight": "40% (Two reflection reports and one simulation game)",
       "due_date": "23/08/2024 3:00 pm; 20/09/2024 3:00 pm; 11/10/2024 3:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Business Tools For Making Decisions",
       "weight": "30%",
       "due_date": "21/10/2024 3:00 pm",
@@ -85,7 +85,7 @@
       "id": "assessment-detail-0",
       "title": "Strategic analysis reflections",
       "mode": "Written",
-      "category": "Reflection, Role play/ Simulation",
+      "category": "Reflection, Simulation",
       "weight": "40% (Two reflection reports and one simulation game)",
       "due_date": "23/08/2024 3:00 pm 20/09/2024 3:00 pm 11/10/2024 3:00 pm",
       "learning_outcomes_assessed": "L01, L03, L04",
@@ -99,7 +99,7 @@
       "id": "assessment-detail-1",
       "title": "Business Tools For Making Decisions",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "21/10/2024 3:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT7103-60372-7560",
-  "scraped_at": "2026-11-22T11:03:23.984538+00:00",
+  "scraped_at": "2026-11-29T11:03:14.302084+00:00",
   "course_code": "ACCT7103",
   "class_code": "60372",
   "semester_code": "7560",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Case Study: Audit Planning and testing",
       "weight": "20%",
       "due_date": "17/10/2025 2:00 pm",
@@ -129,7 +129,7 @@
       "id": "assessment-detail-1",
       "title": "Case Study: Audit Planning and testing",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "17/10/2025 2:00 pm",
       "other_conditions": "Peer assessed, Longitudinal. See the conditions definitions",

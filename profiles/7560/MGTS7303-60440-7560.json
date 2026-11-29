@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7303-60440-7560",
-  "scraped_at": "2026-11-22T11:21:13.170141+00:00",
+  "scraped_at": "2026-11-29T11:20:09.982773+00:00",
   "course_code": "MGTS7303",
   "class_code": "60440",
   "semester_code": "7560",
@@ -74,7 +74,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Examination",
+      "category": "Written assessment, Examination",
       "title": "Case Study Analysis Exam",
       "weight": "30%",
       "due_date": "During Your Seminar Week 5,; To be completed and handed in via Blackboard during your regular class seminar.; The task must be completed in-class. Identity will be verified, so please ensure you have your student card with you.",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "title": "Business Simulation of Strategic Choice",
       "weight": "40%",
       "due_date": "Business Simulation 1 Week 7,; Business Simulation 2 Week 8,; Business Simulation 3 Week 9,; Business Simulation 4 Week 11,; Work must be handed in in-class during weeks 7, 8, 9 and 11.",
@@ -94,7 +94,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Reflection",
       "weight": "30%",
       "due_date": "31/10/2025 1:00 pm"
@@ -105,7 +105,7 @@
       "id": "assessment-detail-0",
       "title": "Case Study Analysis Exam",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Examination",
+      "category": "Written assessment, Examination",
       "weight": "30%",
       "due_date": "During Your Seminar Week 5, To be completed and handed in via Blackboard during your regular class seminar. The task must be completed in-class. Identity will be verified, so please ensure you have your student card with you.",
       "other_conditions": "Time limited. See the conditions definitions",
@@ -124,7 +124,7 @@
       "id": "assessment-detail-1",
       "title": "Business Simulation of Strategic Choice",
       "mode": "Activity/ Performance",
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "weight": "40%",
       "due_date": "Business Simulation 1 Week 7, Business Simulation 2 Week 8, Business Simulation 3 Week 9, Business Simulation 4 Week 11, Work must be handed in in-class during weeks 7, 8, 9 and 11.",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -144,7 +144,7 @@
       "id": "assessment-detail-2",
       "title": "Reflection",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "31/10/2025 1:00 pm",
       "learning_outcomes_assessed": "L02, L04",

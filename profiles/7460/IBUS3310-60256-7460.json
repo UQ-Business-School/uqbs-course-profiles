@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/IBUS3310-60256-7460",
-  "scraped_at": "2026-11-22T11:18:04.703422+00:00",
+  "scraped_at": "2026-11-29T11:17:08.253182+00:00",
   "course_code": "IBUS3310",
   "class_code": "60256",
   "semester_code": "7460",
@@ -60,7 +60,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Case Study Presentation",
       "weight": "30%",
       "due_date": "Week 3 - Week 13; Each team will be allocated a week to present during their tutorial",
@@ -69,13 +69,13 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Company analysis",
       "weight": "40%",
       "due_date": "25/10/2024 4:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Take Home Assessment",
       "weight": "30%",
       "due_date": "4/11/2024 - 11/11/2024; This assessment will be scheduled by the school and run for 48 hours during the examination period."
@@ -86,7 +86,7 @@
       "id": "assessment-detail-0",
       "title": "Case Study Presentation",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "30%",
       "due_date": "Week 3 - Week 13 Each team will be allocated a week to present during their tutorial",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -104,7 +104,7 @@
       "id": "assessment-detail-1",
       "title": "Company analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "25/10/2024 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",
@@ -118,7 +118,7 @@
       "id": "assessment-detail-2",
       "title": "Take Home Assessment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "4/11/2024 - 11/11/2024 This assessment will be scheduled by the school and run for 48 hours during the examination period.",
       "other_conditions": "Time limited. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR7052-20394-7620",
-  "scraped_at": "2026-11-22T11:30:24.550318+00:00",
+  "scraped_at": "2026-11-29T11:29:19.422821+00:00",
   "course_code": "TOUR7052",
   "class_code": "20394",
   "semester_code": "7620",
@@ -60,7 +60,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Role play/ Simulation",
+      "category": "Written assessment, Presentation, Simulation",
       "title": "Airline Simulation",
       "weight": "60% Proposal video - 25%; Annual report - 25%; Performance metrics - 10%",
       "due_date": "Airline Proposal Video Presentation 2/04/2026 2:00 pm; Annual Report 7/05/2026 2:00 pm; Final Airline Performance Nominations 22/05/2026 5:00 pm; Peer Assessment 29/05/2026 5:00 pm; See Blackboard for more information about the due dates.",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "category": "Practical/ Demonstration, Role play/ Simulation",
+      "category": "Practical/ Demonstration, Simulation",
       "title": "Reflective Learning Assessment",
       "weight": "40%",
       "due_date": "Week 12 - Week 13; Each student will have a maximum of 10 minutes to complete this in-person assessment during an allocated time slot. Your specific time slot will be allocated by Week 11 of semester.",
@@ -84,7 +84,7 @@
       "id": "assessment-detail-0",
       "title": "Airline Simulation",
       "mode": "Activity/ Performance, Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Presentation, Role play/ Simulation",
+      "category": "Written assessment, Presentation, Simulation",
       "weight": "60% Proposal video - 25%; Annual report - 25%; Performance metrics - 10%",
       "due_date": "Airline Proposal Video Presentation 2/04/2026 2:00 pm Annual Report 7/05/2026 2:00 pm Final Airline Performance Nominations 22/05/2026 5:00 pm Peer Assessment 29/05/2026 5:00 pm See Blackboard for more information about the due dates.",
       "other_conditions": "Peer assessment factor, Longitudinal. See the conditions definitions",
@@ -102,7 +102,7 @@
       "id": "assessment-detail-1",
       "title": "Reflective Learning Assessment",
       "mode": "Oral",
-      "category": "Practical/ Demonstration, Role play/ Simulation",
+      "category": "Practical/ Demonstration, Simulation",
       "weight": "40%",
       "due_date": "Week 12 - Week 13 Each student will have a maximum of 10 minutes to complete this in-person assessment during an allocated time slot. Your specific time slot will be allocated by Week 11 of semester.",
       "other_conditions": "Time limited, Secure. See the conditions definitions",

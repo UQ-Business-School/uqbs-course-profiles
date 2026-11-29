@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/RBUS6923-60312-7460",
-  "scraped_at": "2026-11-22T11:26:36.027522+00:00",
+  "scraped_at": "2026-11-29T11:25:37.160337+00:00",
   "course_code": "RBUS6923",
   "class_code": "60312",
   "semester_code": "7460",
@@ -64,19 +64,19 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Workshop Mastery & Manuscript Critiques",
       "weight": "45% Individual",
       "due_date": "5 referee reports + 5 revised reports 2/08/2024 - 25/10/2024"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Data Analysis Assignment",
       "weight": "10%",
       "due_date": "4/10/2024 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Take Home Assessment",
       "weight": "45%",
       "due_date": "11/11/2024"
@@ -87,7 +87,7 @@
       "id": "assessment-detail-0",
       "title": "Workshop Mastery & Manuscript Critiques",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "45% Individual",
       "due_date": "5 referee reports + 5 revised reports 2/08/2024 - 25/10/2024",
       "learning_outcomes_assessed": "L01, L02, L03, L04",
@@ -101,7 +101,7 @@
       "id": "assessment-detail-1",
       "title": "Data Analysis Assignment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "10%",
       "due_date": "4/10/2024 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L04",
@@ -115,7 +115,7 @@
       "id": "assessment-detail-2",
       "title": "Take Home Assessment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "45%",
       "due_date": "11/11/2024",
       "other_conditions": "Time limited. See the conditions definitions",

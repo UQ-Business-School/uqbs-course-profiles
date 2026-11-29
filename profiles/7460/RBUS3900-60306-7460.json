@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/RBUS3900-60306-7460",
-  "scraped_at": "2026-11-22T11:25:39.917766+00:00",
+  "scraped_at": "2026-11-29T11:24:36.518281+00:00",
   "course_code": "RBUS3900",
   "class_code": "60306",
   "semester_code": "7460",
@@ -67,7 +67,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Strategic Business Research Proposal",
       "weight": "35% Individual Assessment",
       "due_date": "6/09/2024 5:00 pm"
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Strategic Business Research Project Report",
       "weight": "50% Individual Assessment",
       "due_date": "4/11/2024 5:00 pm"
@@ -93,7 +93,7 @@
       "id": "assessment-detail-0",
       "title": "Strategic Business Research Proposal",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "35% Individual Assessment",
       "due_date": "6/09/2024 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L05",
@@ -124,7 +124,7 @@
       "id": "assessment-detail-2",
       "title": "Strategic Business Research Project Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "50% Individual Assessment",
       "due_date": "4/11/2024 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05, L06",

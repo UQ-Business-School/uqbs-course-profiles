@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7618-60283-7460",
-  "scraped_at": "2026-11-22T11:22:31.578792+00:00",
+  "scraped_at": "2026-11-29T11:21:30.751313+00:00",
   "course_code": "MGTS7618",
   "class_code": "60283",
   "semester_code": "7460",
@@ -63,7 +63,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Practical/ Demonstration, Role play/ Simulation",
+      "category": "Practical/ Demonstration, Simulation",
       "title": "Mentorship and Assisting Others' Development",
       "weight": "10%",
       "due_date": "20/09/2024 4:00 pm; 1-2 lectures, depending on enrolment numbers"
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Essay/ Critique",
+      "category": "Written assessment, Essay/ Critique",
       "title": "Preparing Your Path Ahead to Wise Leadership",
       "weight": "50% Individual; 2,000 Words +/-10%",
       "due_date": "25/10/2024 2:00 pm"
@@ -89,7 +89,7 @@
       "id": "assessment-detail-0",
       "title": "Mentorship and Assisting Others' Development",
       "mode": "Activity/ Performance",
-      "category": "Practical/ Demonstration, Role play/ Simulation",
+      "category": "Practical/ Demonstration, Simulation",
       "weight": "10%",
       "due_date": "20/09/2024 4:00 pm 1-2 lectures, depending on enrolment numbers",
       "learning_outcomes_assessed": "L01, L03, L04, L05",
@@ -120,7 +120,7 @@
       "id": "assessment-detail-2",
       "title": "Preparing Your Path Ahead to Wise Leadership",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Essay/ Critique",
+      "category": "Written assessment, Essay/ Critique",
       "weight": "50% Individual; 2,000 Words +/-10%",
       "due_date": "25/10/2024 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L05",

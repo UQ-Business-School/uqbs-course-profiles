@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS3610-60528-7660",
-  "scraped_at": "2026-11-22T11:20:51.809157+00:00",
+  "scraped_at": "2026-11-29T11:19:50.702971+00:00",
   "course_code": "MGTS3610",
   "class_code": "60528",
   "semester_code": "7660",
@@ -62,7 +62,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Reflection, Role play/ Simulation",
+      "category": "Reflection, Simulation",
       "title": "Stakeholder Simulation Reflection (individual)",
       "weight": "30%",
       "due_date": "Simulation During Tutorials Week 5,; Reflection Week 7, Fri 5:00 pm",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "Team Project Presentation",
       "weight": "30%",
       "due_date": "Presentation Video - 5PM - 19/10/2026; In-class Discussion During Tutorials Week 12 - Week 13",
@@ -93,7 +93,7 @@
       "id": "assessment-detail-0",
       "title": "Stakeholder Simulation Reflection (individual)",
       "mode": "Activity/ Performance, Written",
-      "category": "Reflection, Role play/ Simulation",
+      "category": "Reflection, Simulation",
       "weight": "30%",
       "due_date": "Simulation During Tutorials Week 5, Reflection Week 7, Fri 5:00 pm",
       "learning_outcomes_assessed": "L02, L03, L04",
@@ -111,7 +111,7 @@
       "id": "assessment-detail-1",
       "title": "Team Project Presentation",
       "mode": "Activity/ Performance, Product/ Artefact/ Multimedia",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "30%",
       "due_date": "Presentation Video - 5PM - 19/10/2026 In-class Discussion During Tutorials Week 12 - Week 13",
       "other_conditions": "Time limited, Peer assessment factor, Secure. See the conditions definitions",

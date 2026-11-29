@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TRVT3003-60221-7460",
-  "scraped_at": "2026-11-22T11:30:50.718153+00:00",
+  "scraped_at": "2026-11-29T11:29:47.349470+00:00",
   "course_code": "TRVT3003",
   "class_code": "60221",
   "semester_code": "7460",
@@ -65,7 +65,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Examination",
+      "category": "Written assessment, Examination",
       "title": "In-Semester Exam During Class",
       "weight": "35% Individual; 1,000 Words",
       "due_date": "6/09/2024 10:00 am; During Tutorial Class 10:00 AM to 12:00PM",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Case study report",
       "weight": "40% 3,500 words; Group; Peer Assessment",
       "due_date": "8/10/2024 5:00 pm"
@@ -91,7 +91,7 @@
       "id": "assessment-detail-0",
       "title": "In-Semester Exam During Class",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Examination",
+      "category": "Written assessment, Examination",
       "weight": "35% Individual; 1,000 Words",
       "due_date": "6/09/2024 10:00 am During Tutorial Class 10:00 AM to 12:00PM",
       "learning_outcomes_assessed": "L01",
@@ -109,7 +109,7 @@
       "id": "assessment-detail-1",
       "title": "Case study report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40% 3,500 words; Group; Peer Assessment",
       "due_date": "8/10/2024 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",

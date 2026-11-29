@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7309-80081-7480",
-  "scraped_at": "2026-11-22T11:21:21.595174+00:00",
+  "scraped_at": "2026-11-29T11:20:17.620452+00:00",
   "course_code": "MGTS7309",
   "class_code": "80081",
   "semester_code": "7480",
@@ -63,7 +63,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution",
+      "category": "Participation",
       "title": "Class Activities",
       "weight": "55%",
       "due_date": "13/01/2025 1:00 pm; 15/01/2025 1:00 pm; 17/01/2025 1:00 pm; Case study conducted in teams during class. Individual preparation is due at 10am at the start of the case study classes.",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Organisational reporting for sustainability",
       "weight": "45%",
       "due_date": "7/02/2025 2:00 pm",
@@ -87,7 +87,7 @@
       "id": "assessment-detail-0",
       "title": "Class Activities",
       "mode": "Oral, Written",
-      "category": "Participation/ Student contribution",
+      "category": "Participation",
       "weight": "55%",
       "due_date": "13/01/2025 1:00 pm 15/01/2025 1:00 pm 17/01/2025 1:00 pm Case study conducted in teams during class. Individual preparation is due at 10am at the start of the case study classes.",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -105,7 +105,7 @@
       "id": "assessment-detail-1",
       "title": "Organisational reporting for sustainability",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "45%",
       "due_date": "7/02/2025 2:00 pm",
       "task_description": "Write a report to the CEO of your chosen organisation outlining why they require reporting for sustainability. Specific reporting recommendations are to be made and an explanation of how these will provide value to the organisation based on a discussion of the relevant decision-making, reporting, scientific and social sustainability literatures. You are encouraged to point out limitations of the reporting frameworks currently available for managing impacts that your organisation is expected to experience and how these may be overcome. A 5 minute video summary must be submitted as well as a 2,500 (+/- 10%) word report. This assessment task evaluates students' abilities, skills and knowledge without the aid of generative Artificial Intelligence (AI) or Machine Translation (MT). Students are advised that the use of AI or MT technologies to develop responses is strictly prohibited and may constitute student misconduct under the Student Code of Conduct. Read full task description Hide full task description",

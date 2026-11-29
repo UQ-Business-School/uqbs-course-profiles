@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7605-22457-7620",
-  "scraped_at": "2026-11-22T11:21:58.563322+00:00",
+  "scraped_at": "2026-11-29T11:20:56.575146+00:00",
   "course_code": "MGTS7605",
   "class_code": "22457",
   "semester_code": "7620",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Evaluate and Design a Performance Management System - REPORT",
       "weight": "30%",
       "due_date": "20/05/2026 3:00 pm",
@@ -114,7 +114,7 @@
       "id": "assessment-detail-1",
       "title": "Evaluate and Design a Performance Management System - REPORT",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "20/05/2026 3:00 pm",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

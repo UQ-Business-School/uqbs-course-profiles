@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS3603-60268-7460",
-  "scraped_at": "2026-11-22T11:20:23.014811+00:00",
+  "scraped_at": "2026-11-29T11:19:22.238985+00:00",
   "course_code": "MGTS3603",
   "class_code": "60268",
   "semester_code": "7460",
@@ -78,7 +78,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Portfolio, Reflection",
+      "category": "Progressive assessment, Reflection",
       "title": "Topic evaluation portfolio",
       "weight": "30%",
       "due_date": "7/08/2024 - 23/10/2024; Submission is due by 5 pm on the following day of the corresponding seminar session."
@@ -93,7 +93,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Case study Practical",
       "weight": "40% Individual",
       "due_date": "15/10/2024 10:15 am; 8:00 am to 10:15 am",
@@ -107,7 +107,7 @@
       "id": "assessment-detail-0",
       "title": "Topic evaluation portfolio",
       "mode": "Written",
-      "category": "Portfolio, Reflection",
+      "category": "Progressive assessment, Reflection",
       "weight": "30%",
       "due_date": "7/08/2024 - 23/10/2024 Submission is due by 5 pm on the following day of the corresponding seminar session.",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -139,7 +139,7 @@
       "id": "assessment-detail-2",
       "title": "Case study Practical",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40% Individual",
       "due_date": "15/10/2024 10:15 am 8:00 am to 10:15 am",
       "other_conditions": "Time limited. See the conditions definitions",

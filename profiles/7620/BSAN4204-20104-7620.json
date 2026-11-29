@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN4204-20104-7620",
-  "scraped_at": "2026-11-22T11:08:04.012050+00:00",
+  "scraped_at": "2026-11-29T11:07:31.766669+00:00",
   "course_code": "BSAN4204",
   "class_code": "20104",
   "semester_code": "7620",
@@ -61,13 +61,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Poster",
+      "category": "Visual assessment",
       "title": "One Page Pitch (A1)",
       "weight": "20%",
       "due_date": "2/04/2026 4:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "title": "Research Project (A2)",
       "weight": "50%",
       "due_date": "8/05/2026 4:00 pm"
@@ -88,7 +88,7 @@
       "id": "assessment-detail-0",
       "title": "One Page Pitch (A1)",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Poster",
+      "category": "Visual assessment",
       "weight": "20%",
       "due_date": "2/04/2026 4:00 pm",
       "other_conditions": "Work integrated learning. See the conditions definitions",
@@ -103,7 +103,7 @@
       "id": "assessment-detail-1",
       "title": "Research Project (A2)",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "weight": "50%",
       "due_date": "8/05/2026 4:00 pm",
       "other_conditions": "Work integrated learning. See the conditions definitions",

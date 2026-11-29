@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM2208-22448-7520",
-  "scraped_at": "2026-11-22T11:05:29.489516+00:00",
+  "scraped_at": "2026-11-29T11:05:14.972274+00:00",
   "course_code": "BISM2208",
   "class_code": "22448",
   "semester_code": "7520",
@@ -68,13 +68,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Project Brief",
       "weight": "35%",
       "due_date": "11/04/2025 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Project Management Plan and Presentation",
       "weight": "50% (35% Project Plan, 15% Presentation)",
       "due_date": "30/05/2025 5:00 pm",
@@ -94,7 +94,7 @@
       "id": "assessment-detail-0",
       "title": "Project Brief",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "35%",
       "due_date": "11/04/2025 5:00 pm",
       "task_description": "The assessment requires students to develop a project brief based on a case study. To create the brief, students must first identify a problem within the case study and propose a solution. The proposed solution must outline how an information system can be developed (or enhanced) to address the identified problem. The brief must include a number of sections, as outlined in the detailed task description on the Blackboard Course Site. AI Statement: Artificial Intelligence (AI) provides emerging tools that may support students in completing this assessment task. Students may appropriately use AI in completing this assessment task; however, students must clearly reference any use of AI in each instance. A failure to reference generative AI use may constitute student misconduct under the Student Code of Conduct. Read full task description Hide full task description",
@@ -107,7 +107,7 @@
       "id": "assessment-detail-1",
       "title": "Project Management Plan and Presentation",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "50% (35% Project Plan, 15% Presentation)",
       "due_date": "30/05/2025 5:00 pm",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

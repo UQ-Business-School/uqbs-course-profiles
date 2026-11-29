@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7301-20328-7520",
-  "scraped_at": "2026-11-22T11:21:02.865183+00:00",
+  "scraped_at": "2026-11-29T11:20:01.353647+00:00",
   "course_code": "MGTS7301",
   "class_code": "20328",
   "semester_code": "7520",
@@ -64,7 +64,7 @@
       "due_date": "31/03/2025 1:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration, Role play/ Simulation",
+      "category": "Written assessment, Practical/ Demonstration, Simulation",
       "title": "Business Tools For Making Decisions",
       "weight": "30%",
       "due_date": "9/05/2025 5:00 pm",
@@ -102,7 +102,7 @@
       "id": "assessment-detail-1",
       "title": "Business Tools For Making Decisions",
       "mode": "Activity/ Performance, Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration, Role play/ Simulation",
+      "category": "Written assessment, Practical/ Demonstration, Simulation",
       "weight": "30%",
       "due_date": "9/05/2025 5:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/LAWS7012-60047-7660",
-  "scraped_at": "2026-11-22T11:19:12.899868+00:00",
+  "scraped_at": "2026-11-29T11:18:14.869219+00:00",
   "course_code": "LAWS7012",
   "class_code": "60047",
   "semester_code": "7660",
@@ -72,7 +72,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Workshop Activities",
       "weight": "20%",
       "due_date": "Week 2 - Week 4; Week 6 - Week 11; Week 13 - Week 13; The Workshop Activity tasks will only be made available during the relevant scheduled Workshop classes and must be completed and submitted within the permitted working time.",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Legal Hypothetical",
       "weight": "25%",
       "due_date": "12/10/2026 2:00 pm",
@@ -105,7 +105,7 @@
       "id": "assessment-detail-0",
       "title": "Workshop Activities",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "20%",
       "due_date": "Week 2 - Week 4 Week 6 - Week 11 Week 13 - Week 13 The Workshop Activity tasks will only be made available during the relevant scheduled Workshop classes and must be completed and submitted within the permitted working time.",
       "other_conditions": "Time limited, Secure. See the conditions definitions",
@@ -122,7 +122,7 @@
       "id": "assessment-detail-1",
       "title": "Legal Hypothetical",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "12/10/2026 2:00 pm",
       "learning_outcomes_assessed": "L03, L06",

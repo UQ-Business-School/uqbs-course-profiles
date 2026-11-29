@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS2301-60320-7460",
-  "scraped_at": "2026-11-22T11:27:45.820874+00:00",
+  "scraped_at": "2026-11-29T11:26:48.944386+00:00",
   "course_code": "TIMS2301",
   "class_code": "60320",
   "semester_code": "7460",
@@ -56,7 +56,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Analysing Research Articles in Entrepreneurship",
       "weight": "20% 10% per submission",
       "due_date": "Week 3 Mon - Week 6 Mon",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Analysing and Synthesizing Research Articles in Entrepreneurship",
       "weight": "40%",
       "due_date": "4/11/2024 11:00 am",
@@ -88,7 +88,7 @@
       "id": "assessment-detail-0",
       "title": "Analysing Research Articles in Entrepreneurship",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20% 10% per submission",
       "due_date": "Week 3 Mon - Week 6 Mon",
       "learning_outcomes_assessed": "L01, L02, L03, L04",
@@ -122,7 +122,7 @@
       "id": "assessment-detail-2",
       "title": "Analysing and Synthesizing Research Articles in Entrepreneurship",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "4/11/2024 11:00 am",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

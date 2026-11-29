@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM7105-61910-7660",
-  "scraped_at": "2026-11-22T11:15:26.472493+00:00",
+  "scraped_at": "2026-11-29T11:14:35.549038+00:00",
   "course_code": "FINM7105",
   "class_code": "61910",
   "semester_code": "7660",
@@ -61,13 +61,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Role play/ Simulation",
+      "category": "Written assessment, Simulation",
       "title": "A1: Report and Trading Game Simulation",
       "weight": "40%",
       "due_date": "Discussion 29/08/2026 5:00 pm; Report 4/09/2026 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A2: Written Report",
       "weight": "60%",
       "due_date": "18/09/2026 5:00 pm"
@@ -78,7 +78,7 @@
       "id": "assessment-detail-0",
       "title": "A1: Report and Trading Game Simulation",
       "mode": "Activity/ Performance, Written",
-      "category": "Paper/ Report/ Annotation, Role play/ Simulation",
+      "category": "Written assessment, Simulation",
       "weight": "40%",
       "due_date": "Discussion 29/08/2026 5:00 pm Report 4/09/2026 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",
@@ -92,7 +92,7 @@
       "id": "assessment-detail-1",
       "title": "A2: Written Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "60%",
       "due_date": "18/09/2026 5:00 pm",
       "learning_outcomes_assessed": "L01, L04, L05",

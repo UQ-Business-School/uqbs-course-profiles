@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT7804-62620-7560",
-  "scraped_at": "2026-11-22T11:03:59.328672+00:00",
+  "scraped_at": "2026-11-29T11:03:51.961898+00:00",
   "course_code": "ACCT7804",
   "class_code": "62620",
   "semester_code": "7560",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A2: Financial Analysis and Valuation",
       "weight": "45%",
       "due_date": "19/09/2025 5:30 pm"
@@ -108,7 +108,7 @@
       "id": "assessment-detail-1",
       "title": "A2: Financial Analysis and Valuation",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "45%",
       "due_date": "19/09/2025 5:30 pm",
       "learning_outcomes_assessed": "L03, L04",

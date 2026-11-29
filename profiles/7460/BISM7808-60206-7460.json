@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7808-60206-7460",
-  "scraped_at": "2026-11-22T11:07:09.990281+00:00",
+  "scraped_at": "2026-11-29T11:06:43.384474+00:00",
   "course_code": "BISM7808",
   "class_code": "60206",
   "semester_code": "7460",
@@ -78,13 +78,13 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Executive Briefing: Information Technology Impact",
       "weight": "40%",
       "due_date": "4/11/2024 3:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Data Visualisation Evaluation",
       "weight": "30%",
       "due_date": "11/11/2024 3:00 pm"
@@ -113,7 +113,7 @@
       "id": "assessment-detail-1",
       "title": "Executive Briefing: Information Technology Impact",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "4/11/2024 3:00 pm",
       "learning_outcomes_assessed": "L01, L05",
@@ -127,7 +127,7 @@
       "id": "assessment-detail-2",
       "title": "Data Visualisation Evaluation",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "11/11/2024 3:00 pm",
       "learning_outcomes_assessed": "L01, L04",

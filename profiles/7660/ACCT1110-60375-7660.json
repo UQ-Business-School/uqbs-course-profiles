@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT1110-60375-7660",
-  "scraped_at": "2026-11-22T11:01:47.740116+00:00",
+  "scraped_at": "2026-11-29T11:01:43.165823+00:00",
   "course_code": "ACCT1110",
   "class_code": "60375",
   "semester_code": "7660",
@@ -64,7 +64,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Tutorial Preparation",
       "weight": "20%",
       "due_date": "Week 2 - Week 12"
@@ -95,7 +95,7 @@
       "id": "assessment-detail-0",
       "title": "Tutorial Preparation",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "20%",
       "due_date": "Week 2 - Week 12",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

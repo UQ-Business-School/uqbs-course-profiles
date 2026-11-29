@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7255-60390-7560",
-  "scraped_at": "2026-11-22T11:06:54.373042+00:00",
+  "scraped_at": "2026-11-29T11:06:28.836533+00:00",
   "course_code": "BISM7255",
   "class_code": "60390",
   "semester_code": "7560",
@@ -68,7 +68,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Computer Code, Paper/ Report/ Annotation, Product/ Design",
+      "category": "Computer Code, Written assessment, Product/ Design",
       "title": "Analysis and Design UML Modelling with Enterprise Architect Assessment",
       "weight": "35%",
       "due_date": "12/09/2025 4:00 pm"
@@ -94,7 +94,7 @@
       "id": "assessment-detail-0",
       "title": "Analysis and Design UML Modelling with Enterprise Architect Assessment",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Computer Code, Paper/ Report/ Annotation, Product/ Design",
+      "category": "Computer Code, Written assessment, Product/ Design",
       "weight": "35%",
       "due_date": "12/09/2025 4:00 pm",
       "learning_outcomes_assessed": "L02, L03, L04, L05",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN7214-64240-7460",
-  "scraped_at": "2026-11-22T11:08:54.832017+00:00",
+  "scraped_at": "2026-11-29T11:08:22.111512+00:00",
   "course_code": "BSAN7214",
   "class_code": "64240",
   "semester_code": "7460",
@@ -56,13 +56,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Digital Transformation Priorities",
       "weight": "40%",
       "due_date": "26/08/2024 4:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Digital Transformation Roadmap",
       "weight": "60%",
       "due_date": "Presentation 18/10/2024 2:00 pm; Final Report 25/10/2024 2:00 pm"
@@ -73,7 +73,7 @@
       "id": "assessment-detail-0",
       "title": "Digital Transformation Priorities",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "40%",
       "due_date": "26/08/2024 4:00 pm",
       "learning_outcomes_assessed": "L01, L02",
@@ -87,7 +87,7 @@
       "id": "assessment-detail-1",
       "title": "Digital Transformation Roadmap",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "60%",
       "due_date": "Presentation 18/10/2024 2:00 pm Final Report 25/10/2024 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",

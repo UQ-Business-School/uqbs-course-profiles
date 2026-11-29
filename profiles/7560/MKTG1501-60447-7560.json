@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG1501-60447-7560",
-  "scraped_at": "2026-11-22T11:23:56.547025+00:00",
+  "scraped_at": "2026-11-29T11:22:53.623713+00:00",
   "course_code": "MKTG1501",
   "class_code": "60447",
   "semester_code": "7560",
@@ -67,7 +67,7 @@
       "due_date": "Reflection 1 and 2 28/07/2025 - 15/08/2025; Reflection 3 and 4 15/09/2025 - 10/10/2025; Reflection 5 and 6 13/10/2025 - 31/10/2025"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Marketing Plan Part 1 - Environment & SWOT",
       "weight": "28%",
       "due_date": "Preparation document submission Week 5, Mon 8:00 am; Assessable tutorial Week 5,; Final report Week 7, Fri 4:00 pm",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Marketing Plan Part 2 - Marketing Strategy",
       "weight": "30%",
       "due_date": "24/10/2025 4:00 pm"
@@ -111,7 +111,7 @@
       "id": "assessment-detail-1",
       "title": "Marketing Plan Part 1 - Environment & SWOT",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "28%",
       "due_date": "Preparation document submission Week 5, Mon 8:00 am Assessable tutorial Week 5, Final report Week 7, Fri 4:00 pm",
       "other_conditions": "Peer assessment factor. See the conditions definitions",
@@ -129,7 +129,7 @@
       "id": "assessment-detail-2",
       "title": "Marketing Plan Part 2 - Marketing Strategy",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "24/10/2025 4:00 pm",
       "learning_outcomes_assessed": "L02, L03, L04, L05",

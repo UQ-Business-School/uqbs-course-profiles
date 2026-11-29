@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR7000-60330-7460",
-  "scraped_at": "2026-11-22T11:29:13.373672+00:00",
+  "scraped_at": "2026-11-29T11:28:14.035047+00:00",
   "course_code": "TOUR7000",
   "class_code": "60330",
   "semester_code": "7460",
@@ -67,7 +67,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Project, Reflection",
+      "category": "Participation, Project, Reflection",
       "title": "Industry Research Project",
       "weight": "60% - Team (40%) Individual (20%)",
       "due_date": "20/08/2024; 15/10/2024; 22/10/2024",
@@ -90,7 +90,7 @@
       "id": "assessment-detail-0",
       "title": "Industry Research Project",
       "mode": "Activity/ Performance, Oral, Written",
-      "category": "Participation/ Student contribution, Project, Reflection",
+      "category": "Participation, Project, Reflection",
       "weight": "60% - Team (40%) Individual (20%)",
       "due_date": "20/08/2024 15/10/2024 22/10/2024",
       "other_conditions": "Peer assessment factor, Work integrated learning. See the conditions definitions",

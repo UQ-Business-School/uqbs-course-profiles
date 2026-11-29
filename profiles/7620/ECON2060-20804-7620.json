@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2060-20804-7620",
-  "scraped_at": "2026-11-22T11:10:08.874723+00:00",
+  "scraped_at": "2026-11-29T11:09:31.394916+00:00",
   "course_code": "ECON2060",
   "class_code": "20804",
   "semester_code": "7620",
@@ -100,7 +100,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Tutorial worksheets",
       "weight": "20%",
       "due_date": "2/03/2026 - 29/05/2026; Weekly tutorial sheets must be submitted via Turnitin by 1pm on the Monday following the tutorial week. That is, the first (Week 2) tutorial worksheet will be due at 1pm on Monday of Week 3. In Week 10 only, the tutorial worksheet is due at 1pm on Tuesday due to the Labour Day Public Holiday."
@@ -129,7 +129,7 @@
       "id": "assessment-detail-0",
       "title": "Tutorial worksheets",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "20%",
       "due_date": "2/03/2026 - 29/05/2026 Weekly tutorial sheets must be submitted via Turnitin by 1pm on the Monday following the tutorial week. That is, the first (Week 2) tutorial worksheet will be due at 1pm on Monday of Week 3. In Week 10 only, the tutorial worksheet is due at 1pm on Tuesday due to the Labour Day Public Holiday.",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

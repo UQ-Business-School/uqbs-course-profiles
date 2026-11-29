@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM6211-20275-7520",
-  "scraped_at": "2026-11-22T11:05:54.996975+00:00",
+  "scraped_at": "2026-11-29T11:05:38.903370+00:00",
   "course_code": "BISM6211",
   "class_code": "20275",
   "semester_code": "7520",
@@ -71,7 +71,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "Contribution to and Leadership of Paper Discussion",
       "weight": "15%",
       "due_date": "Week 3 12/03/2025 3:00 pm; Week 5 26/03/2025 3:00 pm; Week 7 9/04/2025 3:00 pm; Week 9 30/04/2025 3:00 pm; Week 11 14/05/2025 3:00 pm; Week 13 28/05/2025 3:00 pm; Your evaluation reports must be upload to the course Blackboard Discussion Board; prior to; discussing the paper in class.",
@@ -101,7 +101,7 @@
       "id": "assessment-detail-0",
       "title": "Contribution to and Leadership of Paper Discussion",
       "mode": "Activity/ Performance",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "15%",
       "due_date": "Week 3 12/03/2025 3:00 pm Week 5 26/03/2025 3:00 pm Week 7 9/04/2025 3:00 pm Week 9 30/04/2025 3:00 pm Week 11 14/05/2025 3:00 pm Week 13 28/05/2025 3:00 pm Your evaluation reports must be upload to the course Blackboard Discussion Board prior to discussing the paper in class.",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05, L06",

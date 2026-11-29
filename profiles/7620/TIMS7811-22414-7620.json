@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS7811-22414-7620",
-  "scraped_at": "2026-11-22T11:28:46.038568+00:00",
+  "scraped_at": "2026-11-29T11:27:46.162849+00:00",
   "course_code": "TIMS7811",
   "class_code": "22414",
   "semester_code": "7620",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Consulting Report - Innovation strategy",
       "weight": "40%",
       "due_date": "8/06/2026 10:00 am",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Critical Reflection Essay",
       "weight": "30%",
       "due_date": "24/05/2026 1:00 pm",
@@ -112,7 +112,7 @@
       "id": "assessment-detail-1",
       "title": "Consulting Report - Innovation strategy",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "8/06/2026 10:00 am",
       "other_conditions": "Peer assessment factor. See the conditions definitions",
@@ -130,7 +130,7 @@
       "id": "assessment-detail-2",
       "title": "Critical Reflection Essay",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "24/05/2026 1:00 pm",
       "learning_outcomes_assessed": "L02, L03",

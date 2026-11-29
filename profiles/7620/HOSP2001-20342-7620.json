@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/HOSP2001-20342-7620",
-  "scraped_at": "2026-11-22T11:16:58.323358+00:00",
+  "scraped_at": "2026-11-29T11:16:03.429033+00:00",
   "course_code": "HOSP2001",
   "class_code": "20342",
   "semester_code": "7620",
@@ -53,7 +53,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Hotel Operations Case Study Report",
       "weight": "50%",
       "due_date": "14/04/2026 1:00 pm",
@@ -77,7 +77,7 @@
       "id": "assessment-detail-0",
       "title": "Hotel Operations Case Study Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "50%",
       "due_date": "14/04/2026 1:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

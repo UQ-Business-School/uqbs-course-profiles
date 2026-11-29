@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR7022-20390-7620",
-  "scraped_at": "2026-11-22T11:29:44.103201+00:00",
+  "scraped_at": "2026-11-29T11:28:42.800719+00:00",
   "course_code": "TOUR7022",
   "class_code": "20390",
   "semester_code": "7620",
@@ -64,7 +64,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Discussion Papers",
       "weight": "30% Two individual submissions worth 15% each",
       "due_date": "4:00 pm Week 5 Thu - Week 10 Thu"
@@ -95,7 +95,7 @@
       "id": "assessment-detail-0",
       "title": "Discussion Papers",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30% Two individual submissions worth 15% each",
       "due_date": "4:00 pm Week 5 Thu - Week 10 Thu",
       "learning_outcomes_assessed": "L02, L03",

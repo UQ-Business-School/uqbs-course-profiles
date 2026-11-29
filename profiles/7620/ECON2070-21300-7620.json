@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2070-21300-7620",
-  "scraped_at": "2026-11-22T11:10:14.700187+00:00",
+  "scraped_at": "2026-11-29T11:09:37.936485+00:00",
   "course_code": "ECON2070",
   "class_code": "21300",
   "semester_code": "7620",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Report: Game Theory in the News",
       "weight": "20%",
       "due_date": "24/04/2026 3:59 pm"
@@ -130,7 +130,7 @@
       "id": "assessment-detail-1",
       "title": "Report: Game Theory in the News",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "24/04/2026 3:59 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

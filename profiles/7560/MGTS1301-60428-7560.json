@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS1301-60428-7560",
-  "scraped_at": "2026-11-22T11:19:26.227075+00:00",
+  "scraped_at": "2026-11-29T11:18:28.526995+00:00",
   "course_code": "MGTS1301",
   "class_code": "60428",
   "semester_code": "7560",
@@ -49,7 +49,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Team-based tutorial assessment",
       "weight": "25% Best 4 of 6",
       "due_date": "Tutorial Assignment 1 Week 6,; Tutorial Assignment 2 Week 7,; Tutorial Assignment 3 Week 8,; Tutorial Assignment 4 Week 11,; Tutorial Assignment 5 Week 12,; Tutorial Assignment 6 Week 13,; During Your Assigned Tutorial",
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Management Issue Report",
       "weight": "25%",
       "due_date": "10/10/2025 1:00 pm"
@@ -80,7 +80,7 @@
       "id": "assessment-detail-0",
       "title": "Team-based tutorial assessment",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "25% Best 4 of 6",
       "due_date": "Tutorial Assignment 1 Week 6, Tutorial Assignment 2 Week 7, Tutorial Assignment 3 Week 8, Tutorial Assignment 4 Week 11, Tutorial Assignment 5 Week 12, Tutorial Assignment 6 Week 13, During Your Assigned Tutorial",
       "other_conditions": "Peer assessment factor. See the conditions definitions",
@@ -99,7 +99,7 @@
       "id": "assessment-detail-1",
       "title": "Management Issue Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "10/10/2025 1:00 pm",
       "learning_outcomes_assessed": "L02, L03",

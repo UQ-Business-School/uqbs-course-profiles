@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3520-60775-7560",
-  "scraped_at": "2026-11-22T11:11:21.892085+00:00",
+  "scraped_at": "2026-11-29T11:10:44.169313+00:00",
   "course_code": "ECON3520",
   "class_code": "60775",
   "semester_code": "7560",
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Assignment",
       "weight": "15%",
       "due_date": "24/10/2025 4:00 pm"
@@ -117,7 +117,7 @@
       "id": "assessment-detail-1",
       "title": "Assignment",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "15%",
       "due_date": "24/10/2025 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

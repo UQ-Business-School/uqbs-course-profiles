@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ADVT7506-60377-7560",
-  "scraped_at": "2026-11-22T11:04:20.651859+00:00",
+  "scraped_at": "2026-11-29T11:04:11.948978+00:00",
   "course_code": "ADVT7506",
   "class_code": "60377",
   "semester_code": "7560",
@@ -73,7 +73,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Consumer Insight Analysis Report",
       "weight": "30%",
       "due_date": "12/09/2025 3:00 pm"
@@ -103,7 +103,7 @@
       "id": "assessment-detail-0",
       "title": "Consumer Insight Analysis Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "12/09/2025 3:00 pm",
       "learning_outcomes_assessed": "L01, L02",

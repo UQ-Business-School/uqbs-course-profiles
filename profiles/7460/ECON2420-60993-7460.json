@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2420-60993-7460",
-  "scraped_at": "2026-11-22T11:10:28.187161+00:00",
+  "scraped_at": "2026-11-29T11:09:51.689127+00:00",
   "course_code": "ECON2420",
   "class_code": "60993",
   "semester_code": "7460",
@@ -82,7 +82,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Problem Set",
       "weight": "30%",
       "due_date": "23/08/2024 4:00 pm"
@@ -94,7 +94,7 @@
       "due_date": "11/10/2024 4:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Assignment",
       "weight": "40%",
       "due_date": "25/10/2024 4:00 pm"
@@ -105,7 +105,7 @@
       "id": "assessment-detail-0",
       "title": "Problem Set",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "30%",
       "due_date": "23/08/2024 4:00 pm",
       "learning_outcomes_assessed": "L01",
@@ -133,7 +133,7 @@
       "id": "assessment-detail-2",
       "title": "Assignment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "25/10/2024 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05, L06",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7309-62720-7560",
-  "scraped_at": "2026-11-22T11:21:23.355146+00:00",
+  "scraped_at": "2026-11-29T11:20:19.368935+00:00",
   "course_code": "MGTS7309",
   "class_code": "62720",
   "semester_code": "7560",
@@ -62,7 +62,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Essay/ Critique, Participation/ Student contribution, Reflection",
+      "category": "Essay/ Critique, Participation, Reflection",
       "title": "Case Studies",
       "weight": "60%",
       "due_date": "Case Study 1 15/08/2025 11:00 am; Case Study 2 29/08/2025; Case Study 3 19/09/2025; Case Study 4 10/10/2025; During Class",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Participation/ Student contribution, Presentation",
+      "category": "Essay/ Critique, Participation, Presentation",
       "title": "Project Presentation",
       "weight": "40%",
       "due_date": "Project Workshop & Peer Presentation 15% 17/10/2025 11:00 am; Final Project Presentation 15%; Q&A 10% 24/10/2025; During Class",
@@ -87,7 +87,7 @@
       "id": "assessment-detail-0",
       "title": "Case Studies",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Essay/ Critique, Participation/ Student contribution, Reflection",
+      "category": "Essay/ Critique, Participation, Reflection",
       "weight": "60%",
       "due_date": "Case Study 1 15/08/2025 11:00 am Case Study 2 29/08/2025 Case Study 3 19/09/2025 Case Study 4 10/10/2025 During Class",
       "other_conditions": "Peer assessed, Secure. See the conditions definitions",
@@ -105,7 +105,7 @@
       "id": "assessment-detail-1",
       "title": "Project Presentation",
       "mode": "Oral, Product/ Artefact/ Multimedia, Written",
-      "category": "Essay/ Critique, Participation/ Student contribution, Presentation",
+      "category": "Essay/ Critique, Participation, Presentation",
       "weight": "40%",
       "due_date": "Project Workshop & Peer Presentation 15% 17/10/2025 11:00 am Final Project Presentation 15% Q&A 10% 24/10/2025 During Class",
       "other_conditions": "Peer assessed, Secure. See the conditions definitions",

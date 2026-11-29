@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG1501-60294-7460",
-  "scraped_at": "2026-11-22T11:23:53.303291+00:00",
+  "scraped_at": "2026-11-29T11:22:50.543074+00:00",
   "course_code": "MKTG1501",
   "class_code": "60294",
   "semester_code": "7460",
@@ -62,7 +62,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution",
+      "category": "Written assessment, Participation",
       "title": "Marketing Plan Part 1 - Environment & SWOT",
       "weight": "30%",
       "due_date": "6/09/2024 4:00 pm; Group formation begins in tutorials in week 3.; Assessable tutorial workshop takes place in week 5.; Final group report is due in week 7.",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Marketing Plan Part 2 - Marketing Strategy",
       "weight": "40%",
       "due_date": "18/10/2024 4:00 pm"
@@ -92,7 +92,7 @@
       "id": "assessment-detail-0",
       "title": "Marketing Plan Part 1 - Environment & SWOT",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution",
+      "category": "Written assessment, Participation",
       "weight": "30%",
       "due_date": "6/09/2024 4:00 pm Group formation begins in tutorials in week 3. Assessable tutorial workshop takes place in week 5. Final group report is due in week 7.",
       "learning_outcomes_assessed": "L01, L02, L03, L04",
@@ -110,7 +110,7 @@
       "id": "assessment-detail-1",
       "title": "Marketing Plan Part 2 - Marketing Strategy",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "18/10/2024 4:00 pm",
       "learning_outcomes_assessed": "L02, L03, L04, L05",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/HOSP3005-60250-7460",
-  "scraped_at": "2026-11-22T11:17:21.133629+00:00",
+  "scraped_at": "2026-11-29T11:16:26.481445+00:00",
   "course_code": "HOSP3005",
   "class_code": "60250",
   "semester_code": "7460",
@@ -64,7 +64,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Blog Post",
       "weight": "40%",
       "due_date": "3/09/2024 1:00 pm"
@@ -76,7 +76,7 @@
       "due_date": "1/10/2024 1:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Podcast Script",
       "weight": "30%",
       "due_date": "25/10/2024 2:00 pm"
@@ -87,7 +87,7 @@
       "id": "assessment-detail-0",
       "title": "Blog Post",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "3/09/2024 1:00 pm",
       "learning_outcomes_assessed": "L01, L03, L04, L05",
@@ -116,7 +116,7 @@
       "id": "assessment-detail-2",
       "title": "Podcast Script",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "25/10/2024 2:00 pm",
       "learning_outcomes_assessed": "L01, L03",

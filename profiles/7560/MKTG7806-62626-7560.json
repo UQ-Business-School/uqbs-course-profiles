@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG7806-62626-7560",
-  "scraped_at": "2026-11-22T11:25:32.041458+00:00",
+  "scraped_at": "2026-11-29T11:24:28.347764+00:00",
   "course_code": "MKTG7806",
   "class_code": "62626",
   "semester_code": "7560",
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "A3: Written Strategy and Implementation Plan",
       "weight": "50%",
       "due_date": "28/07/2025 2:00 pm",
@@ -129,7 +129,7 @@
       "id": "assessment-detail-2",
       "title": "A3: Written Strategy and Implementation Plan",
       "mode": "Activity/ Performance, Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "50%",
       "due_date": "28/07/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

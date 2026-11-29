@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT7106-60387-7660",
-  "scraped_at": "2026-11-22T11:03:44.395708+00:00",
+  "scraped_at": "2026-11-29T11:03:35.914664+00:00",
   "course_code": "ACCT7106",
   "class_code": "60387",
   "semester_code": "7660",
@@ -72,7 +72,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Financial Statement Analysis Project - Part 1",
       "weight": "15%",
       "due_date": "7/09/2026 1:00 pm",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Financial Statement Analysis Project - Part 2",
       "weight": "15%",
       "due_date": "12/10/2026 1:00 pm",
@@ -115,7 +115,7 @@
       "id": "assessment-detail-0",
       "title": "Financial Statement Analysis Project - Part 1",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "15%",
       "due_date": "7/09/2026 1:00 pm",
       "other_conditions": "Peer assessment factor. See the conditions definitions",
@@ -132,7 +132,7 @@
       "id": "assessment-detail-1",
       "title": "Financial Statement Analysis Project - Part 2",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "15%",
       "due_date": "12/10/2026 1:00 pm",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

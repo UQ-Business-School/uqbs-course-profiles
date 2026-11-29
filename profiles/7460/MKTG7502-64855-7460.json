@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG7502-64855-7460",
-  "scraped_at": "2026-11-22T11:24:44.105166+00:00",
+  "scraped_at": "2026-11-29T11:23:40.328487+00:00",
   "course_code": "MKTG7502",
   "class_code": "64855",
   "semester_code": "7460",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Contemporary Case Evaluation",
       "weight": "40%",
       "due_date": "End of Semester Exam Period; 2/11/2024 - 16/11/2024; This assessment will be centrally scheduled and run for 24 hours during the examination period.",
@@ -148,7 +148,7 @@
       "id": "assessment-detail-2",
       "title": "Contemporary Case Evaluation",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "End of Semester Exam Period 2/11/2024 - 16/11/2024 This assessment will be centrally scheduled and run for 24 hours during the examination period.",
       "learning_outcomes_assessed": "L01, L02, L03",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS3301-60447-7660",
-  "scraped_at": "2026-11-22T11:20:13.006280+00:00",
+  "scraped_at": "2026-11-29T11:19:12.859578+00:00",
   "course_code": "MGTS3301",
   "class_code": "60447",
   "semester_code": "7660",
@@ -64,7 +64,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution, Role play/ Simulation",
+      "category": "Written assessment, Participation, Simulation",
       "title": "The Carnival of AI",
       "weight": "40%",
       "due_date": "Week 5,; Week 6,; Week 7,; Week 8,; Work must be submitted on Blackboard prior to the conclusion of class.",
@@ -98,7 +98,7 @@
       "id": "assessment-detail-0",
       "title": "The Carnival of AI",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution, Role play/ Simulation",
+      "category": "Written assessment, Participation, Simulation",
       "weight": "40%",
       "due_date": "Week 5, Week 6, Week 7, Week 8, Work must be submitted on Blackboard prior to the conclusion of class.",
       "other_conditions": "Secure. See the conditions definitions",

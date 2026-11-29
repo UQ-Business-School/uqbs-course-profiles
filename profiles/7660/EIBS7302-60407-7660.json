@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/EIBS7302-60407-7660",
-  "scraped_at": "2026-11-22T11:12:18.942820+00:00",
+  "scraped_at": "2026-11-29T11:11:38.810674+00:00",
   "course_code": "EIBS7302",
   "class_code": "60407",
   "semester_code": "7660",
@@ -63,13 +63,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Notebook/ Logbook, Participation/ Student contribution, Reflection",
+      "category": "Notebook/ Logbook, Participation, Reflection",
       "title": "Blogging on innovation",
       "weight": "30%",
       "due_date": "See details of all due dates in task description - 27/07/2026 - 9/11/2026; Comments after Monday Exam Week 1 5:00pm, will be considered late and attract a late penalty."
     },
     {
-      "category": "Examination, Reflection, Role play/ Simulation",
+      "category": "Examination, Reflection, Simulation",
       "title": "In-class reflection on strategic innovation",
       "weight": "30%",
       "due_date": "15/09/2026; During Seminar.",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Self-written case study",
       "weight": "40%",
       "due_date": "10/11/2026 5:00 pm"
@@ -90,7 +90,7 @@
       "id": "assessment-detail-0",
       "title": "Blogging on innovation",
       "mode": "Written",
-      "category": "Notebook/ Logbook, Participation/ Student contribution, Reflection",
+      "category": "Notebook/ Logbook, Participation, Reflection",
       "weight": "30%",
       "due_date": "See details of all due dates in task description - 27/07/2026 - 9/11/2026 Comments after Monday Exam Week 1 5:00pm, will be considered late and attract a late penalty.",
       "other_conditions": "Longitudinal. See the conditions definitions",
@@ -104,7 +104,7 @@
       "id": "assessment-detail-1",
       "title": "In-class reflection on strategic innovation",
       "mode": "Written",
-      "category": "Examination, Reflection, Role play/ Simulation",
+      "category": "Examination, Reflection, Simulation",
       "weight": "30%",
       "due_date": "15/09/2026 During Seminar.",
       "other_conditions": "Time limited, Secure. See the conditions definitions",
@@ -122,7 +122,7 @@
       "id": "assessment-detail-2",
       "title": "Self-written case study",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "10/11/2026 5:00 pm",
       "task_description": "What do you need to do? You need to write a case study—similar to the Harvard cases we used in class but shorter—about a real-world innovation example (i.e., a specific innovation, organisation, or industry) to teach others about innovation strategy and innovation management. You are required to pick one of the course's subjects, identify and gather information about a real-world example of your choice that allows you to discuss this subject, and analyse the example with the concepts and techniques from the course. The selected example must be different from the cases discussed in class, unless you analyse it through a completely different lens. The overall goal is to demonstrate that you understand a complex innovation strategy and innovation management subject well enough to be able to explain it to others in an accessible way. How do you need to do it? Your case study should be no longer than 2,000 words and contain the following elements: An introduction of the case study that creates interest A background section that provides insights into the case study's business environment A core analysis section that provides insights into the focal subject based on the case study A conclusion section that summarises the lessons learnt from the case study A list of references (not included in the word count) How do you present it? Your case study needs to communicate coherently, consistently and cohesively to enable others to learn about the focal subject. It is important that you distinguish between the significant—all the information you need to explain the focal subject—and the trivial—all the information that do not really matter for your analysis and only distract readers. Therefore, your case study needs to be: Precise and logically structured; Only include significant information; Identify trustworthy sources that others could use to validate or reject the case study information; and be Professionally presented, which includes consistent referencing of sources in APA style. See https://web.library.uq.edu.au/research-tools-techniques/referencing-style-guides#apa Read full task description Hide full task description",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2300-20808-7620",
-  "scraped_at": "2026-11-22T11:10:22.626823+00:00",
+  "scraped_at": "2026-11-29T11:09:45.639744+00:00",
   "course_code": "ECON2300",
   "class_code": "20808",
   "semester_code": "7620",
@@ -116,7 +116,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "title": "Weekly Quiz",
       "weight": "35% 7 best out of 10",
       "due_date": "Due during the tutorials in weeks 3,4,5, and 7-13.",
@@ -150,7 +150,7 @@
       "id": "assessment-detail-0",
       "title": "Weekly Quiz",
       "mode": "Written",
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "weight": "35% 7 best out of 10",
       "due_date": "Due during the tutorials in weeks 3,4,5, and 7-13.",
       "other_conditions": "Time limited, Secure. See the conditions definitions",

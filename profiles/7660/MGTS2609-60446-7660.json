@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS2609-60446-7660",
-  "scraped_at": "2026-11-22T11:20:05.777867+00:00",
+  "scraped_at": "2026-11-29T11:19:05.282612+00:00",
   "course_code": "MGTS2609",
   "class_code": "60446",
   "semester_code": "7660",
@@ -59,7 +59,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Case Study Analysis (Group)",
       "weight": "40%",
       "due_date": "5 submissions for marking Week 4 - Week 12; During tutorial.",
@@ -83,7 +83,7 @@
       "id": "assessment-detail-0",
       "title": "Case Study Analysis (Group)",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "40%",
       "due_date": "5 submissions for marking Week 4 - Week 12 During tutorial.",
       "other_conditions": "Peer assessed. See the conditions definitions",

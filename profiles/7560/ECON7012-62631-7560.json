@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON7012-62631-7560",
-  "scraped_at": "2026-11-22T11:11:56.789963+00:00",
+  "scraped_at": "2026-11-29T11:11:15.668813+00:00",
   "course_code": "ECON7012",
   "class_code": "62631",
   "semester_code": "7560",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Newspaper Article Review",
       "weight": "25%",
       "due_date": "9/09/2025 4:00 pm",
@@ -114,7 +114,7 @@
       "id": "assessment-detail-1",
       "title": "Newspaper Article Review",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "9/09/2025 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

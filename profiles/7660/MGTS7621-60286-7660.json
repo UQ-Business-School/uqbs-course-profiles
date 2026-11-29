@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7621-60286-7660",
-  "scraped_at": "2026-11-22T11:22:54.474723+00:00",
+  "scraped_at": "2026-11-29T11:21:53.319170+00:00",
   "course_code": "MGTS7621",
   "class_code": "60286",
   "semester_code": "7660",
@@ -85,13 +85,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "title": "Professional Development Reflective Journal",
       "weight": "50%",
       "due_date": "14/09/2026 10:00 am"
     },
     {
-      "category": "Portfolio",
+      "category": "Progressive assessment",
       "title": "Career ePortfolio",
       "weight": "50%",
       "due_date": "9/11/2026 10:00 am"
@@ -102,7 +102,7 @@
       "id": "assessment-detail-0",
       "title": "Professional Development Reflective Journal",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "weight": "50%",
       "due_date": "14/09/2026 10:00 am",
       "other_conditions": "Longitudinal. See the conditions definitions",
@@ -117,7 +117,7 @@
       "id": "assessment-detail-1",
       "title": "Career ePortfolio",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Portfolio",
+      "category": "Progressive assessment",
       "weight": "50%",
       "due_date": "9/11/2026 10:00 am",
       "learning_outcomes_assessed": "L01, L02, L04, L05",

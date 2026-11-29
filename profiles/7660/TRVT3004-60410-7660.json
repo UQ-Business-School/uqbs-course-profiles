@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TRVT3004-60410-7660",
-  "scraped_at": "2026-11-22T11:30:58.662471+00:00",
+  "scraped_at": "2026-11-29T11:29:54.931981+00:00",
   "course_code": "TRVT3004",
   "class_code": "60410",
   "semester_code": "7660",
@@ -64,7 +64,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Portfolio",
+      "category": "Participation, Progressive assessment",
       "title": "Assignment 1 Strategic Analysis Portfolio",
       "weight": "30% Individual - Each activity is worth 6%.",
       "due_date": "Week 3 Thu - Week 9 Thu; This assessment will take place during the scheduled tutorial times for this course.; Seven in-class tutorial activities (Weeks 3–9), students are required to complete a minimum of five (5) activities.; Students complete one activity each week during tutorials.; Students are expected to actively participate in tutorial discussions, workshops, data analysis activities and strategic exercises before completing their individual submission.",
@@ -94,7 +94,7 @@
       "id": "assessment-detail-0",
       "title": "Assignment 1 Strategic Analysis Portfolio",
       "mode": "Activity/ Performance, Written",
-      "category": "Participation/ Student contribution, Portfolio",
+      "category": "Participation, Progressive assessment",
       "weight": "30% Individual - Each activity is worth 6%.",
       "due_date": "Week 3 Thu - Week 9 Thu This assessment will take place during the scheduled tutorial times for this course. Seven in-class tutorial activities (Weeks 3–9), students are required to complete a minimum of five (5) activities. Students complete one activity each week during tutorials. Students are expected to actively participate in tutorial discussions, workshops, data analysis activities and strategic exercises before completing their individual submission.",
       "other_conditions": "Time limited. See the conditions definitions",

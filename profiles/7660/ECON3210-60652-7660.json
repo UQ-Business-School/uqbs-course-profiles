@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3210-60652-7660",
-  "scraped_at": "2026-11-22T11:10:54.511635+00:00",
+  "scraped_at": "2026-11-29T11:10:17.120290+00:00",
   "course_code": "ECON3210",
   "class_code": "60652",
   "semester_code": "7660",
@@ -104,7 +104,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "title": "Tutorial engagement tests",
       "weight": "20% (Best 8 of 13)",
       "due_date": "Due during the tutorials in weeks 1-13.",
@@ -113,7 +113,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Examination, Quiz, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Examination, Quiz, Problem set",
       "title": "In-semester Exam",
       "weight": "20%",
       "due_date": "In-semester Saturday; 5/09/2026 - 20/09/2026; The in-semester exam will be scheduled at one of the following dates: Saturday 5th, Friday 11th, Saturday 12th, Sunday 13th, Friday 18th, Saturday 19th or Sunday 20th September 2026. UQ will release the exam date, time and venue in mid August. In the meantime please keep all the above dates free of any other commitments.",
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Examination, Quiz, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Examination, Quiz, Problem set",
       "title": "End-of-semester Exam",
       "weight": "60%",
       "due_date": "End of Semester Exam Period; 7/11/2026 - 21/11/2026",
@@ -138,7 +138,7 @@
       "id": "assessment-detail-0",
       "title": "Tutorial engagement tests",
       "mode": "Written",
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "weight": "20% (Best 8 of 13)",
       "due_date": "Due during the tutorials in weeks 1-13.",
       "other_conditions": "Time limited, Secure. See the conditions definitions",
@@ -155,7 +155,7 @@
       "id": "assessment-detail-1",
       "title": "In-semester Exam",
       "mode": "Written",
-      "category": "Essay/ Critique, Examination, Quiz, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Examination, Quiz, Problem set",
       "weight": "20%",
       "due_date": "In-semester Saturday 5/09/2026 - 20/09/2026 The in-semester exam will be scheduled at one of the following dates: Saturday 5th, Friday 11th, Saturday 12th, Sunday 13th, Friday 18th, Saturday 19th or Sunday 20th September 2026. UQ will release the exam date, time and venue in mid August. In the meantime please keep all the above dates free of any other commitments.",
       "other_conditions": "Time limited, Secure. See the conditions definitions",
@@ -173,7 +173,7 @@
       "id": "assessment-detail-2",
       "title": "End-of-semester Exam",
       "mode": "Written",
-      "category": "Essay/ Critique, Examination, Quiz, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Examination, Quiz, Problem set",
       "weight": "60%",
       "due_date": "End of Semester Exam Period 7/11/2026 - 21/11/2026",
       "other_conditions": "Time limited, Secure. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/IBUS7322-60259-7460",
-  "scraped_at": "2026-11-22T11:18:38.227451+00:00",
+  "scraped_at": "2026-11-29T11:17:40.753516+00:00",
   "course_code": "IBUS7322",
   "class_code": "60259",
   "semester_code": "7460",
@@ -61,7 +61,7 @@
       "due_date": "9/10/2024 4:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "International Service Operations Team Presentation",
       "weight": "20%",
       "due_date": "Week 5 - Week 12; Each team will be allocated a seminar week to present.",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Take Home Assessment",
       "weight": "50%",
       "due_date": "This assessment will be scheduled by the school and run for 48 hours during the examination period.",
@@ -99,7 +99,7 @@
       "id": "assessment-detail-1",
       "title": "International Service Operations Team Presentation",
       "mode": "Oral",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "20%",
       "due_date": "Week 5 - Week 12 Each team will be allocated a seminar week to present.",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -118,7 +118,7 @@
       "id": "assessment-detail-2",
       "title": "Take Home Assessment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "50%",
       "due_date": "This assessment will be scheduled by the school and run for 48 hours during the examination period.",
       "other_conditions": "Time limited. See the conditions definitions",

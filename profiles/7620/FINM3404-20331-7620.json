@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM3404-20331-7620",
-  "scraped_at": "2026-11-22T11:13:57.046717+00:00",
+  "scraped_at": "2026-11-29T11:13:09.882097+00:00",
   "course_code": "FINM3404",
   "class_code": "20331",
   "semester_code": "7620",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Case Study - Assignment",
       "weight": "25%",
       "due_date": "19/05/2026 3:00 pm",
@@ -120,7 +120,7 @@
       "id": "assessment-detail-1",
       "title": "Case Study - Assignment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "19/05/2026 3:00 pm",
       "learning_outcomes_assessed": "L01, L03, L04, L05",

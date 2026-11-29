@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TRVT2002-60491-7660",
-  "scraped_at": "2026-11-22T11:30:38.553405+00:00",
+  "scraped_at": "2026-11-29T11:29:33.031186+00:00",
   "course_code": "TRVT2002",
   "class_code": "60491",
   "semester_code": "7660",
@@ -57,7 +57,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Reflection, Role play/ Simulation",
+      "category": "Reflection, Simulation",
       "title": "Role play reflection",
       "weight": "30%",
       "due_date": "17/08/2026 - 7/09/2026; Reflections and feedback to other group members to be handwritten and submitted to the teaching team before the end of the seminar each week.",
@@ -67,13 +67,13 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Sales Dialogue",
       "weight": "30%",
       "due_date": "22/09/2026 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Distribution Strategy",
       "weight": "40%",
       "due_date": "30/10/2026 2:00 pm"
@@ -84,7 +84,7 @@
       "id": "assessment-detail-0",
       "title": "Role play reflection",
       "mode": "Written",
-      "category": "Reflection, Role play/ Simulation",
+      "category": "Reflection, Simulation",
       "weight": "30%",
       "due_date": "17/08/2026 - 7/09/2026 Reflections and feedback to other group members to be handwritten and submitted to the teaching team before the end of the seminar each week.",
       "other_conditions": "Time limited, Secure. See the conditions definitions",
@@ -103,7 +103,7 @@
       "id": "assessment-detail-1",
       "title": "Sales Dialogue",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "22/09/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L03",
@@ -117,7 +117,7 @@
       "id": "assessment-detail-2",
       "title": "Distribution Strategy",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "30/10/2026 2:00 pm",
       "learning_outcomes_assessed": "L02, L03, L04",

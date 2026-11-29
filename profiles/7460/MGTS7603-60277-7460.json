@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7603-60277-7460",
-  "scraped_at": "2026-11-22T11:21:42.251123+00:00",
+  "scraped_at": "2026-11-29T11:20:40.380958+00:00",
   "course_code": "MGTS7603",
   "class_code": "60277",
   "semester_code": "7460",
@@ -69,7 +69,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Portfolio",
+      "category": "Written assessment, Progressive assessment",
       "title": "A1: In Seminar Exercises",
       "weight": "30% Individual",
       "due_date": "Week 4 - Week 12; In class",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A2: Current Issues in Strategic Human Resource Mang",
       "weight": "40% Individual; 2000 Words",
       "due_date": "4/10/2024 5:00 pm"
@@ -95,7 +95,7 @@
       "id": "assessment-detail-0",
       "title": "A1: In Seminar Exercises",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Portfolio",
+      "category": "Written assessment, Progressive assessment",
       "weight": "30% Individual",
       "due_date": "Week 4 - Week 12 In class",
       "other_conditions": "Student specific. See the conditions definitions",
@@ -113,7 +113,7 @@
       "id": "assessment-detail-1",
       "title": "A2: Current Issues in Strategic Human Resource Mang",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40% Individual; 2000 Words",
       "due_date": "4/10/2024 5:00 pm",
       "other_conditions": "Student specific. See the conditions definitions",

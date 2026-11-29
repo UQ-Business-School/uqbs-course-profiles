@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS3309-60321-7460",
-  "scraped_at": "2026-11-22T11:28:01.311389+00:00",
+  "scraped_at": "2026-11-29T11:27:02.563347+00:00",
   "course_code": "TIMS3309",
   "class_code": "60321",
   "semester_code": "7460",
@@ -78,7 +78,7 @@
       "due_date": "29/07/2024 - 30/09/2024; Weekly prior to class, starting in Week 2"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Innovation case study",
       "weight": "40%",
       "due_date": "4/11/2024 10:00 pm",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "category": "Presentation, Poster, Product/ Design",
+      "category": "Presentation, Visual assessment, Product/ Design",
       "title": "Team Photo Presentation",
       "weight": "20% Group",
       "due_date": "26/08/2024 - 26/08/2024; After submission, you may be asked to share parts of the presentation or your insights with the class.",
@@ -115,7 +115,7 @@
       "id": "assessment-detail-1",
       "title": "Innovation case study",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "4/11/2024 10:00 pm",
       "learning_outcomes_assessed": "L02, L03, L04, L05, L06",
@@ -132,7 +132,7 @@
       "id": "assessment-detail-2",
       "title": "Team Photo Presentation",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Presentation, Poster, Product/ Design",
+      "category": "Presentation, Visual assessment, Product/ Design",
       "weight": "20% Group",
       "due_date": "26/08/2024 - 26/08/2024 After submission, you may be asked to share parts of the presentation or your insights with the class.",
       "other_conditions": "Peer assessed. See the conditions definitions",

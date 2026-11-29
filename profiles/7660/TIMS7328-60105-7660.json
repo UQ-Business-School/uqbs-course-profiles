@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS7328-60105-7660",
-  "scraped_at": "2026-11-22T11:28:33.103347+00:00",
+  "scraped_at": "2026-11-29T11:27:34.229138+00:00",
   "course_code": "TIMS7328",
   "class_code": "60105",
   "semester_code": "7660",
@@ -65,7 +65,7 @@
       "due_date": "11/09/2026 1:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Video Team Project - Scenario Planning",
       "weight": "30%",
       "due_date": "9/10/2026 1:00 pm",
@@ -108,7 +108,7 @@
       "id": "assessment-detail-1",
       "title": "Video Team Project - Scenario Planning",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "30%",
       "due_date": "9/10/2026 1:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM3403-20330-7620",
-  "scraped_at": "2026-11-22T11:13:51.193069+00:00",
+  "scraped_at": "2026-11-29T11:13:04.094206+00:00",
   "course_code": "FINM3403",
   "class_code": "20330",
   "semester_code": "7620",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Case Study - Assignment",
       "weight": "20%",
       "due_date": "25/05/2026 3:00 pm; Case questions will be made available on Blackboard on Monday Week 10 (9 am); .",
@@ -116,7 +116,7 @@
       "id": "assessment-detail-1",
       "title": "Case Study - Assignment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "25/05/2026 3:00 pm Case questions will be made available on Blackboard on Monday Week 10 (9 am) .",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

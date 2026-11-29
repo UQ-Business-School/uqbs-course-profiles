@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG7502-62327-7660",
-  "scraped_at": "2026-11-22T11:24:50.105309+00:00",
+  "scraped_at": "2026-11-29T11:23:47.037898+00:00",
   "course_code": "MKTG7502",
   "class_code": "62327",
   "semester_code": "7660",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "Brand Strategy Audit",
       "weight": "40%",
       "due_date": "Week 11 - Week 12; In tutorials in Weeks, 11 and 12.",
@@ -114,7 +114,7 @@
       "id": "assessment-detail-1",
       "title": "Brand Strategy Audit",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "40%",
       "due_date": "Week 11 - Week 12 In tutorials in Weeks, 11 and 12.",
       "other_conditions": "Time limited, Peer assessed, Longitudinal, Secure. See the conditions definitions",

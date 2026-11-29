@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS2607-60264-7460",
-  "scraped_at": "2026-11-22T11:19:57.527945+00:00",
+  "scraped_at": "2026-11-29T11:18:57.058355+00:00",
   "course_code": "MGTS2607",
   "class_code": "60264",
   "semester_code": "7460",
@@ -90,13 +90,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Portfolio, Reflection",
+      "category": "Progressive assessment, Reflection",
       "title": "Critical Reflective Journal (Portfolio)",
       "weight": "50%",
       "due_date": "Practice Reflection 9/08/2024 5:00 pm; Full Portfolio 8/11/2024 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Critical Review Report",
       "weight": "50%",
       "due_date": "Part A 9/09/2024 5:00 pm; Part B 25/10/2024 5:00 pm"
@@ -107,7 +107,7 @@
       "id": "assessment-detail-0",
       "title": "Critical Reflective Journal (Portfolio)",
       "mode": "Written",
-      "category": "Portfolio, Reflection",
+      "category": "Progressive assessment, Reflection",
       "weight": "50%",
       "due_date": "Practice Reflection 9/08/2024 5:00 pm Full Portfolio 8/11/2024 5:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",
@@ -122,7 +122,7 @@
       "id": "assessment-detail-1",
       "title": "Critical Review Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "50%",
       "due_date": "Part A 9/09/2024 5:00 pm Part B 25/10/2024 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

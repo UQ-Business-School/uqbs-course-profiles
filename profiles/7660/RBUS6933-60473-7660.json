@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/RBUS6933-60473-7660",
-  "scraped_at": "2026-11-22T11:26:49.732749+00:00",
+  "scraped_at": "2026-11-29T11:25:50.628078+00:00",
   "course_code": "RBUS6933",
   "class_code": "60473",
   "semester_code": "7660",
@@ -69,7 +69,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Literature Review",
       "weight": "30%",
       "due_date": "4/09/2026 5:00 pm",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Research Design Proposal",
       "weight": "40%",
       "due_date": "9/10/2026 5:00 pm",
@@ -102,7 +102,7 @@
       "id": "assessment-detail-0",
       "title": "Literature Review",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "4/09/2026 5:00 pm",
       "learning_outcomes_assessed": "L01, L04, L05",
@@ -119,7 +119,7 @@
       "id": "assessment-detail-1",
       "title": "Research Design Proposal",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "9/10/2026 5:00 pm",
       "other_conditions": "Student specific. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS7317-20351-7520",
-  "scraped_at": "2026-11-22T11:28:25.864614+00:00",
+  "scraped_at": "2026-11-29T11:27:26.976989+00:00",
   "course_code": "TIMS7317",
   "class_code": "20351",
   "semester_code": "7520",
@@ -69,7 +69,7 @@
       "due_date": "4/04/2025 1:00 pm"
     },
     {
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "title": "Team Sustainability Role Play and Report",
       "weight": "35%",
       "due_date": "12/05/2025 1:00 pm"
@@ -100,7 +100,7 @@
       "id": "assessment-detail-1",
       "title": "Team Sustainability Role Play and Report",
       "mode": "Activity/ Performance, Written",
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "weight": "35%",
       "due_date": "12/05/2025 1:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

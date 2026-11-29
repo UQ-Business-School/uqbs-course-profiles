@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT3106-60179-7460",
-  "scraped_at": "2026-11-22T11:02:46.328989+00:00",
+  "scraped_at": "2026-11-29T11:02:37.780656+00:00",
   "course_code": "ACCT3106",
   "class_code": "60179",
   "semester_code": "7460",
@@ -61,7 +61,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Financial analysis and valuation project part 1",
       "weight": "20%",
       "due_date": "6/09/2024 2:00 pm"
@@ -88,7 +88,7 @@
       "id": "assessment-detail-0",
       "title": "Financial analysis and valuation project part 1",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "20%",
       "due_date": "6/09/2024 2:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",

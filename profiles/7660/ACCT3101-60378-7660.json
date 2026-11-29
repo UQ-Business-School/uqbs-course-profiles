@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT3101-60378-7660",
-  "scraped_at": "2026-11-22T11:02:28.481184+00:00",
+  "scraped_at": "2026-11-29T11:02:20.950925+00:00",
   "course_code": "ACCT3101",
   "class_code": "60378",
   "semester_code": "7660",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Group Assignment - Case Study: Audit Planning and Testing",
       "weight": "20%",
       "due_date": "16/10/2026 4:00 pm; Upload your case study on Blackboard via Turn-it-in before the due date. Only one student needs to submit the case study for the group but please clearly specify the identification details of all team members on the first page of the case study file.",
@@ -124,7 +124,7 @@
       "id": "assessment-detail-1",
       "title": "Group Assignment - Case Study: Audit Planning and Testing",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "16/10/2026 4:00 pm Upload your case study on Blackboard via Turn-it-in before the due date. Only one student needs to submit the case study for the group but please clearly specify the identification details of all team members on the first page of the case study file.",
       "other_conditions": "Peer assessed. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/LAWS3100-20227-7520",
-  "scraped_at": "2026-11-22T11:18:50.882245+00:00",
+  "scraped_at": "2026-11-29T11:17:54.782139+00:00",
   "course_code": "LAWS3100",
   "class_code": "20227",
   "semester_code": "7520",
@@ -70,7 +70,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Tutorial Exercise",
       "weight": "10%",
       "due_date": "3/03/2025 - 26/05/2025",
@@ -102,7 +102,7 @@
       "id": "assessment-detail-0",
       "title": "Tutorial Exercise",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "10%",
       "due_date": "3/03/2025 - 26/05/2025",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

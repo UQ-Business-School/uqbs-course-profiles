@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3350-20811-7620",
-  "scraped_at": "2026-11-22T11:10:58.668053+00:00",
+  "scraped_at": "2026-11-29T11:10:21.306678+00:00",
   "course_code": "ECON3350",
   "class_code": "20811",
   "semester_code": "7620",
@@ -100,13 +100,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Project, Tutorial/ Problem Set",
+      "category": "Written assessment, Project, Problem set",
       "title": "Research Report 1",
       "weight": "20%",
       "due_date": "17/04/2026 1:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Research Report 2",
       "weight": "30%",
       "due_date": "22/05/2026 1:00 pm"
@@ -127,7 +127,7 @@
       "id": "assessment-detail-0",
       "title": "Research Report 1",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project, Tutorial/ Problem Set",
+      "category": "Written assessment, Project, Problem set",
       "weight": "20%",
       "due_date": "17/04/2026 1:00 pm",
       "learning_outcomes_assessed": "L01, L02",
@@ -141,7 +141,7 @@
       "id": "assessment-detail-1",
       "title": "Research Report 2",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "22/05/2026 1:00 pm",
       "learning_outcomes_assessed": "L03, L05, L06",

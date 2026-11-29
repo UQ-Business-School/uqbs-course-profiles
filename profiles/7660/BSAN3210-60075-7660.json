@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN3210-60075-7660",
-  "scraped_at": "2026-11-22T11:07:50.912149+00:00",
+  "scraped_at": "2026-11-29T11:07:19.795090+00:00",
   "course_code": "BSAN3210",
   "class_code": "60075",
   "semester_code": "7660",
@@ -62,7 +62,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "title": "Python Foundations Project (A1)",
       "weight": "20%",
       "due_date": "9/09/2026 5:00 pm"
@@ -89,7 +89,7 @@
       "id": "assessment-detail-0",
       "title": "Python Foundations Project (A1)",
       "mode": "Written",
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "weight": "20%",
       "due_date": "9/09/2026 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM1415-60225-7460",
-  "scraped_at": "2026-11-22T11:13:07.669830+00:00",
+  "scraped_at": "2026-11-29T11:12:25.780746+00:00",
   "course_code": "FINM1415",
   "class_code": "60225",
   "semester_code": "7460",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Share Valuation Report",
       "weight": "20%",
       "due_date": "4/10/2024 2:00 pm"
@@ -113,7 +113,7 @@
       "id": "assessment-detail-1",
       "title": "Share Valuation Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "4/10/2024 2:00 pm",
       "learning_outcomes_assessed": "L01, L02",

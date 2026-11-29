@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR7031-20360-7520",
-  "scraped_at": "2026-11-22T11:29:57.730361+00:00",
+  "scraped_at": "2026-11-29T11:28:54.783162+00:00",
   "course_code": "TOUR7031",
   "class_code": "20360",
   "semester_code": "7520",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "title": "Facility Design Proposal",
       "weight": "50%",
       "due_date": "30/05/2025 4:00 pm",
@@ -103,7 +103,7 @@
       "id": "assessment-detail-1",
       "title": "Facility Design Proposal",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "weight": "50%",
       "due_date": "30/05/2025 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",

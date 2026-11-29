@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT7101-60383-7660",
-  "scraped_at": "2026-11-22T11:03:11.379233+00:00",
+  "scraped_at": "2026-11-29T11:03:02.077470+00:00",
   "course_code": "ACCT7101",
   "class_code": "60383",
   "semester_code": "7660",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Financial Report Analysis and Decision Making",
       "weight": "25%",
       "due_date": "7/10/2026 1:00 pm; The exact due date may be updated once the In-Semester exam timetable is released.",
@@ -113,7 +113,7 @@
       "id": "assessment-detail-1",
       "title": "Financial Report Analysis and Decision Making",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "7/10/2026 1:00 pm The exact due date may be updated once the In-Semester exam timetable is released.",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

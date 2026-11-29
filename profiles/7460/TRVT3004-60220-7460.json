@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TRVT3004-60220-7460",
-  "scraped_at": "2026-11-22T11:30:55.395285+00:00",
+  "scraped_at": "2026-11-29T11:29:51.795023+00:00",
   "course_code": "TRVT3004",
   "class_code": "60220",
   "semester_code": "7460",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Assignment 2 Scenario Planning Report",
       "weight": "40% Individual, 2,500 words",
       "due_date": "20/09/2024 4:00 pm"
@@ -109,7 +109,7 @@
       "id": "assessment-detail-1",
       "title": "Assignment 2 Scenario Planning Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40% Individual, 2,500 words",
       "due_date": "20/09/2024 4:00 pm",
       "learning_outcomes_assessed": "L03, L04",

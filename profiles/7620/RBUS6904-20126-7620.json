@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/RBUS6904-20126-7620",
-  "scraped_at": "2026-11-22T11:26:34.232983+00:00",
+  "scraped_at": "2026-11-29T11:25:35.486576+00:00",
   "course_code": "RBUS6904",
   "class_code": "20126",
   "semester_code": "7620",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Qualitative Research Paper",
       "weight": "30%",
       "due_date": "22/04/2026 2:00 pm",
@@ -103,7 +103,7 @@
       "id": "assessment-detail-1",
       "title": "Qualitative Research Paper",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "22/04/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L04",

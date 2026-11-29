@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7808-60174-7660",
-  "scraped_at": "2026-11-22T11:07:18.651834+00:00",
+  "scraped_at": "2026-11-29T11:06:50.995639+00:00",
   "course_code": "BISM7808",
   "class_code": "60174",
   "semester_code": "7660",
@@ -58,13 +58,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Impact of Emerging Digital Technologies",
       "weight": "40%",
       "due_date": "23/10/2026 5:00 pm"
     },
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "IT Governance Mechanisms in Action Team Project",
       "weight": "30%",
       "due_date": "Week 11; During Class",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "title": "Ethical Decision Making Case Study",
       "weight": "30% Executive Briefing 20% and Explanatory Note 10%",
       "due_date": "30/10/2026 5:00 pm"
@@ -86,7 +86,7 @@
       "id": "assessment-detail-0",
       "title": "Impact of Emerging Digital Technologies",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "23/10/2026 5:00 pm",
       "learning_outcomes_assessed": "L02",
@@ -101,7 +101,7 @@
       "id": "assessment-detail-1",
       "title": "IT Governance Mechanisms in Action Team Project",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "30%",
       "due_date": "Week 11 During Class",
       "other_conditions": "Time limited, Peer assessment factor, Secure. See the conditions definitions",
@@ -120,7 +120,7 @@
       "id": "assessment-detail-2",
       "title": "Ethical Decision Making Case Study",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "weight": "30% Executive Briefing 20% and Explanatory Note 10%",
       "due_date": "30/10/2026 5:00 pm",
       "task_description": "This assessment has two parts. Part 1: Executive Briefing - Commissioning Technological Services in an Indigenous Community (20% individual) An executive briefing that considers and develops a framework for the commissioning of technologically-based services in an Indigenous Community. The framework relates to a case study scenario based on an Indigenous organisation. The framework identifies the key elements that need to be considered in replicating this particular technology service model into a new Indigenous community setting. Part 2: Explanatory Note (10% individual) An Explanatory Note in the form of a reflection that supports and explains key decision points in considering and developing the framework, and reflects upon key personal learnings developed in preparing the Executive Briefing. Read full task description Hide full task description",

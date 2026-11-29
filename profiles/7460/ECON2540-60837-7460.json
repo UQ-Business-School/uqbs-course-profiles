@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2540-60837-7460",
-  "scraped_at": "2026-11-22T11:10:32.345971+00:00",
+  "scraped_at": "2026-11-29T11:09:56.578316+00:00",
   "course_code": "ECON2540",
   "class_code": "60837",
   "semester_code": "7460",
@@ -70,13 +70,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "title": "Problem Set 1",
       "weight": "30%",
       "due_date": "2/09/2024 2:00 pm"
     },
     {
-      "category": "Essay/ Critique, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Problem set",
       "title": "Problem Set 2",
       "weight": "30%",
       "due_date": "30/09/2024 2:00 pm"
@@ -96,7 +96,7 @@
       "id": "assessment-detail-0",
       "title": "Problem Set 1",
       "mode": "Written",
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "weight": "30%",
       "due_date": "2/09/2024 2:00 pm",
       "learning_outcomes_assessed": "L01, L02",
@@ -110,7 +110,7 @@
       "id": "assessment-detail-1",
       "title": "Problem Set 2",
       "mode": "Written",
-      "category": "Essay/ Critique, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Problem set",
       "weight": "30%",
       "due_date": "30/09/2024 2:00 pm",
       "learning_outcomes_assessed": "L03, L04",

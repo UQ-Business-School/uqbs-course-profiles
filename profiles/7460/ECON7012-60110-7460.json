@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON7012-60110-7460",
-  "scraped_at": "2026-11-22T11:11:51.400762+00:00",
+  "scraped_at": "2026-11-29T11:11:11.435795+00:00",
   "course_code": "ECON7012",
   "class_code": "60110",
   "semester_code": "7460",
@@ -89,7 +89,7 @@
       "due_date": "3/10/2024 - 8/10/2024; 2nd Attempt 10/10/2024 - 14/10/2024; The CML; first attempt; opens at; 9am and closes at 4pm.; The CML; optional; second attempt; opens; at 9am and closes at 4pm."
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Individual Newspaper Article Reviews 1",
       "weight": "25%",
       "due_date": "14/10/2024 4:00 pm"
@@ -148,7 +148,7 @@
       "id": "assessment-detail-3",
       "title": "Individual Newspaper Article Reviews 1",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "14/10/2024 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

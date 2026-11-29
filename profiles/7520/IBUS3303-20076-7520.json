@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/IBUS3303-20076-7520",
-  "scraped_at": "2026-11-22T11:17:58.378920+00:00",
+  "scraped_at": "2026-11-29T11:17:01.996111+00:00",
   "course_code": "IBUS3303",
   "class_code": "20076",
   "semester_code": "7520",
@@ -65,7 +65,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Essay/ Critique, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Problem set",
       "title": "Small Case Study",
       "weight": "25% (Best of 2)",
       "due_date": "Small Case #2 31/03/2025 8:00 am; Small Case #3 14/04/2025 8:00 am",
@@ -95,7 +95,7 @@
       "id": "assessment-detail-0",
       "title": "Small Case Study",
       "mode": "Written",
-      "category": "Essay/ Critique, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Problem set",
       "weight": "25% (Best of 2)",
       "due_date": "Small Case #2 31/03/2025 8:00 am Small Case #3 14/04/2025 8:00 am",
       "other_conditions": "Student specific. See the conditions definitions",

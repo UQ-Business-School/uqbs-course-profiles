@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM7102-22000-7620",
-  "scraped_at": "2026-11-22T11:15:15.520874+00:00",
+  "scraped_at": "2026-11-29T11:14:24.449245+00:00",
   "course_code": "FINM7102",
   "class_code": "22000",
   "semester_code": "7620",
@@ -58,7 +58,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A1: Design an Impact Fund",
       "weight": "30%",
       "due_date": "16/03/2026 3:00 pm",
@@ -67,7 +67,7 @@
       ]
     },
     {
-      "category": "Computer Code, Tutorial/ Problem Set",
+      "category": "Computer Code, Problem set",
       "title": "A2: In-Class Problem-Solving Tasks",
       "weight": "30%",
       "due_date": "13/03/2026 5:00 pm",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A3: Investment Analysis",
       "weight": "40%",
       "due_date": "31/03/2026 3:00 pm",
@@ -91,7 +91,7 @@
       "id": "assessment-detail-0",
       "title": "A1: Design an Impact Fund",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "16/03/2026 3:00 pm",
       "learning_outcomes_assessed": "L02, L04",
@@ -108,7 +108,7 @@
       "id": "assessment-detail-1",
       "title": "A2: In-Class Problem-Solving Tasks",
       "mode": "Activity/ Performance",
-      "category": "Computer Code, Tutorial/ Problem Set",
+      "category": "Computer Code, Problem set",
       "weight": "30%",
       "due_date": "13/03/2026 5:00 pm",
       "other_conditions": "Time limited, Secure. See the conditions definitions",
@@ -125,7 +125,7 @@
       "id": "assessment-detail-2",
       "title": "A3: Investment Analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "31/03/2026 3:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

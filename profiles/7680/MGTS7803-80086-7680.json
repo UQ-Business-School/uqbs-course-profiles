@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7803-80086-7680",
-  "scraped_at": "2026-11-22T11:23:07.360078+00:00",
+  "scraped_at": "2026-11-29T11:22:05.746631+00:00",
   "course_code": "MGTS7803",
   "class_code": "80086",
   "semester_code": "7680",
@@ -63,7 +63,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A1: Advisory report to develop strategic options",
       "weight": "30%",
       "due_date": "18/11/2026 5:00 pm"
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Reflection, Role play/ Simulation",
+      "category": "Written assessment, Reflection, Simulation",
       "title": "A3: Business Simulation Reflection",
       "weight": "40%",
       "due_date": "27/11/2026 5:00 pm",
@@ -94,7 +94,7 @@
       "id": "assessment-detail-0",
       "title": "A1: Advisory report to develop strategic options",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "18/11/2026 5:00 pm",
       "task_description": "The task requires each student to develop three strategic options on a strategic issue faced by a real organisation. The development of strategic options is supported by strategic analyses. The report demonstrates knowledge of strategy concepts and processes. The written report, maximum of 2,000 words (plus exhibits), provides advice on benefits and risks for each strategic option to be considered by the Executive Team. Read full task description Hide full task description",
@@ -126,7 +126,7 @@
       "id": "assessment-detail-2",
       "title": "A3: Business Simulation Reflection",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Reflection, Role play/ Simulation",
+      "category": "Written assessment, Reflection, Simulation",
       "weight": "40%",
       "due_date": "27/11/2026 5:00 pm",
       "task_description": "The reflection report is based on your performance of a live business case (online simulation). You are tasked with the design and execution of a strategy implementation with a specific focus on how you need to change the organisation to successfully execute your strategic initiative. You will be assessed on your reflection in response to guiding reflective tasks, i.e., setting a strategy and objectives, reflections on your strategy execution and performance in relation to the objectives, and proposed changes to the strategy/objectives and/or execution. It offers an opportunity to translate your reflection to your own experience. The document should have a maximum length of 2,000 words, but you have the option to attach figures, tables or slides that may be necessary to support your analysis. Read full task description Hide full task description",

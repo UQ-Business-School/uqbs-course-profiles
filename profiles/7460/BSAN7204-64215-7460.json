@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN7204-64215-7460",
-  "scraped_at": "2026-11-22T11:08:06.838614+00:00",
+  "scraped_at": "2026-11-29T11:07:34.931250+00:00",
   "course_code": "BSAN7204",
   "class_code": "64215",
   "semester_code": "7460",
@@ -57,13 +57,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Exploratory Data Analysis",
       "weight": "30%",
       "due_date": "16/08/2024 3:00 pm"
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Analytics Practice",
       "weight": "20%",
       "due_date": "4/10/2024 3:00 pm",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Technical Report and Stakeholder Presentation",
       "weight": "50%",
       "due_date": "25/10/2024 3:00 pm"
@@ -83,7 +83,7 @@
       "id": "assessment-detail-0",
       "title": "Exploratory Data Analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "30%",
       "due_date": "16/08/2024 3:00 pm",
       "learning_outcomes_assessed": "L01",
@@ -97,7 +97,7 @@
       "id": "assessment-detail-1",
       "title": "Analytics Practice",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "20%",
       "due_date": "4/10/2024 3:00 pm",
       "learning_outcomes_assessed": "L01, L02",
@@ -114,7 +114,7 @@
       "id": "assessment-detail-2",
       "title": "Technical Report and Stakeholder Presentation",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "50%",
       "due_date": "25/10/2024 3:00 pm",
       "learning_outcomes_assessed": "L02, L03",

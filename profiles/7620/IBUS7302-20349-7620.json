@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/IBUS7302-20349-7620",
-  "scraped_at": "2026-11-22T11:18:19.459089+00:00",
+  "scraped_at": "2026-11-29T11:17:22.996015+00:00",
   "course_code": "IBUS7302",
   "class_code": "20349",
   "semester_code": "7620",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Topic Analysis Assignment",
       "weight": "25%",
       "due_date": "Week 11 - Week 13; Presentation During Class",
@@ -122,7 +122,7 @@
       "id": "assessment-detail-1",
       "title": "Topic Analysis Assignment",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "25%",
       "due_date": "Week 11 - Week 13 Presentation During Class",
       "other_conditions": "Peer assessed, Secure. See the conditions definitions",

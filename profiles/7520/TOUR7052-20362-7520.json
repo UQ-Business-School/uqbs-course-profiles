@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR7052-20362-7520",
-  "scraped_at": "2026-11-22T11:30:22.694482+00:00",
+  "scraped_at": "2026-11-29T11:29:18.042800+00:00",
   "course_code": "TOUR7052",
   "class_code": "20362",
   "semester_code": "7520",
@@ -65,7 +65,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Role play/ Simulation",
+      "category": "Written assessment, Presentation, Simulation",
       "title": "Airline Simulation",
       "weight": "60% Proposal video - 25%; Annual report - 25%; Performance metrics - 10%",
       "due_date": "Airline Proposal Video Presentation 4/04/2025 2:00 pm; Annual Report 9/05/2025 2:00 pm; Final Airline Performance Nominations 23/05/2025 5:00 pm; Peer Assessment 30/05/2025 5:00 pm; See Blackboard for more information about the due dates.",
@@ -97,7 +97,7 @@
       "id": "assessment-detail-0",
       "title": "Airline Simulation",
       "mode": "Activity/ Performance, Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Presentation, Role play/ Simulation",
+      "category": "Written assessment, Presentation, Simulation",
       "weight": "60% Proposal video - 25%; Annual report - 25%; Performance metrics - 10%",
       "due_date": "Airline Proposal Video Presentation 4/04/2025 2:00 pm Annual Report 9/05/2025 2:00 pm Final Airline Performance Nominations 23/05/2025 5:00 pm Peer Assessment 30/05/2025 5:00 pm See Blackboard for more information about the due dates.",
       "other_conditions": "Peer assessment factor, Longitudinal. See the conditions definitions",

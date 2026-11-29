@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN2205-60211-7460",
-  "scraped_at": "2026-11-22T11:07:36.670307+00:00",
+  "scraped_at": "2026-11-29T11:07:06.834806+00:00",
   "course_code": "BSAN2205",
   "class_code": "60211",
   "semester_code": "7460",
@@ -65,7 +65,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "A1 - Project Proposal",
       "weight": "20%",
       "due_date": "2/09/2024 5:00 pm",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "category": "Computer Code, Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Computer Code, Written assessment, Presentation, Project",
       "title": "A2 - Project Report and Presentation",
       "weight": "50%",
       "due_date": "21/10/2024 5:00 pm",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "category": "Computer Code, Practical/ Demonstration, Tutorial/ Problem Set",
+      "category": "Computer Code, Practical/ Demonstration, Problem set",
       "title": "A3 - R Based Analytical Take Home Exam",
       "weight": "30%",
       "due_date": "11/11/2024 - 15/11/2024",
@@ -97,7 +97,7 @@
       "id": "assessment-detail-0",
       "title": "A1 - Project Proposal",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "20%",
       "due_date": "2/09/2024 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L04",
@@ -114,7 +114,7 @@
       "id": "assessment-detail-1",
       "title": "A2 - Project Report and Presentation",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Computer Code, Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Computer Code, Written assessment, Presentation, Project",
       "weight": "50%",
       "due_date": "21/10/2024 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L04, L05",
@@ -131,7 +131,7 @@
       "id": "assessment-detail-2",
       "title": "A3 - R Based Analytical Take Home Exam",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Computer Code, Practical/ Demonstration, Tutorial/ Problem Set",
+      "category": "Computer Code, Practical/ Demonstration, Problem set",
       "weight": "30%",
       "due_date": "11/11/2024 - 15/11/2024",
       "learning_outcomes_assessed": "L03, L05",

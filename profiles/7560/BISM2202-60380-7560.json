@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM2202-60380-7560",
-  "scraped_at": "2026-11-22T11:05:12.051107+00:00",
+  "scraped_at": "2026-11-29T11:04:58.558516+00:00",
   "course_code": "BISM2202",
   "class_code": "60380",
   "semester_code": "7560",
@@ -65,13 +65,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Computer Code, Paper/ Report/ Annotation, Practical/ Demonstration",
+      "category": "Computer Code, Written assessment, Practical/ Demonstration",
       "title": "Data Visualisation Using Microsoft PowerBI",
       "weight": "20%",
       "due_date": "24/09/2025 2:00 pm"
     },
     {
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "title": "Business Analytics Case Study",
       "weight": "40%",
       "due_date": "27/10/2025 2:00 pm"
@@ -92,7 +92,7 @@
       "id": "assessment-detail-0",
       "title": "Data Visualisation Using Microsoft PowerBI",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Computer Code, Paper/ Report/ Annotation, Practical/ Demonstration",
+      "category": "Computer Code, Written assessment, Practical/ Demonstration",
       "weight": "20%",
       "due_date": "24/09/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L03, L04",
@@ -106,7 +106,7 @@
       "id": "assessment-detail-1",
       "title": "Business Analytics Case Study",
       "mode": "Written",
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "weight": "40%",
       "due_date": "27/10/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

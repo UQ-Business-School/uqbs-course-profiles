@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS3605-20359-7620",
-  "scraped_at": "2026-11-22T11:20:31.324201+00:00",
+  "scraped_at": "2026-11-29T11:19:30.440739+00:00",
   "course_code": "MGTS3605",
   "class_code": "20359",
   "semester_code": "7620",
@@ -83,7 +83,7 @@
       "due_date": "11/05/2026 3:00 pm"
     },
     {
-      "category": "Notebook/ Logbook, Participation/ Student contribution",
+      "category": "Notebook/ Logbook, Participation",
       "title": "Group negotiation exercise",
       "weight": "30%",
       "due_date": "A. Group Negotiation Plan 20/05/2026 3:00 pm; B. Group Negotiation Exercise, During Class 21/05/2026; C. Online Peer Evaluation Using Buddy Check 29/05/2026 3:00 pm",
@@ -137,7 +137,7 @@
       "id": "assessment-detail-2",
       "title": "Group negotiation exercise",
       "mode": "Activity/ Performance, Product/ Artefact/ Multimedia",
-      "category": "Notebook/ Logbook, Participation/ Student contribution",
+      "category": "Notebook/ Logbook, Participation",
       "weight": "30%",
       "due_date": "A. Group Negotiation Plan 20/05/2026 3:00 pm B. Group Negotiation Exercise, During Class 21/05/2026 C. Online Peer Evaluation Using Buddy Check 29/05/2026 3:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/IBUS3310-60209-7560",
-  "scraped_at": "2026-11-22T11:18:06.118440+00:00",
+  "scraped_at": "2026-11-29T11:17:10.024318+00:00",
   "course_code": "IBUS3310",
   "class_code": "60209",
   "semester_code": "7560",
@@ -59,7 +59,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Case Study Presentation & Evaluations",
       "weight": "40%",
       "due_date": "Week 3 - Week 13; Each team will be allocated a week to present during their tutorial",
@@ -68,7 +68,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Company analysis",
       "weight": "30%",
       "due_date": "31/10/2025 4:00 pm"
@@ -89,7 +89,7 @@
       "id": "assessment-detail-0",
       "title": "Case Study Presentation & Evaluations",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "40%",
       "due_date": "Week 3 - Week 13 Each team will be allocated a week to present during their tutorial",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -106,7 +106,7 @@
       "id": "assessment-detail-1",
       "title": "Company analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "31/10/2025 4:00 pm",
       "task_description": "Students will write and submit a business report. Students are expected to conduct a real-business case analysis on foreign operation method. Students select an international firm, then critically analyze, discuss, and evaluate the chosen firm's foreign operation methods in multiple countries, and provide recommendations on how the firm can further improve their foreign operations from strategy and implementation levels by applying course concepts and secondary research. A minimum of 10 authoritative, relevant references must be included. AI Statement Artificial Intelligence (AI) and Machine Translation (MT) are emerging tools that may support students in completing this assessment task. Students may appropriately use AI and/or MT in completing this assessment task. Students must clearly reference any use of AI or MT in each instance. A failure to reference generative AI or MT use may constitute student misconduct under the Student Code of Conduct. Read full task description Hide full task description",

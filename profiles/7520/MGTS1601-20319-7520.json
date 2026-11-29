@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS1601-20319-7520",
-  "scraped_at": "2026-11-22T11:19:32.635834+00:00",
+  "scraped_at": "2026-11-29T11:18:34.513445+00:00",
   "course_code": "MGTS1601",
   "class_code": "20319",
   "semester_code": "7520",
@@ -58,13 +58,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Individual and Team Profile Report",
       "weight": "20%",
       "due_date": "11/04/2025 2:00 pm"
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Team Workshop",
       "weight": "20%",
       "due_date": "in tutorial Week 8,; in tutorial Week 9,; in tutorial Week 10,",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Team Evaluation Report",
       "weight": "30%",
       "due_date": "16/05/2025 2:00 pm"
@@ -95,7 +95,7 @@
       "id": "assessment-detail-0",
       "title": "Individual and Team Profile Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "11/04/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L04",
@@ -109,7 +109,7 @@
       "id": "assessment-detail-1",
       "title": "Team Workshop",
       "mode": "Oral, Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "20%",
       "due_date": "in tutorial Week 8, in tutorial Week 9, in tutorial Week 10,",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -127,7 +127,7 @@
       "id": "assessment-detail-2",
       "title": "Team Evaluation Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "16/05/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L04, L05",

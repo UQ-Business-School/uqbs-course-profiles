@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG2510-20336-7520",
-  "scraped_at": "2026-11-22T11:24:17.409548+00:00",
+  "scraped_at": "2026-11-29T11:23:14.151610+00:00",
   "course_code": "MKTG2510",
   "class_code": "20336",
   "semester_code": "7520",
@@ -55,13 +55,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Marketing Performance Report (A1)",
       "weight": "35%",
       "due_date": "11/04/2025 3:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Market Research Report (A2)",
       "weight": "40%",
       "due_date": "23/05/2025 3:00 pm",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "category": "Poster, Product/ Design",
+      "category": "Visual assessment, Product/ Design",
       "title": "Data Visualisation Report - Infographic (A3)",
       "weight": "25%",
       "due_date": "9/06/2025 3:00 pm"
@@ -81,7 +81,7 @@
       "id": "assessment-detail-0",
       "title": "Marketing Performance Report (A1)",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "35%",
       "due_date": "11/04/2025 3:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",
@@ -96,7 +96,7 @@
       "id": "assessment-detail-1",
       "title": "Market Research Report (A2)",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "23/05/2025 3:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -114,7 +114,7 @@
       "id": "assessment-detail-2",
       "title": "Data Visualisation Report - Infographic (A3)",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Poster, Product/ Design",
+      "category": "Visual assessment, Product/ Design",
       "weight": "25%",
       "due_date": "9/06/2025 3:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",

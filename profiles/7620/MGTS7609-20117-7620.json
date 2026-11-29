@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7609-20117-7620",
-  "scraped_at": "2026-11-22T11:22:12.362906+00:00",
+  "scraped_at": "2026-11-29T11:21:09.643846+00:00",
   "course_code": "MGTS7609",
   "class_code": "20117",
   "semester_code": "7620",
@@ -66,13 +66,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "title": "ER Annotated Bibliography",
       "weight": "20% 2000 words",
       "due_date": "20/03/2026 5:00 pm"
     },
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "In class case study discussions",
       "weight": "30%",
       "due_date": "Week 4 - Week 13",
@@ -94,7 +94,7 @@
       "id": "assessment-detail-0",
       "title": "ER Annotated Bibliography",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "weight": "20% 2000 words",
       "due_date": "20/03/2026 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -108,7 +108,7 @@
       "id": "assessment-detail-1",
       "title": "In class case study discussions",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "30%",
       "due_date": "Week 4 - Week 13",
       "other_conditions": "Longitudinal, Secure. See the conditions definitions",

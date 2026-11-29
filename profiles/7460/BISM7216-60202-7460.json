@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7216-60202-7460",
-  "scraped_at": "2026-11-22T11:06:32.631157+00:00",
+  "scraped_at": "2026-11-29T11:06:08.297611+00:00",
   "course_code": "BISM7216",
   "class_code": "60202",
   "semester_code": "7460",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Examination",
+      "category": "Written assessment, Examination",
       "title": "Final Exam",
       "weight": "45% Individual",
       "due_date": "End of Semester Exam Period; 2/11/2024 - 16/11/2024",
@@ -132,7 +132,7 @@
       "id": "assessment-detail-2",
       "title": "Final Exam",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Examination",
+      "category": "Written assessment, Examination",
       "weight": "45% Individual",
       "due_date": "End of Semester Exam Period 2/11/2024 - 16/11/2024",
       "other_conditions": "Time limited. See the conditions definitions",

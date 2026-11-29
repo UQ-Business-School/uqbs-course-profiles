@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM4411-20069-7520",
-  "scraped_at": "2026-11-22T11:14:48.639528+00:00",
+  "scraped_at": "2026-11-29T11:13:57.306437+00:00",
   "course_code": "FINM4411",
   "class_code": "20069",
   "semester_code": "7520",
@@ -64,7 +64,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "One Page Report on Industry Project",
       "weight": "5% Group",
       "due_date": "10/03/2025 1:00 pm",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "title": "Project Plan by Group",
       "weight": "20% (Written Report 10%; Presentation 10%)",
       "due_date": "Written Report 24/03/2025 3:00 pm; Presentation, During Class 26/03/2025; Presentation points are awarded for the group. However, each team member must present to earn these points.",
@@ -83,13 +83,13 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Individual Report",
       "weight": "30%",
       "due_date": "28/05/2025 3:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "The Final Report by Group",
       "weight": "45%",
       "due_date": "28/05/2025 - 30/05/2025; The final (or industry) report is due on; 28th May, 2025 by 3 pm; . The presentations of the report to the industry partner will be on 29th and 30th; May, 2025; . Time and Location of the presentations is to be determined.; Presentation points are awarded for the group. However, each team member must present to earn these points.",
@@ -104,7 +104,7 @@
       "id": "assessment-detail-0",
       "title": "One Page Report on Industry Project",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "5% Group",
       "due_date": "10/03/2025 1:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -122,7 +122,7 @@
       "id": "assessment-detail-1",
       "title": "Project Plan by Group",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation, Project",
+      "category": "Written assessment, Presentation, Project",
       "weight": "20% (Written Report 10%; Presentation 10%)",
       "due_date": "Written Report 24/03/2025 3:00 pm Presentation, During Class 26/03/2025 Presentation points are awarded for the group. However, each team member must present to earn these points.",
       "learning_outcomes_assessed": "L01, L04, L05",
@@ -140,7 +140,7 @@
       "id": "assessment-detail-2",
       "title": "Individual Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "28/05/2025 3:00 pm",
       "other_conditions": "Student specific. See the conditions definitions",
@@ -155,7 +155,7 @@
       "id": "assessment-detail-3",
       "title": "The Final Report by Group",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "45%",
       "due_date": "28/05/2025 - 30/05/2025 The final (or industry) report is due on 28th May, 2025 by 3 pm . The presentations of the report to the industry partner will be on 29th and 30th May, 2025 . Time and Location of the presentations is to be determined. Presentation points are awarded for the group. However, each team member must present to earn these points.",
       "other_conditions": "Time limited. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3820-60647-7660",
-  "scraped_at": "2026-11-22T11:11:32.605806+00:00",
+  "scraped_at": "2026-11-29T11:10:54.348368+00:00",
   "course_code": "ECON3820",
   "class_code": "60647",
   "semester_code": "7660",
@@ -82,7 +82,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Essay/ Critique, Participation/ Student contribution, Performance, Practical/ Demonstration, Presentation, Reflection",
+      "category": "Written assessment, Essay/ Critique, Participation, Performance, Practical/ Demonstration, Presentation, Reflection",
       "title": "Comparing perspectives on China: Tutorial presentations",
       "weight": "10%",
       "due_date": "The Presentation file is to be submitted using Turnitin by 17 Aug 2026, 4pm.The Presentation will be held during your sign-on tutorial in week 4 to 13.",
@@ -117,7 +117,7 @@
       "id": "assessment-detail-0",
       "title": "Comparing perspectives on China: Tutorial presentations",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Essay/ Critique, Participation/ Student contribution, Performance, Practical/ Demonstration, Presentation, Reflection",
+      "category": "Written assessment, Essay/ Critique, Participation, Performance, Practical/ Demonstration, Presentation, Reflection",
       "weight": "10%",
       "due_date": "The Presentation file is to be submitted using Turnitin by 17 Aug 2026, 4pm.The Presentation will be held during your sign-on tutorial in week 4 to 13.",
       "learning_outcomes_assessed": "L01, L02",

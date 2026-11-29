@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/EIBS7301-20286-7520",
-  "scraped_at": "2026-11-22T11:12:13.381706+00:00",
+  "scraped_at": "2026-11-29T11:11:32.494692+00:00",
   "course_code": "EIBS7301",
   "class_code": "20286",
   "semester_code": "7520",
@@ -67,7 +67,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Reflection, Tutorial/ Problem Set",
+      "category": "Participation, Reflection, Problem set",
       "title": "Historical reflection on innovation",
       "weight": "30%",
       "due_date": "28/03/2025 1:00 pm"
@@ -97,7 +97,7 @@
       "id": "assessment-detail-0",
       "title": "Historical reflection on innovation",
       "mode": "Written",
-      "category": "Participation/ Student contribution, Reflection, Tutorial/ Problem Set",
+      "category": "Participation, Reflection, Problem set",
       "weight": "30%",
       "due_date": "28/03/2025 1:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",

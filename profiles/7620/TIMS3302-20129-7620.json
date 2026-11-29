@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS3302-20129-7620",
-  "scraped_at": "2026-11-22T11:27:55.545947+00:00",
+  "scraped_at": "2026-11-29T11:26:57.516018+00:00",
   "course_code": "TIMS3302",
   "class_code": "20129",
   "semester_code": "7620",
@@ -59,7 +59,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "Team Presentations | Pitch, Video, Autopsy",
       "weight": "40%",
       "due_date": "Pitch 20/03/2026; Video 15/05/2026; Each presentation earns up to 20 marks against the A1 rubric.",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Participation/ Student contribution",
+      "category": "Essay/ Critique, Participation",
       "title": "Analysis | Across 4 case topics",
       "weight": "20%",
       "due_date": "Case topic 1 27/03/2026 - 2/04/2026; Case topic 2 17/04/2026 - 24/04/2026; Case topic 3 1/05/2026 - 8/05/2026; Case topic 4 22/05/2026 - 29/05/2026; Each student generates; ONE; resource and moderates; THREE; resources of other students, for each case topic, within each available date range. Each case topic attracts up to 5 marks.",
@@ -93,7 +93,7 @@
       "id": "assessment-detail-0",
       "title": "Team Presentations | Pitch, Video, Autopsy",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "40%",
       "due_date": "Pitch 20/03/2026 Video 15/05/2026 Each presentation earns up to 20 marks against the A1 rubric.",
       "other_conditions": "Peer assessed, Peer assessment factor. See the conditions definitions",
@@ -112,7 +112,7 @@
       "id": "assessment-detail-1",
       "title": "Analysis | Across 4 case topics",
       "mode": "Written",
-      "category": "Essay/ Critique, Participation/ Student contribution",
+      "category": "Essay/ Critique, Participation",
       "weight": "20%",
       "due_date": "Case topic 1 27/03/2026 - 2/04/2026 Case topic 2 17/04/2026 - 24/04/2026 Case topic 3 1/05/2026 - 8/05/2026 Case topic 4 22/05/2026 - 29/05/2026 Each student generates ONE resource and moderates THREE resources of other students, for each case topic, within each available date range. Each case topic attracts up to 5 marks.",
       "other_conditions": "Peer assessed. See the conditions definitions",

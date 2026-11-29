@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7618-60213-7560",
-  "scraped_at": "2026-11-22T11:22:35.436086+00:00",
+  "scraped_at": "2026-11-29T11:21:33.908277+00:00",
   "course_code": "MGTS7618",
   "class_code": "60213",
   "semester_code": "7560",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Essay/ Critique",
+      "category": "Written assessment, Essay/ Critique",
       "title": "Preparing Your Path Ahead to Wise Leadership",
       "weight": "25%",
       "due_date": "Mind Map Due Before Lecture Week 2 Tue - Week 11 Tue; Final Summary Report Due 5pm (Tuesday, Week 13); **Individual mind maps due each week before lecture (Weeks 2 - 11 only)**; Final Summary Report due Week 13, Tuesday at 5pm (no mind map due on Week 12 or 13)"
@@ -123,7 +123,7 @@
       "id": "assessment-detail-1",
       "title": "Preparing Your Path Ahead to Wise Leadership",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Essay/ Critique",
+      "category": "Written assessment, Essay/ Critique",
       "weight": "25%",
       "due_date": "Mind Map Due Before Lecture Week 2 Tue - Week 11 Tue Final Summary Report Due 5pm (Tuesday, Week 13) **Individual mind maps due each week before lecture (Weeks 2 - 11 only)** Final Summary Report due Week 13, Tuesday at 5pm (no mind map due on Week 12 or 13)",
       "learning_outcomes_assessed": "L01, L02, L03, L05",

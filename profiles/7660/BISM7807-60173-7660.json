@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7807-60173-7660",
-  "scraped_at": "2026-11-22T11:07:08.035117+00:00",
+  "scraped_at": "2026-11-29T11:06:41.536457+00:00",
   "course_code": "BISM7807",
   "class_code": "60173",
   "semester_code": "7660",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Reflection",
+      "category": "Written assessment, Presentation, Reflection",
       "title": "A2: Team Case Study Presentation and Reflection",
       "weight": "40% ( Presentation 30%, Individual Reflection 10%)",
       "due_date": "28/10/2026 - 11/11/2026; Presentations will be delivered from session 8 to session 12.; Individual reflection due 1 week; after; team's case presentation at 1pm.",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "A3: Operational Review Report",
       "weight": "40%",
       "due_date": "16/11/2026 1:00 pm",
@@ -114,7 +114,7 @@
       "id": "assessment-detail-1",
       "title": "A2: Team Case Study Presentation and Reflection",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Presentation, Reflection",
+      "category": "Written assessment, Presentation, Reflection",
       "weight": "40% ( Presentation 30%, Individual Reflection 10%)",
       "due_date": "28/10/2026 - 11/11/2026 Presentations will be delivered from session 8 to session 12. Individual reflection due 1 week after team's case presentation at 1pm.",
       "other_conditions": "Student specific, Time limited, Peer assessed, Peer assessment factor, Secure. See the conditions definitions",
@@ -133,7 +133,7 @@
       "id": "assessment-detail-2",
       "title": "A3: Operational Review Report",
       "mode": "Oral, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "40%",
       "due_date": "16/11/2026 1:00 pm",
       "other_conditions": "Student specific, Secure. See the conditions definitions",

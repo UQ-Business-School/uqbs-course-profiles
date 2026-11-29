@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/RBUS6901-60219-7560",
-  "scraped_at": "2026-11-22T11:26:22.853250+00:00",
+  "scraped_at": "2026-11-29T11:25:22.723775+00:00",
   "course_code": "RBUS6901",
   "class_code": "60219",
   "semester_code": "7560",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Team Report",
       "weight": "35%",
       "due_date": "24/10/2025 5:00 pm",
@@ -108,7 +108,7 @@
       "id": "assessment-detail-1",
       "title": "Team Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "35%",
       "due_date": "24/10/2025 5:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

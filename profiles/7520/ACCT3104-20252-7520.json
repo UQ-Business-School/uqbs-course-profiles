@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT3104-20252-7520",
-  "scraped_at": "2026-11-22T11:02:40.218003+00:00",
+  "scraped_at": "2026-11-29T11:02:31.424147+00:00",
   "course_code": "ACCT3104",
   "class_code": "20252",
   "semester_code": "7520",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Case Study",
       "weight": "30%",
       "due_date": "9/05/2025 1:00 pm",
@@ -126,7 +126,7 @@
       "id": "assessment-detail-1",
       "title": "Case Study",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "30%",
       "due_date": "9/05/2025 1:00 pm",
       "learning_outcomes_assessed": "L02, L03, L04",

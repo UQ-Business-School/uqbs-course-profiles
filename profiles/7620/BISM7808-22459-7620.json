@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7808-22459-7620",
-  "scraped_at": "2026-11-22T11:07:17.273034+00:00",
+  "scraped_at": "2026-11-29T11:06:49.166011+00:00",
   "course_code": "BISM7808",
   "class_code": "22459",
   "semester_code": "7620",
@@ -66,13 +66,13 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Impact of Emerging Digital Technologies",
       "weight": "40%",
       "due_date": "15/05/2026 3:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Ethical Decision Making Case Study",
       "weight": "30% Executive Briefing 20% and Explanatory Note 10%",
       "due_date": "29/05/2026 3:00 pm"
@@ -101,7 +101,7 @@
       "id": "assessment-detail-1",
       "title": "Impact of Emerging Digital Technologies",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "15/05/2026 3:00 pm",
       "learning_outcomes_assessed": "L02",
@@ -115,7 +115,7 @@
       "id": "assessment-detail-2",
       "title": "Ethical Decision Making Case Study",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30% Executive Briefing 20% and Explanatory Note 10%",
       "due_date": "29/05/2026 3:00 pm",
       "task_description": "This assessment has two parts. Part 1: Executive Briefing - Commissioning Technological Services in an Indigenous Community (20% individual) An executive briefing that considers and develops a framework for the commissioning of technologically-based services in an Indigenous Community. The framework relates to a case study scenario based on an Indigenous organisation. The framework identifies the key elements that need to be considered in replicating this particular technology service model into a new Indigenous community setting. Part 2: Explanatory Note (10% individual) An Explanatory Note in the form of a reflection that supports and explains key decision points in considering and developing the framework, and reflects upon key personal learnings developed in preparing the Executive Briefing. AI Statement This task has been designed to be challenging, authentic and complex. Whilst students may use AI technologies, successful completion of assessment in this course will require students to critically engage in specific contexts and tasks for which artificial intelligence will provide only limited support and guidance. A failure to reference generative AI use may constitute student misconduct under the Student Code of Conduct. To pass this assessment, students will be required to demonstrate detailed comprehension of their written submission independent of AI tools. Read full task description Hide full task description",

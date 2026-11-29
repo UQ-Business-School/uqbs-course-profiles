@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM2207-20270-7520",
-  "scraped_at": "2026-11-22T11:05:22.942710+00:00",
+  "scraped_at": "2026-11-29T11:05:08.662427+00:00",
   "course_code": "BISM2207",
   "class_code": "20270",
   "semester_code": "7520",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Product/ Design, Project",
+      "category": "Written assessment, Product/ Design, Project",
       "title": "System Development",
       "weight": "40%",
       "due_date": "23/05/2025 6:00 pm; Peer Assessment due 1 week after the assessment due date.",
@@ -121,7 +121,7 @@
       "id": "assessment-detail-1",
       "title": "System Development",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Product/ Design, Project",
+      "category": "Written assessment, Product/ Design, Project",
       "weight": "40%",
       "due_date": "23/05/2025 6:00 pm Peer Assessment due 1 week after the assessment due date.",
       "other_conditions": "Peer assessed, Longitudinal. See the conditions definitions",

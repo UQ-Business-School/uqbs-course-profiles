@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG7503-22229-7620",
-  "scraped_at": "2026-11-22T11:24:56.814977+00:00",
+  "scraped_at": "2026-11-29T11:23:54.437319+00:00",
   "course_code": "MKTG7503",
   "class_code": "22229",
   "semester_code": "7620",
@@ -66,13 +66,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Presentation, Poster",
+      "category": "Presentation, Visual assessment",
       "title": "Assessment 1: Poster Presentation",
       "weight": "25%",
       "due_date": "Poster - 1:00PM - 13/04/2026 10:00 am; During Tutorial Week 7,"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Assessment 2: Research Report (Group project)",
       "weight": "45%",
       "due_date": "25/05/2026 3:00 pm",
@@ -96,7 +96,7 @@
       "id": "assessment-detail-0",
       "title": "Assessment 1: Poster Presentation",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Presentation, Poster",
+      "category": "Presentation, Visual assessment",
       "weight": "25%",
       "due_date": "Poster - 1:00PM - 13/04/2026 10:00 am During Tutorial Week 7,",
       "task_description": "In this individual assessment , students will assume the role of a marketer seeking to influence a specific consumer behaviour. They will draw on consumer behaviour theory and academic literature to explain why the selected behaviour occurs and to propose evidence-based, actionable strategies to influence it. This assessment will be submitted as an A3-sized poster/page. Students are required to submit a soft copy of their posters by the due date and display and present them to peers during Teaching Week 7 tutorials (Tutorial 6). Complete details will be provided in lectures and tutorials. To complete this assessment, students will be required to undertake the following tasks: Identify and describe a specific consumer behaviour a student aims to influence as a marketer (e.g., safe driving, reducing overconsumption). Explain why consumers engage in this behaviour, drawing on academic literature to demonstrate an informed understanding of the psychological, social, or cultural drivers of the behaviour. (Primary data collection is not required.) Apply at least two relevant consumer behaviour concepts or theories covered in this course to explain or influence the behaviour. Additional theories may be used if relevant. Propose 2–3 actionable, theory-driven strategies that marketers could use to influence the selected behaviour. Briefly describe possible business, social and policy implications resulting from a change in this behaviour. AI Statement: Artificial Intelligence (AI) and Machine Translation (MT) are emerging tools that may support students in completing this assessment task. Students may appropriately use AI and/or MT in completing this assessment task. Students must clearly reference any use of AI or MT in each instance. A failure to reference generative AI or MT use may constitute student misconduct under the Student Code of Conduct. Read full task description Hide full task description",
@@ -109,7 +109,7 @@
       "id": "assessment-detail-1",
       "title": "Assessment 2: Research Report (Group project)",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "45%",
       "due_date": "25/05/2026 3:00 pm",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

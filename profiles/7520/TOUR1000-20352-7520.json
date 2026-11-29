@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR1000-20352-7520",
-  "scraped_at": "2026-11-22T11:28:51.026093+00:00",
+  "scraped_at": "2026-11-29T11:27:51.114473+00:00",
   "course_code": "TOUR1000",
   "class_code": "20352",
   "semester_code": "7520",
@@ -72,13 +72,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Assessment 1a: Tourism Plan Analysis",
       "weight": "20%",
       "due_date": "2/04/2025 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Assessment 1b: Tourism Plan Improvement",
       "weight": "40%",
       "due_date": "7/05/2025 2:00 pm"
@@ -95,7 +95,7 @@
       "id": "assessment-detail-0",
       "title": "Assessment 1a: Tourism Plan Analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "2/04/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L04, L05",
@@ -109,7 +109,7 @@
       "id": "assessment-detail-1",
       "title": "Assessment 1b: Tourism Plan Improvement",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "7/05/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L04, L05",

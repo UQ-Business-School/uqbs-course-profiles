@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/EVNT7051-60224-7460",
-  "scraped_at": "2026-11-22T11:12:53.115256+00:00",
+  "scraped_at": "2026-11-29T11:12:13.162348+00:00",
   "course_code": "EVNT7051",
   "class_code": "60224",
   "semester_code": "7460",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Event Manual",
       "weight": "25%",
       "due_date": "6/09/2024 3:00 pm",
@@ -114,7 +114,7 @@
       "id": "assessment-detail-1",
       "title": "Event Manual",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "6/09/2024 3:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

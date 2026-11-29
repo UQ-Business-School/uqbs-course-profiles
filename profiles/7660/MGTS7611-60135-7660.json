@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7611-60135-7660",
-  "scraped_at": "2026-11-22T11:22:22.200521+00:00",
+  "scraped_at": "2026-11-29T11:21:21.019600+00:00",
   "course_code": "MGTS7611",
   "class_code": "60135",
   "semester_code": "7660",
@@ -60,7 +60,7 @@
       "due_date": "23/09/2026 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution, Project",
+      "category": "Written assessment, Participation, Project",
       "title": "Employee Development Strategy Report (Group)",
       "weight": "40%",
       "due_date": "Portfolio Activities - During Tutorials - Week 3 - Week 8; Report - 5:00pm - 14/10/2026; Portfolio Activities will be due:; Tutorials 3 - 7",
@@ -99,7 +99,7 @@
       "id": "assessment-detail-1",
       "title": "Employee Development Strategy Report (Group)",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Participation/ Student contribution, Project",
+      "category": "Written assessment, Participation, Project",
       "weight": "40%",
       "due_date": "Portfolio Activities - During Tutorials - Week 3 - Week 8 Report - 5:00pm - 14/10/2026 Portfolio Activities will be due: Tutorials 3 - 7",
       "other_conditions": "Peer assessed. See the conditions definitions",

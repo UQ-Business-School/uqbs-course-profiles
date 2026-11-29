@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS2609-60433-7560",
-  "scraped_at": "2026-11-22T11:20:04.373727+00:00",
+  "scraped_at": "2026-11-29T11:19:03.927311+00:00",
   "course_code": "MGTS2609",
   "class_code": "60433",
   "semester_code": "7560",
@@ -70,7 +70,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Case Study Analysis",
       "weight": "45%",
       "due_date": "5 submissions for marking 18/08/2025 - 20/10/2025",
@@ -90,7 +90,7 @@
       "id": "assessment-detail-0",
       "title": "Case Study Analysis",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "45%",
       "due_date": "5 submissions for marking 18/08/2025 - 20/10/2025",
       "other_conditions": "Peer assessed. See the conditions definitions",

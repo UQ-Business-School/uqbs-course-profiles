@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ADVT7508-60391-7660",
-  "scraped_at": "2026-11-22T11:04:38.491497+00:00",
+  "scraped_at": "2026-11-29T11:04:27.918102+00:00",
   "course_code": "ADVT7508",
   "class_code": "60391",
   "semester_code": "7660",
@@ -70,13 +70,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Creative Brief Part A",
       "weight": "25%",
       "due_date": "4/09/2026 1:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Creative Brief Part B",
       "weight": "40%",
       "due_date": "19/10/2026 1:00 pm"
@@ -97,7 +97,7 @@
       "id": "assessment-detail-0",
       "title": "Creative Brief Part A",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "4/09/2026 1:00 pm",
       "learning_outcomes_assessed": "L03, L04, L05",
@@ -111,7 +111,7 @@
       "id": "assessment-detail-1",
       "title": "Creative Brief Part B",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "19/10/2026 1:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

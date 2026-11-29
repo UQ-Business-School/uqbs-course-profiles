@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG7513-60095-7660",
-  "scraped_at": "2026-11-22T11:25:25.347390+00:00",
+  "scraped_at": "2026-11-29T11:24:21.805761+00:00",
   "course_code": "MKTG7513",
   "class_code": "60095",
   "semester_code": "7660",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Social Change Project - Part A - Social Marketing Insights and Targeting Report",
       "weight": "20%",
       "due_date": "11/09/2026 2:00 pm",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "category": "Presentation, Portfolio",
+      "category": "Presentation, Progressive assessment",
       "title": "Social Change Project - Part B - Team Social Marketing Strategy Pitch",
       "weight": "35% (25 % Group Mark, 10% Individual Q&A)",
       "due_date": "Week 12 - Week 12; During your scheduled tutorial or lecture scheduled time.",
@@ -102,7 +102,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Social Marketing Strategy Justification and Evaluation Report",
       "weight": "25%",
       "due_date": "2/11/2026 10:00 am"
@@ -132,7 +132,7 @@
       "id": "assessment-detail-1",
       "title": "Social Change Project - Part A - Social Marketing Insights and Targeting Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "20%",
       "due_date": "11/09/2026 2:00 pm",
       "other_conditions": "Peer assessment factor. See the conditions definitions",
@@ -150,7 +150,7 @@
       "id": "assessment-detail-2",
       "title": "Social Change Project - Part B - Team Social Marketing Strategy Pitch",
       "mode": "Oral",
-      "category": "Presentation, Portfolio",
+      "category": "Presentation, Progressive assessment",
       "weight": "35% (25 % Group Mark, 10% Individual Q&A)",
       "due_date": "Week 12 - Week 12 During your scheduled tutorial or lecture scheduled time.",
       "other_conditions": "Time limited, Peer assessment factor, Secure. See the conditions definitions",
@@ -170,7 +170,7 @@
       "id": "assessment-detail-3",
       "title": "Social Marketing Strategy Justification and Evaluation Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "2/11/2026 10:00 am",
       "learning_outcomes_assessed": "L01, L03",

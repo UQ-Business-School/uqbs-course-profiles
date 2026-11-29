@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN7211-20065-7520",
-  "scraped_at": "2026-11-22T11:08:42.786875+00:00",
+  "scraped_at": "2026-11-29T11:08:10.377846+00:00",
   "course_code": "BSAN7211",
   "class_code": "20065",
   "semester_code": "7520",
@@ -55,7 +55,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Portfolio",
+      "category": "Progressive assessment",
       "title": "Data Monetisation Portfolio",
       "weight": "40%",
       "due_date": "4/04/2025 5:00 pm"
@@ -67,7 +67,7 @@
       "due_date": "2/05/2025 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Data Monetisation Strategy",
       "weight": "40%",
       "due_date": "6/06/2025 5:00 pm"
@@ -78,7 +78,7 @@
       "id": "assessment-detail-0",
       "title": "Data Monetisation Portfolio",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Portfolio",
+      "category": "Progressive assessment",
       "weight": "40%",
       "due_date": "4/04/2025 5:00 pm",
       "learning_outcomes_assessed": "L01",
@@ -106,7 +106,7 @@
       "id": "assessment-detail-2",
       "title": "Data Monetisation Strategy",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "6/06/2025 5:00 pm",
       "learning_outcomes_assessed": "L03",

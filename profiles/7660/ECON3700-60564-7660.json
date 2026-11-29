@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3700-60564-7660",
-  "scraped_at": "2026-11-22T11:11:27.734519+00:00",
+  "scraped_at": "2026-11-29T11:10:49.585897+00:00",
   "course_code": "ECON3700",
   "class_code": "60564",
   "semester_code": "7660",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "title": "WIL Applied Case Study",
       "weight": "35%",
       "due_date": "9/11/2026 3:00 pm"
@@ -145,7 +145,7 @@
       "id": "assessment-detail-2",
       "title": "WIL Applied Case Study",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "weight": "35%",
       "due_date": "9/11/2026 3:00 pm",
       "other_conditions": "Work integrated learning. See the conditions definitions",

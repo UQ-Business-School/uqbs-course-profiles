@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS2604-60430-7560",
-  "scraped_at": "2026-11-22T11:19:47.814617+00:00",
+  "scraped_at": "2026-11-29T11:18:48.399202+00:00",
   "course_code": "MGTS2604",
   "class_code": "60430",
   "semester_code": "7560",
@@ -92,13 +92,13 @@
       "due_date": "10/09/2025 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Career Plan Report",
       "weight": "30%",
       "due_date": "During Each Tutorial Week 2 Mon - Week 11 Fri; Final Report Submission 3:00pm Week 12 Wed - 15/10/2025; Final Report Submission is due by 3:00pm on the due date."
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Report on Issues in HRM - Case study Report",
       "weight": "40%",
       "due_date": "12/11/2025 3:00 pm"
@@ -123,7 +123,7 @@
       "id": "assessment-detail-1",
       "title": "Career Plan Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "During Each Tutorial Week 2 Mon - Week 11 Fri Final Report Submission 3:00pm Week 12 Wed - 15/10/2025 Final Report Submission is due by 3:00pm on the due date.",
       "learning_outcomes_assessed": "L03, L04, L05",
@@ -137,7 +137,7 @@
       "id": "assessment-detail-2",
       "title": "Report on Issues in HRM - Case study Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "12/11/2025 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

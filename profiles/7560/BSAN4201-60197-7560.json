@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN4201-60197-7560",
-  "scraped_at": "2026-11-22T11:07:59.284882+00:00",
+  "scraped_at": "2026-11-29T11:07:27.341791+00:00",
   "course_code": "BSAN4201",
   "class_code": "60197",
   "semester_code": "7560",
@@ -64,7 +64,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Portfolio",
+      "category": "Written assessment, Progressive assessment",
       "title": "Food Truck Simulation",
       "weight": "15%",
       "due_date": "5/09/2025 4:00 pm",
@@ -84,7 +84,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Essay/ Critique",
+      "category": "Written assessment, Essay/ Critique",
       "title": "Project Reflections",
       "weight": "15%",
       "due_date": "31/10/2025 4:00 pm; Each student has to submit a 1500 word reflection on the SMART PRODUCT project."
@@ -105,7 +105,7 @@
       "id": "assessment-detail-0",
       "title": "Food Truck Simulation",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Portfolio",
+      "category": "Written assessment, Progressive assessment",
       "weight": "15%",
       "due_date": "5/09/2025 4:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -142,7 +142,7 @@
       "id": "assessment-detail-2",
       "title": "Project Reflections",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Essay/ Critique",
+      "category": "Written assessment, Essay/ Critique",
       "weight": "15%",
       "due_date": "31/10/2025 4:00 pm Each student has to submit a 1500 word reflection on the SMART PRODUCT project.",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

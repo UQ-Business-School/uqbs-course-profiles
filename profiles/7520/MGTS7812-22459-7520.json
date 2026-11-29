@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7812-22459-7520",
-  "scraped_at": "2026-11-22T11:23:30.708763+00:00",
+  "scraped_at": "2026-11-29T11:22:27.257375+00:00",
   "course_code": "MGTS7812",
   "class_code": "22459",
   "semester_code": "7520",
@@ -61,7 +61,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "title": "A1: Stakeholder Simulation",
       "weight": "30%",
       "due_date": "Simulation - During Class 7/02/2025; Reflection 17/02/2025 5:00 pm",
@@ -95,7 +95,7 @@
       "id": "assessment-detail-0",
       "title": "A1: Stakeholder Simulation",
       "mode": "Activity/ Performance",
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "weight": "30%",
       "due_date": "Simulation - During Class 7/02/2025 Reflection 17/02/2025 5:00 pm",
       "other_conditions": "Peer assessed, Longitudinal. See the conditions definitions",

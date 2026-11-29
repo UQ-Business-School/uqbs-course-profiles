@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN7205-21995-7620",
-  "scraped_at": "2026-11-22T11:08:19.250427+00:00",
+  "scraped_at": "2026-11-29T11:07:47.338826+00:00",
   "course_code": "BSAN7205",
   "class_code": "21995",
   "semester_code": "7620",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "title": "Exploring and Transforming Data",
       "weight": "30%",
       "due_date": "1/05/2026 1:00 pm",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Notebook/ Logbook, Presentation",
+      "category": "Written assessment, Notebook/ Logbook, Presentation",
       "title": "Business Analytics Solution",
       "weight": "50%",
       "due_date": "5/06/2026 1:00 pm",
@@ -116,7 +116,7 @@
       "id": "assessment-detail-1",
       "title": "Exploring and Transforming Data",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Computer Code, Paper/ Report/ Annotation",
+      "category": "Computer Code, Written assessment",
       "weight": "30%",
       "due_date": "1/05/2026 1:00 pm",
       "learning_outcomes_assessed": "L02",
@@ -133,7 +133,7 @@
       "id": "assessment-detail-2",
       "title": "Business Analytics Solution",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Notebook/ Logbook, Presentation",
+      "category": "Written assessment, Notebook/ Logbook, Presentation",
       "weight": "50%",
       "due_date": "5/06/2026 1:00 pm",
       "learning_outcomes_assessed": "L02, L03",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/HOSP7053-60422-7560",
-  "scraped_at": "2026-11-22T11:17:39.129562+00:00",
+  "scraped_at": "2026-11-29T11:16:43.843885+00:00",
   "course_code": "HOSP7053",
   "class_code": "60422",
   "semester_code": "7560",
@@ -61,7 +61,7 @@
       "due_date": "22/08/2025 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Leadership Analysis and Self-Evaluation",
       "weight": "40%",
       "due_date": "26/09/2025 2:00 pm"
@@ -95,7 +95,7 @@
       "id": "assessment-detail-1",
       "title": "Leadership Analysis and Self-Evaluation",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "26/09/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L04",

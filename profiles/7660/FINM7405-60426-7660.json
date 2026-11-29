@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM7405-60426-7660",
-  "scraped_at": "2026-11-22T11:16:17.335785+00:00",
+  "scraped_at": "2026-11-29T11:15:24.200623+00:00",
   "course_code": "FINM7405",
   "class_code": "60426",
   "semester_code": "7660",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Role play/ Simulation",
+      "category": "Written assessment, Simulation",
       "title": "Trading Game",
       "weight": "15%",
       "due_date": "Workshop 1 Week 10, 5:00 pm; Workshop 2 Week 11, 5:00 pm; Workshop 3 Week 12, 5:00 pm; During your allocated Workshop",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Individual Assignment",
       "weight": "25%",
       "due_date": "30/10/2026 3:00 pm"
@@ -130,7 +130,7 @@
       "id": "assessment-detail-1",
       "title": "Trading Game",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Role play/ Simulation",
+      "category": "Written assessment, Simulation",
       "weight": "15%",
       "due_date": "Workshop 1 Week 10, 5:00 pm Workshop 2 Week 11, 5:00 pm Workshop 3 Week 12, 5:00 pm During your allocated Workshop",
       "other_conditions": "Peer assessment factor, Longitudinal. See the conditions definitions",
@@ -148,7 +148,7 @@
       "id": "assessment-detail-2",
       "title": "Individual Assignment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "30/10/2026 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L05, L06, L07",

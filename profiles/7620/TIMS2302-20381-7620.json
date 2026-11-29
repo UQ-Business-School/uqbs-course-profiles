@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS2302-20381-7620",
-  "scraped_at": "2026-11-22T11:27:51.744693+00:00",
+  "scraped_at": "2026-11-29T11:26:54.810859+00:00",
   "course_code": "TIMS2302",
   "class_code": "20381",
   "semester_code": "7620",
@@ -59,7 +59,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "A1 | multi-team debate",
       "weight": "30%",
       "due_date": "Week 3 Tue - Week 12 Tue; Teams lead their respective debates according to their chosen topic cluster leveraging knowledge from a guest specialist, individual & team research & the perspectives of other teams.",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Participation/ Student contribution",
+      "category": "Essay/ Critique, Participation",
       "title": "A2 | Analytical thinking",
       "weight": "40% Create 1 resource & moderate 3 others, across each of the 5 topic clusters",
       "due_date": "AI debate moderations 10/03/2026 - 16/03/2026; Quantum technologies debate moderations 24/03/2026 - 30/03/2026; Digital health debate moderations 21/04/2026 - 27/04/2026; IoT debate moderations 5/05/2026 - 11/05/2026; Crop genetics debate moderations 19/05/2026 - 25/05/2026",
@@ -105,7 +105,7 @@
       "id": "assessment-detail-0",
       "title": "A1 | multi-team debate",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "30%",
       "due_date": "Week 3 Tue - Week 12 Tue Teams lead their respective debates according to their chosen topic cluster leveraging knowledge from a guest specialist, individual & team research & the perspectives of other teams.",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -124,7 +124,7 @@
       "id": "assessment-detail-1",
       "title": "A2 | Analytical thinking",
       "mode": "Written",
-      "category": "Essay/ Critique, Participation/ Student contribution",
+      "category": "Essay/ Critique, Participation",
       "weight": "40% Create 1 resource & moderate 3 others, across each of the 5 topic clusters",
       "due_date": "AI debate moderations 10/03/2026 - 16/03/2026 Quantum technologies debate moderations 24/03/2026 - 30/03/2026 Digital health debate moderations 21/04/2026 - 27/04/2026 IoT debate moderations 5/05/2026 - 11/05/2026 Crop genetics debate moderations 19/05/2026 - 25/05/2026",
       "other_conditions": "Peer assessed. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM7104-22002-7620",
-  "scraped_at": "2026-11-22T11:15:21.705929+00:00",
+  "scraped_at": "2026-11-29T11:14:30.570639+00:00",
   "course_code": "FINM7104",
   "class_code": "22002",
   "semester_code": "7620",
@@ -58,7 +58,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Quantitative Investment Strategies Report",
       "weight": "40%",
       "due_date": "8/06/2026 5:00 pm",
@@ -67,7 +67,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Critical Analysis",
       "weight": "60%",
       "due_date": "19/06/2026 5:00 pm"
@@ -78,7 +78,7 @@
       "id": "assessment-detail-0",
       "title": "Quantitative Investment Strategies Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "8/06/2026 5:00 pm",
       "learning_outcomes_assessed": "L01, L03",
@@ -95,7 +95,7 @@
       "id": "assessment-detail-1",
       "title": "Critical Analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "60%",
       "due_date": "19/06/2026 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

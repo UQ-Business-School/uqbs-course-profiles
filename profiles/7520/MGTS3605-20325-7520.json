@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS3605-20325-7520",
-  "scraped_at": "2026-11-22T11:20:29.926035+00:00",
+  "scraped_at": "2026-11-29T11:19:29.099591+00:00",
   "course_code": "MGTS3605",
   "class_code": "20325",
   "semester_code": "7520",
@@ -78,7 +78,7 @@
       "due_date": "16/05/2025 3:00 pm"
     },
     {
-      "category": "Notebook/ Logbook, Participation/ Student contribution",
+      "category": "Notebook/ Logbook, Participation",
       "title": "Group negotiation exercise",
       "weight": "30%",
       "due_date": "Group Negotiation Plan 19/05/2025 1:00 pm; Group Negotiation Exercise, During Class 28/05/2025 8:00 pm",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "category": "Reflection, Role play/ Simulation",
+      "category": "Reflection, Simulation",
       "title": "Field Report",
       "weight": "5%",
       "due_date": "30/05/2025 3:00 pm"
@@ -128,7 +128,7 @@
       "id": "assessment-detail-2",
       "title": "Group negotiation exercise",
       "mode": "Activity/ Performance, Product/ Artefact/ Multimedia",
-      "category": "Notebook/ Logbook, Participation/ Student contribution",
+      "category": "Notebook/ Logbook, Participation",
       "weight": "30%",
       "due_date": "Group Negotiation Plan 19/05/2025 1:00 pm Group Negotiation Exercise, During Class 28/05/2025 8:00 pm",
       "learning_outcomes_assessed": "L01, L02, L04, L05",
@@ -145,7 +145,7 @@
       "id": "assessment-detail-3",
       "title": "Field Report",
       "mode": "Written",
-      "category": "Reflection, Role play/ Simulation",
+      "category": "Reflection, Simulation",
       "weight": "5%",
       "due_date": "30/05/2025 3:00 pm",
       "learning_outcomes_assessed": "L03",

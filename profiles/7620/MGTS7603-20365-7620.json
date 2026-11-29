@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7603-20365-7620",
-  "scraped_at": "2026-11-22T11:21:47.542165+00:00",
+  "scraped_at": "2026-11-29T11:20:45.016721+00:00",
   "course_code": "MGTS7603",
   "class_code": "20365",
   "semester_code": "7620",
@@ -68,7 +68,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Portfolio, Reflection",
+      "category": "Progressive assessment, Reflection",
       "title": "A1: In Seminar Exercises",
       "weight": "30%",
       "due_date": "Week 4 - Week 12; In class",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A2: Current Issues in Strategic Human Resource Mang",
       "weight": "40%",
       "due_date": "20/05/2026 3:00 pm"
@@ -98,7 +98,7 @@
       "id": "assessment-detail-0",
       "title": "A1: In Seminar Exercises",
       "mode": "Written",
-      "category": "Portfolio, Reflection",
+      "category": "Progressive assessment, Reflection",
       "weight": "30%",
       "due_date": "Week 4 - Week 12 In class",
       "learning_outcomes_assessed": "L01, L02, L03",
@@ -114,7 +114,7 @@
       "id": "assessment-detail-1",
       "title": "A2: Current Issues in Strategic Human Resource Mang",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "20/05/2026 3:00 pm",
       "learning_outcomes_assessed": "L01, L04, L05",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/IBUS3303-22407-7620",
-  "scraped_at": "2026-11-22T11:18:00.089537+00:00",
+  "scraped_at": "2026-11-29T11:17:03.353933+00:00",
   "course_code": "IBUS3303",
   "class_code": "22407",
   "semester_code": "7620",
@@ -66,7 +66,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Small Case Study",
       "weight": "25% (Best of 2)",
       "due_date": "Small Case #2 30/03/2026 8:00 am; Small Case #3 20/04/2026 8:00 am",
@@ -100,7 +100,7 @@
       "id": "assessment-detail-0",
       "title": "Small Case Study",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "25% (Best of 2)",
       "due_date": "Small Case #2 30/03/2026 8:00 am Small Case #3 20/04/2026 8:00 am",
       "learning_outcomes_assessed": "L01, L02, L03, L05",

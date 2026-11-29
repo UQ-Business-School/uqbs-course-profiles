@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR1003-20353-7520",
-  "scraped_at": "2026-11-22T11:29:01.532375+00:00",
+  "scraped_at": "2026-11-29T11:28:02.878198+00:00",
   "course_code": "TOUR1003",
   "class_code": "20353",
   "semester_code": "7520",
@@ -60,19 +60,19 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "title": "Sustainable Island Reflection",
       "weight": "30%",
       "due_date": "Submit to lecturer in the lecture. 24/02/2025 2:00 pm; Sustainable Island - Round One Template to Turnitin 13/03/2025 4:00 pm; Sustainable Island - Round Two Template to Turnitin 9/06/2025 2:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Site Audit",
       "weight": "20%",
       "due_date": "17/04/2025 4:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Sustainability Report",
       "weight": "50%",
       "due_date": "29/05/2025 4:00 pm"
@@ -83,7 +83,7 @@
       "id": "assessment-detail-0",
       "title": "Sustainable Island Reflection",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Reflection",
+      "category": "Written assessment, Reflection",
       "weight": "30%",
       "due_date": "Submit to lecturer in the lecture. 24/02/2025 2:00 pm Sustainable Island - Round One Template to Turnitin 13/03/2025 4:00 pm Sustainable Island - Round Two Template to Turnitin 9/06/2025 2:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",
@@ -98,7 +98,7 @@
       "id": "assessment-detail-1",
       "title": "Site Audit",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "17/04/2025 4:00 pm",
       "learning_outcomes_assessed": "L03, L04",
@@ -112,7 +112,7 @@
       "id": "assessment-detail-2",
       "title": "Sustainability Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "50%",
       "due_date": "29/05/2025 4:00 pm",
       "learning_outcomes_assessed": "L01, L05",

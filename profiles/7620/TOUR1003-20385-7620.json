@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR1003-20385-7620",
-  "scraped_at": "2026-11-22T11:29:03.330244+00:00",
+  "scraped_at": "2026-11-29T11:28:04.591551+00:00",
   "course_code": "TOUR1003",
   "class_code": "20385",
   "semester_code": "7620",
@@ -65,13 +65,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Site Impact Assessment",
       "weight": "20%",
       "due_date": "17/04/2026 4:00 pm"
     },
     {
-      "category": "Reflection, Role play/ Simulation",
+      "category": "Reflection, Simulation",
       "title": "Stakeholder Meeting",
       "weight": "40%",
       "due_date": "Stakeholder Meeting - During Class - Week 10 - Week 11; Reflection -1:00PM 18/05/2026; Your; Stakeholder Meeting; will be assessed during your tutorials in Week 10 and 11. Reflections are due Week 12 Monday 1pm.",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Sustainability Impact Management Report",
       "weight": "40%",
       "due_date": "8/06/2026 4:00 pm"
@@ -92,7 +92,7 @@
       "id": "assessment-detail-0",
       "title": "Site Impact Assessment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "17/04/2026 4:00 pm",
       "learning_outcomes_assessed": "L01, L04",
@@ -106,7 +106,7 @@
       "id": "assessment-detail-1",
       "title": "Stakeholder Meeting",
       "mode": "Oral, Written",
-      "category": "Reflection, Role play/ Simulation",
+      "category": "Reflection, Simulation",
       "weight": "40%",
       "due_date": "Stakeholder Meeting - During Class - Week 10 - Week 11 Reflection -1:00PM 18/05/2026 Your Stakeholder Meeting will be assessed during your tutorials in Week 10 and 11. Reflections are due Week 12 Monday 1pm.",
       "other_conditions": "Secure. See the conditions definitions",
@@ -125,7 +125,7 @@
       "id": "assessment-detail-2",
       "title": "Sustainability Impact Management Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "8/06/2026 4:00 pm",
       "learning_outcomes_assessed": "L01, L05",

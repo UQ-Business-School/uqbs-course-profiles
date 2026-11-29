@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN7213-60540-7660",
-  "scraped_at": "2026-11-22T11:08:53.483105+00:00",
+  "scraped_at": "2026-11-29T11:08:20.385417+00:00",
   "course_code": "BSAN7213",
   "class_code": "60540",
   "semester_code": "7660",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A3: HR Data Analysis and Report",
       "weight": "30%",
       "due_date": "23/10/2026 5:00 pm",
@@ -129,7 +129,7 @@
       "id": "assessment-detail-2",
       "title": "A3: HR Data Analysis and Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "23/10/2026 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",

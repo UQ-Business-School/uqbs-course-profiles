@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7807-22493-7520",
-  "scraped_at": "2026-11-22T11:07:02.421861+00:00",
+  "scraped_at": "2026-11-29T11:06:35.708849+00:00",
   "course_code": "BISM7807",
   "class_code": "22493",
   "semester_code": "7520",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation, Reflection",
+      "category": "Written assessment, Presentation, Reflection",
       "title": "A2: Team Case Study Presentation and Reflection",
       "weight": "40% ( Presentation 30%, Individual Reflection 10%)",
       "due_date": "30/05/2025 - 4/06/2025; Presentations will be delivered from session 8 (30th May 2025) to session 12 (4th June 2025).; Individual reflection due 1 week; after; team's case presentation at 1pm.",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "A3: Operational Review Report",
       "weight": "40%",
       "due_date": "13/06/2025 12:00 pm"
@@ -109,7 +109,7 @@
       "id": "assessment-detail-1",
       "title": "A2: Team Case Study Presentation and Reflection",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Presentation, Reflection",
+      "category": "Written assessment, Presentation, Reflection",
       "weight": "40% ( Presentation 30%, Individual Reflection 10%)",
       "due_date": "30/05/2025 - 4/06/2025 Presentations will be delivered from session 8 (30th May 2025) to session 12 (4th June 2025). Individual reflection due 1 week after team's case presentation at 1pm.",
       "other_conditions": "Peer assessment factor. See the conditions definitions",
@@ -126,7 +126,7 @@
       "id": "assessment-detail-2",
       "title": "A3: Operational Review Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "13/06/2025 12:00 pm",
       "other_conditions": "Work integrated learning. See the conditions definitions",

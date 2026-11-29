@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON3210-60658-7560",
-  "scraped_at": "2026-11-22T11:10:51.766175+00:00",
+  "scraped_at": "2026-11-29T11:10:14.317707+00:00",
   "course_code": "ECON3210",
   "class_code": "60658",
   "semester_code": "7560",
@@ -100,7 +100,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "title": "Tutorial engagement tests",
       "weight": "20% (Best 8 of 12)",
       "due_date": "Due during the tutorials in weeks 1-12.",
@@ -109,7 +109,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Examination, Quiz, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Examination, Quiz, Problem set",
       "title": "In-semester Exam",
       "weight": "20%",
       "due_date": "In-semester Saturday; 6/09/2025 - 20/09/2025",
@@ -119,7 +119,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Examination, Quiz, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Examination, Quiz, Problem set",
       "title": "End-of-semester Exam",
       "weight": "60%",
       "due_date": "End of Semester Exam Period; 8/11/2025 - 22/11/2025",
@@ -134,7 +134,7 @@
       "id": "assessment-detail-0",
       "title": "Tutorial engagement tests",
       "mode": "Written",
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "weight": "20% (Best 8 of 12)",
       "due_date": "Due during the tutorials in weeks 1-12.",
       "other_conditions": "Time limited. See the conditions definitions",
@@ -151,7 +151,7 @@
       "id": "assessment-detail-1",
       "title": "In-semester Exam",
       "mode": "Written",
-      "category": "Essay/ Critique, Examination, Quiz, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Examination, Quiz, Problem set",
       "weight": "20%",
       "due_date": "In-semester Saturday 6/09/2025 - 20/09/2025",
       "other_conditions": "Time limited, Secure. See the conditions definitions",
@@ -169,7 +169,7 @@
       "id": "assessment-detail-2",
       "title": "End-of-semester Exam",
       "mode": "Written",
-      "category": "Essay/ Critique, Examination, Quiz, Tutorial/ Problem Set",
+      "category": "Essay/ Critique, Examination, Quiz, Problem set",
       "weight": "60%",
       "due_date": "End of Semester Exam Period 8/11/2025 - 22/11/2025",
       "other_conditions": "Time limited, Secure. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR7051-60490-7660",
-  "scraped_at": "2026-11-22T11:30:20.981181+00:00",
+  "scraped_at": "2026-11-29T11:29:16.632376+00:00",
   "course_code": "TOUR7051",
   "class_code": "60490",
   "semester_code": "7660",
@@ -56,7 +56,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Destination Market Analysis",
       "weight": "40% Team of 4",
       "due_date": "18/09/2026 1:00 pm",
@@ -65,13 +65,13 @@
       ]
     },
     {
-      "category": "Poster",
+      "category": "Visual assessment",
       "title": "IMC Plan- Infographic (Part #1)",
       "weight": "30% Infographic",
       "due_date": "30/10/2026 1:00 pm"
     },
     {
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "title": "IMC Plan- Interview (Part #2)",
       "weight": "30% Interview",
       "due_date": "Exam week 1 - Exam week 2; Your IMC discussion will be held during the end of semester exam block. Time and date of your IMC discussion will be advised in class and on Blackboard.",
@@ -85,7 +85,7 @@
       "id": "assessment-detail-0",
       "title": "Destination Market Analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40% Team of 4",
       "due_date": "18/09/2026 1:00 pm",
       "other_conditions": "Peer assessment factor. See the conditions definitions",
@@ -102,7 +102,7 @@
       "id": "assessment-detail-1",
       "title": "IMC Plan- Infographic (Part #1)",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Poster",
+      "category": "Visual assessment",
       "weight": "30% Infographic",
       "due_date": "30/10/2026 1:00 pm",
       "task_description": "You are an independent tourism marketing consultant. A Destination Marketing Organisation (DMO) has engaged you to develop an Integrated Marketing Communications (IMC) Plan in response to a current tourism issue. The time period for your IMC Plan is from November 30, 2026 to February 28, 2027. It is strongly suggested that you use the DMO for your destination from Assessment 1. This will provide you with background information about your destination. You will choose your own current tourism issue. This must be different to the issue chosen by other members of your team from Assessment 1. You must have your current tourism issue and DMO approved by your teaching team by Week 10. Your IMC Plan is to be presented to the DMO as 6-page infographic. It must include: · A description of the destination, including its current promotional strategies. · Explanation of your current issue and your target market · Your IMC promotional objectives · Your IMC message strategy · Your IMC tactics · Analysis of emerging trends The assignment is to be presented as an infographic (using Canva's Infographic function or similar). The infographic needs to be very specific and focused, so take time to complete all sections of the assignment. It should include pictures/graphs and not blocks of text. A detailed explanation of the assessment requirements and the marking rubric will be discussed in class and made available on the course Blackboard. Read full task description Hide full task description",
@@ -115,7 +115,7 @@
       "id": "assessment-detail-2",
       "title": "IMC Plan- Interview (Part #2)",
       "mode": "Oral",
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "weight": "30% Interview",
       "due_date": "Exam week 1 - Exam week 2 Your IMC discussion will be held during the end of semester exam block. Time and date of your IMC discussion will be advised in class and on Blackboard.",
       "other_conditions": "Secure. See the conditions definitions",

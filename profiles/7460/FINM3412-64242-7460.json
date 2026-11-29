@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM3412-64242-7460",
-  "scraped_at": "2026-11-22T11:14:24.805016+00:00",
+  "scraped_at": "2026-11-29T11:13:34.694594+00:00",
   "course_code": "FINM3412",
   "class_code": "64242",
   "semester_code": "7460",
@@ -77,7 +77,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Portfolio, Tutorial/ Problem Set",
+      "category": "Written assessment, Progressive assessment, Problem set",
       "title": "Tutorial Tasks",
       "weight": "20%",
       "due_date": "Tutorial Task 1 5/08/2024 1:00 pm; Tutorial Task 2 12/08/2024 1:00 pm; Tutorial Task 3 19/08/2024 1:00 pm; Tutorial Task 4 26/08/2024 1:00 pm; Tutorial Task 5 9/09/2024 1:00 pm; The tutorial tasks are due on the Monday after the tutorials are held.; Therefore you have the week, the weekend and Monday mornings to work on the tutorial tasks.",
@@ -96,7 +96,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration, Presentation, Product/ Design, Reflection",
+      "category": "Written assessment, Practical/ Demonstration, Presentation, Product/ Design, Reflection",
       "title": "Investment Valuation Project and Presentation",
       "weight": "65% (Team 50%; Individual 15%)",
       "due_date": "Written Report, Excel Model, Presentation Slides 10/10/2024 2:00 pm; Team Presentations 8:00 - 18:30 11/10/2024; Reflection Journal 25/10/2024 5:00 pm",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "category": "Participation/ Student contribution",
+      "category": "Participation",
       "title": "Formative Peer Assessment",
       "weight": "",
       "due_date": "Week 13; During Class"
@@ -117,7 +117,7 @@
       "id": "assessment-detail-0",
       "title": "Tutorial Tasks",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Portfolio, Tutorial/ Problem Set",
+      "category": "Written assessment, Progressive assessment, Problem set",
       "weight": "20%",
       "due_date": "Tutorial Task 1 5/08/2024 1:00 pm Tutorial Task 2 12/08/2024 1:00 pm Tutorial Task 3 19/08/2024 1:00 pm Tutorial Task 4 26/08/2024 1:00 pm Tutorial Task 5 9/09/2024 1:00 pm The tutorial tasks are due on the Monday after the tutorials are held. Therefore you have the week, the weekend and Monday mornings to work on the tutorial tasks.",
       "other_conditions": "Longitudinal. See the conditions definitions",
@@ -155,7 +155,7 @@
       "id": "assessment-detail-2",
       "title": "Investment Valuation Project and Presentation",
       "mode": "Oral, Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Practical/ Demonstration, Presentation, Product/ Design, Reflection",
+      "category": "Written assessment, Practical/ Demonstration, Presentation, Product/ Design, Reflection",
       "weight": "65% (Team 50%; Individual 15%)",
       "due_date": "Written Report, Excel Model, Presentation Slides 10/10/2024 2:00 pm Team Presentations 8:00 - 18:30 11/10/2024 Reflection Journal 25/10/2024 5:00 pm",
       "other_conditions": "Peer assessed, Peer assessment factor, Longitudinal. See the conditions definitions",
@@ -173,7 +173,7 @@
       "id": "assessment-detail-3",
       "title": "Formative Peer Assessment",
       "mode": "Activity/ Performance",
-      "category": "Participation/ Student contribution",
+      "category": "Participation",
       "due_date": "Week 13 During Class",
       "other_conditions": "Peer assessed. See the conditions definitions",
       "learning_outcomes_assessed": "L03",

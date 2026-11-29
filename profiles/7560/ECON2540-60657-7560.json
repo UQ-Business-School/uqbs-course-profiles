@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2540-60657-7560",
-  "scraped_at": "2026-11-22T11:10:34.226956+00:00",
+  "scraped_at": "2026-11-29T11:09:57.943726+00:00",
   "course_code": "ECON2540",
   "class_code": "60657",
   "semester_code": "7560",
@@ -74,7 +74,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation, Essay/ Critique",
+      "category": "Written assessment, Essay/ Critique",
       "title": "AI Case Study Review",
       "weight": "30%",
       "due_date": "8/09/2025 1:00 pm"
@@ -104,7 +104,7 @@
       "id": "assessment-detail-0",
       "title": "AI Case Study Review",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Essay/ Critique",
+      "category": "Written assessment, Essay/ Critique",
       "weight": "30%",
       "due_date": "8/09/2025 1:00 pm",
       "learning_outcomes_assessed": "L03, L04",

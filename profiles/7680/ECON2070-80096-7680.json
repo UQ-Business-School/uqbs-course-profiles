@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2070-80096-7680",
-  "scraped_at": "2026-11-22T11:10:16.064409+00:00",
+  "scraped_at": "2026-11-29T11:09:39.283012+00:00",
   "course_code": "ECON2070",
   "class_code": "80096",
   "semester_code": "7680",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Report: Game Theory in the News",
       "weight": "20%",
       "due_date": "15/01/2027 3:59 pm"
@@ -118,7 +118,7 @@
       "id": "assessment-detail-1",
       "title": "Report: Game Theory in the News",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "20%",
       "due_date": "15/01/2027 3:59 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",
@@ -148,7 +148,7 @@
     }
   ],
   "learning_resources": {
-    "library_resources": "Library resources are available on the UQ Library website ."
+    "library_resources": "Find the required and recommended resources for this course on the UQ Library website."
   },
   "learning_activities": [
     {

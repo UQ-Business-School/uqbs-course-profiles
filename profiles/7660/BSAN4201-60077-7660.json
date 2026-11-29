@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN4201-60077-7660",
-  "scraped_at": "2026-11-22T11:08:01.243954+00:00",
+  "scraped_at": "2026-11-29T11:07:28.714453+00:00",
   "course_code": "BSAN4201",
   "class_code": "60077",
   "semester_code": "7660",
@@ -64,7 +64,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Reflection, Role play/ Simulation",
+      "category": "Reflection, Simulation",
       "title": "Food Truck Simulation",
       "weight": "15%",
       "due_date": "1/09/2026 4:00 pm; If you are unable to attend the simulation please advise your Course Coordinator on or before the date of the simulation."
@@ -101,7 +101,7 @@
       "id": "assessment-detail-0",
       "title": "Food Truck Simulation",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Reflection, Role play/ Simulation",
+      "category": "Reflection, Simulation",
       "weight": "15%",
       "due_date": "1/09/2026 4:00 pm If you are unable to attend the simulation please advise your Course Coordinator on or before the date of the simulation.",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

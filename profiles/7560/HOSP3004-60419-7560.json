@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/HOSP3004-60419-7560",
-  "scraped_at": "2026-11-22T11:17:17.866285+00:00",
+  "scraped_at": "2026-11-29T11:16:22.960706+00:00",
   "course_code": "HOSP3004",
   "class_code": "60419",
   "semester_code": "7560",
@@ -65,7 +65,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Strategic Evaluation of a Company",
       "weight": "60%",
       "due_date": "12/09/2025 1:00 pm"
@@ -86,7 +86,7 @@
       "id": "assessment-detail-0",
       "title": "Strategic Evaluation of a Company",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "60%",
       "due_date": "12/09/2025 1:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

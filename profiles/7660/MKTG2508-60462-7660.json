@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG2508-60462-7660",
-  "scraped_at": "2026-11-22T11:24:11.478263+00:00",
+  "scraped_at": "2026-11-29T11:23:08.730439+00:00",
   "course_code": "MKTG2508",
   "class_code": "60462",
   "semester_code": "7660",
@@ -69,7 +69,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Brand Inventory Report",
       "weight": "25%",
       "due_date": "4/09/2026 10:00 am"
@@ -101,7 +101,7 @@
       "id": "assessment-detail-0",
       "title": "Brand Inventory Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "25%",
       "due_date": "4/09/2026 10:00 am",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

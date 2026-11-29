@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS7317-20383-7620",
-  "scraped_at": "2026-11-22T11:28:28.670369+00:00",
+  "scraped_at": "2026-11-29T11:27:29.708763+00:00",
   "course_code": "TIMS7317",
   "class_code": "20383",
   "semester_code": "7620",
@@ -77,13 +77,13 @@
       "due_date": "27/03/2026 1:00 pm"
     },
     {
-      "category": "Reflection, Role play/ Simulation",
+      "category": "Reflection, Simulation",
       "title": "Reflection on leadership - Simulation",
       "weight": "10%",
       "due_date": "24/04/2026 1:00 pm"
     },
     {
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "title": "Team Sustainability Role Play and Report",
       "weight": "30%",
       "due_date": "21/05/2026 11:00 am"
@@ -117,7 +117,7 @@
       "id": "assessment-detail-1",
       "title": "Reflection on leadership - Simulation",
       "mode": "Written",
-      "category": "Reflection, Role play/ Simulation",
+      "category": "Reflection, Simulation",
       "weight": "10%",
       "due_date": "24/04/2026 1:00 pm",
       "task_description": "This assignment requires you to write a critical reflection on leadership for sustainability drawing on your experience in the Change Management Simulation: Power and Influence. Using your decisions, outcomes, and interactions in the simulation as empirical material, reflect on how leadership operates under conditions of organizational politics, competing interests, and unequal power. Rather than describing what happened in the simulation, your task is to analyse what the simulation reveals about leadership in promoting sustainability, particularly in relation to influence, resistance, coalition-building, and ethical judgment. ADDITIONAL NOTES: This project is to be completed INDIVIDUALLY. Word length: 1000 words maximum, excluding references and appendices. This assignment needs to be academically referenced with a minimum of 3 academic references. AI Statement Artificial Intelligence (AI) and Machine Translation (MT) are emerging tools that may support students in completing this assessment task. Students may appropriately use AI and/or MT in completing this assessment task. Students must clearly reference any use of AI or MT in each instance. A failure to reference generative AI or MT use may constitute student misconduct under the Student Code of Conduct. Read full task description Hide full task description",
@@ -130,7 +130,7 @@
       "id": "assessment-detail-2",
       "title": "Team Sustainability Role Play and Report",
       "mode": "Activity/ Performance, Written",
-      "category": "Role play/ Simulation",
+      "category": "Simulation",
       "weight": "30%",
       "due_date": "21/05/2026 11:00 am",
       "other_conditions": "Peer assessed. See the conditions definitions",

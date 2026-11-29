@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/IBUS7312-61656-7560",
-  "scraped_at": "2026-11-22T11:18:28.879995+00:00",
+  "scraped_at": "2026-11-29T11:17:32.041139+00:00",
   "course_code": "IBUS7312",
   "class_code": "61656",
   "semester_code": "7560",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Reflective Essay",
       "weight": "30%",
       "due_date": "18/09/2025 2:00 pm",
@@ -124,7 +124,7 @@
       "id": "assessment-detail-1",
       "title": "Reflective Essay",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "18/09/2025 2:00 pm",
       "other_conditions": "Time limited. See the conditions definitions",

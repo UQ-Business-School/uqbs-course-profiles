@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR7053-20363-7520",
-  "scraped_at": "2026-11-22T11:30:25.911917+00:00",
+  "scraped_at": "2026-11-29T11:29:20.801062+00:00",
   "course_code": "TOUR7053",
   "class_code": "20363",
   "semester_code": "7520",
@@ -56,7 +56,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Tourism development blog",
       "weight": "40% Individual",
       "due_date": "10/04/2025 1:00 pm"
@@ -73,7 +73,7 @@
       "id": "assessment-detail-0",
       "title": "Tourism development blog",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40% Individual",
       "due_date": "10/04/2025 1:00 pm",
       "learning_outcomes_assessed": "L01, L03",

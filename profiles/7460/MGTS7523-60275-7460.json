@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7523-60275-7460",
-  "scraped_at": "2026-11-22T11:21:30.337462+00:00",
+  "scraped_at": "2026-11-29T11:20:27.271093+00:00",
   "course_code": "MGTS7523",
   "class_code": "60275",
   "semester_code": "7460",
@@ -66,7 +66,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Systems Thinking Report and Video Presentation",
       "weight": "40% (Report = 20%, Video presentation = 20%)",
       "due_date": "20/09/2024 5:00 pm",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Role play/ Simulation",
+      "category": "Written assessment, Simulation",
       "title": "System Dynamics Modelling Assignment",
       "weight": "40%",
       "due_date": "25/10/2024 5:00 pm"
@@ -105,7 +105,7 @@
       "id": "assessment-detail-1",
       "title": "Systems Thinking Report and Video Presentation",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "40% (Report = 20%, Video presentation = 20%)",
       "due_date": "20/09/2024 5:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -123,7 +123,7 @@
       "id": "assessment-detail-2",
       "title": "System Dynamics Modelling Assignment",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Role play/ Simulation",
+      "category": "Written assessment, Simulation",
       "weight": "40%",
       "due_date": "25/10/2024 5:00 pm",
       "task_description": "Your task is to use the instructions provided in the assignment sheet to build system dynamic models (in STELLA Architect software) to answer associated questions. Students will also be required to use an existing system dynamics model to develop a strategy for addressing a problem highlighted by this existing model. The assignment sheet will be made available on the course Blackboard site. Answers to these questions are to be provided as a written document (word or pdf). In order to obtain a passing grade in this course, all assessment items must be genuinely attempted and submitted. This assessment task evaluates students' abilities, skills and knowledge without the aid of generative Artificial Intelligence (AI) or Machine Translation (MT). Students are advised that the use of AI or MT technologies to develop responses is strictly prohibited and may constitute student misconduct under the Student Code of Conduct. Read full task description Hide full task description",

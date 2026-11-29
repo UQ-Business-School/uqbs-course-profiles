@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7608-60445-7560",
-  "scraped_at": "2026-11-22T11:22:06.383446+00:00",
+  "scraped_at": "2026-11-29T11:21:04.148411+00:00",
   "course_code": "MGTS7608",
   "class_code": "60445",
   "semester_code": "7560",
@@ -81,7 +81,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "title": "Weekly quiz",
       "weight": "10%",
       "due_date": "Week 4 Mon - Week 11 Fri",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Participation/ Student contribution",
+      "category": "Essay/ Critique, Participation",
       "title": "Case study analysis",
       "weight": "35%",
       "due_date": "Week 4 - Week 11; Groups need to select one group member each week to submit the assessment online via Blackboard link. Only one submission needs to be made.",
@@ -116,7 +116,7 @@
       "id": "assessment-detail-0",
       "title": "Weekly quiz",
       "mode": "Written",
-      "category": "Quiz, Tutorial/ Problem Set",
+      "category": "Quiz, Problem set",
       "weight": "10%",
       "due_date": "Week 4 Mon - Week 11 Fri",
       "learning_outcomes_assessed": "L01, L03, L04, L05",
@@ -134,7 +134,7 @@
       "id": "assessment-detail-1",
       "title": "Case study analysis",
       "mode": "Written",
-      "category": "Essay/ Critique, Participation/ Student contribution",
+      "category": "Essay/ Critique, Participation",
       "weight": "35%",
       "due_date": "Week 4 - Week 11 Groups need to select one group member each week to submit the assessment online via Blackboard link. Only one submission needs to be made.",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

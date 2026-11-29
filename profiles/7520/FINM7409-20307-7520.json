@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM7409-20307-7520",
-  "scraped_at": "2026-11-22T11:16:36.050037+00:00",
+  "scraped_at": "2026-11-29T11:15:44.098742+00:00",
   "course_code": "FINM7409",
   "class_code": "20307",
   "semester_code": "7520",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "title": "Financial Statement Analysis Project",
       "weight": "30%",
       "due_date": "8/05/2025 3:00 pm"
@@ -115,7 +115,7 @@
       "id": "assessment-detail-1",
       "title": "Financial Statement Analysis Project",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Project",
+      "category": "Written assessment, Project",
       "weight": "30%",
       "due_date": "8/05/2025 3:00 pm",
       "learning_outcomes_assessed": "L01, L02",

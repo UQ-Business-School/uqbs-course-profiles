@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/LAWS1100-20793-7620",
-  "scraped_at": "2026-11-22T11:18:46.166692+00:00",
+  "scraped_at": "2026-11-29T11:17:49.044283+00:00",
   "course_code": "LAWS1100",
   "class_code": "20793",
   "semester_code": "7620",
@@ -83,7 +83,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Tutorial Preparation",
       "weight": "15%",
       "due_date": "9/03/2026 9:00 am; 23/03/2026 9:00 am; 13/04/2026 9:00 am; 27/04/2026 9:00 am; 11/05/2026 9:00 am",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Problem Scenario Exercise",
       "weight": "20%",
       "due_date": "27/04/2026 2:00 pm",
@@ -124,7 +124,7 @@
       "id": "assessment-detail-0",
       "title": "Tutorial Preparation",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "15%",
       "due_date": "9/03/2026 9:00 am 23/03/2026 9:00 am 13/04/2026 9:00 am 27/04/2026 9:00 am 11/05/2026 9:00 am",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
@@ -160,7 +160,7 @@
       "id": "assessment-detail-2",
       "title": "Problem Scenario Exercise",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "20%",
       "due_date": "27/04/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04, L05",

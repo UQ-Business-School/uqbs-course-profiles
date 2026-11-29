@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MKTG7504-60109-7560",
-  "scraped_at": "2026-11-22T11:25:01.994624+00:00",
+  "scraped_at": "2026-11-29T11:23:59.462668+00:00",
   "course_code": "MKTG7504",
   "class_code": "60109",
   "semester_code": "7560",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Major Project - Service strategy analysis",
       "weight": "30%",
       "due_date": "24/10/2025 3:00 pm",
@@ -144,7 +144,7 @@
       "id": "assessment-detail-2",
       "title": "Major Project - Service strategy analysis",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "24/10/2025 3:00 pm",
       "other_conditions": "Peer assessed. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7208-20312-7620",
-  "scraped_at": "2026-11-22T11:06:22.553985+00:00",
+  "scraped_at": "2026-11-29T11:06:00.930578+00:00",
   "course_code": "BISM7208",
   "class_code": "20312",
   "semester_code": "7620",
@@ -94,7 +94,7 @@
       "due_date": "26/03/2026 1:00 pm"
     },
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "Digital Transformation Hackathon - Pitch Presentation",
       "weight": "35%",
       "due_date": "Presentation During Class Week 12,",
@@ -105,7 +105,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Notebook/ Logbook, Reflection",
+      "category": "Written assessment, Notebook/ Logbook, Reflection",
       "title": "Learning Reflection and Individual Progress Report",
       "weight": "10%",
       "due_date": "29/05/2026 3:00 pm; The written report is due by the due date. Instructions on how to submit the report online will be provided in class and on Blackboard."
@@ -149,7 +149,7 @@
       "id": "assessment-detail-2",
       "title": "Digital Transformation Hackathon - Pitch Presentation",
       "mode": "Oral",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "35%",
       "due_date": "Presentation During Class Week 12,",
       "other_conditions": "Peer assessed, Work integrated learning, Secure. See the conditions definitions",
@@ -169,7 +169,7 @@
       "id": "assessment-detail-3",
       "title": "Learning Reflection and Individual Progress Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation, Notebook/ Logbook, Reflection",
+      "category": "Written assessment, Notebook/ Logbook, Reflection",
       "weight": "10%",
       "due_date": "29/05/2026 3:00 pm The written report is due by the due date. Instructions on how to submit the report online will be provided in class and on Blackboard.",
       "other_conditions": "Longitudinal. See the conditions definitions",

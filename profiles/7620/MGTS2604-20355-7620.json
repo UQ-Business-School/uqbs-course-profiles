@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS2604-20355-7620",
-  "scraped_at": "2026-11-22T11:19:49.199314+00:00",
+  "scraped_at": "2026-11-29T11:18:49.760024+00:00",
   "course_code": "MGTS2604",
   "class_code": "20355",
   "semester_code": "7620",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Career Plan Report",
       "weight": "30%",
       "due_date": "During Each Tutorial Week 2 Mon - Week 11 Fri; Final Report Submission 3:00pm Week 12 Wed - 20/05/2026; Final Report Submission is due by 3:00pm on the due date (Wednesday, May 20th, 2026)."
@@ -115,7 +115,7 @@
       "id": "assessment-detail-1",
       "title": "Career Plan Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "30%",
       "due_date": "During Each Tutorial Week 2 Mon - Week 11 Fri Final Report Submission 3:00pm Week 12 Wed - 20/05/2026 Final Report Submission is due by 3:00pm on the due date (Wednesday, May 20th, 2026).",
       "other_conditions": "Longitudinal. See the conditions definitions",

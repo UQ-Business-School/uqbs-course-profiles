@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7604-60278-7460",
-  "scraped_at": "2026-11-22T11:21:50.833757+00:00",
+  "scraped_at": "2026-11-29T11:20:48.545943+00:00",
   "course_code": "MGTS7604",
   "class_code": "60278",
   "semester_code": "7460",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "title": "Team Consulting Report",
       "weight": "40%",
       "due_date": "20/09/2024 5:00 pm",
@@ -115,7 +115,7 @@
       "id": "assessment-detail-1",
       "title": "Team Consulting Report",
       "mode": "Written",
-      "category": "Paper/ Report/ Annotation",
+      "category": "Written assessment",
       "weight": "40%",
       "due_date": "20/09/2024 5:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L04",

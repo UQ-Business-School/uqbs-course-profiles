@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM3205-60196-7460",
-  "scraped_at": "2026-11-22T11:05:32.237351+00:00",
+  "scraped_at": "2026-11-29T11:05:17.655778+00:00",
   "course_code": "BISM3205",
   "class_code": "60196",
   "semester_code": "7460",
@@ -65,13 +65,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Assignment 1 - Security Topic Analysis",
       "weight": "40% Individual",
       "due_date": "2/09/2024 3:00 pm"
     },
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Assignment 2 - Security Topic Analysis",
       "weight": "60% Individual",
       "due_date": "4/11/2024 3:00 pm"
@@ -82,7 +82,7 @@
       "id": "assessment-detail-0",
       "title": "Assignment 1 - Security Topic Analysis",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "40% Individual",
       "due_date": "2/09/2024 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",
@@ -96,7 +96,7 @@
       "id": "assessment-detail-1",
       "title": "Assignment 2 - Security Topic Analysis",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "60% Individual",
       "due_date": "4/11/2024 3:00 pm",
       "learning_outcomes_assessed": "L01, L02, L04",

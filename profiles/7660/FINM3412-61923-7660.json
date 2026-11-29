@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM3412-61923-7660",
-  "scraped_at": "2026-11-22T11:14:27.970924+00:00",
+  "scraped_at": "2026-11-29T11:13:37.794368+00:00",
   "course_code": "FINM3412",
   "class_code": "61923",
   "semester_code": "7660",
@@ -80,7 +80,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "title": "Tutorial Tasks",
       "weight": "20%",
       "due_date": "Tutorial Task 1 10/08/2026 1:00 pm; Tutorial Task 2 17/08/2026 1:00 pm; Tutorial Task 3 24/08/2026 1:00 pm; Tutorial Task 4 31/08/2026 1:00 pm; Tutorial Task 5 7/09/2026 1:00 pm"
@@ -96,7 +96,7 @@
       ]
     },
     {
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "title": "Investment Valuation Project Part A - Written Report and Financial Model",
       "weight": "40%",
       "due_date": "Written Report, Excel Model, Presentation Slides 23/10/2026 5:00 pm",
@@ -127,7 +127,7 @@
       "id": "assessment-detail-0",
       "title": "Tutorial Tasks",
       "mode": "Written",
-      "category": "Tutorial/ Problem Set",
+      "category": "Problem set",
       "weight": "20%",
       "due_date": "Tutorial Task 1 10/08/2026 1:00 pm Tutorial Task 2 17/08/2026 1:00 pm Tutorial Task 3 24/08/2026 1:00 pm Tutorial Task 4 31/08/2026 1:00 pm Tutorial Task 5 7/09/2026 1:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",
@@ -161,7 +161,7 @@
       "id": "assessment-detail-2",
       "title": "Investment Valuation Project Part A - Written Report and Financial Model",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Paper/ Report/ Annotation, Product/ Design",
+      "category": "Written assessment, Product/ Design",
       "weight": "40%",
       "due_date": "Written Report, Excel Model, Presentation Slides 23/10/2026 5:00 pm",
       "other_conditions": "Peer assessment factor, Longitudinal. See the conditions definitions",

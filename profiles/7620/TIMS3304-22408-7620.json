@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS3304-22408-7620",
-  "scraped_at": "2026-11-22T11:27:59.603805+00:00",
+  "scraped_at": "2026-11-29T11:27:00.726075+00:00",
   "course_code": "TIMS3304",
   "class_code": "22408",
   "semester_code": "7620",
@@ -55,7 +55,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "title": "Test the Problem + Levers of Change: Group Video and Report",
       "weight": "35%",
       "due_date": "Map the System Worksheet 1 6/03/2026 5:00 pm; Map the System Worksheet 2 13/03/2026 5:00 pm; Map the System Worksheet 3 13/03/2026 5:00 pm; Map the System Worksheet 4 20/03/2026 5:00 pm; Map the System Worksheet 5 27/03/2026 5:00 pm; Map the System Worksheet 6 27/03/2026 5:00 pm; Group Video and Report 21/04/2026 5:00 pm; Worksheets due end of Seminar",
@@ -64,13 +64,13 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Participation/ Student contribution",
+      "category": "Essay/ Critique, Participation",
       "title": "Test the Problem: Peer Feedback",
       "weight": "21%",
       "due_date": "7/05/2026 5:00 pm"
     },
     {
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "title": "Test the Solution: Group Presentation and Report",
       "weight": "24%",
       "due_date": "21/05/2026 5:00 pm; All materials must be uploaded by the due date. Presentations will occur across weeks 12 and 13.",
@@ -95,7 +95,7 @@
       "id": "assessment-detail-0",
       "title": "Test the Problem + Levers of Change: Group Video and Report",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Participation/ Student contribution, Presentation",
+      "category": "Participation, Presentation",
       "weight": "35%",
       "due_date": "Map the System Worksheet 1 6/03/2026 5:00 pm Map the System Worksheet 2 13/03/2026 5:00 pm Map the System Worksheet 3 13/03/2026 5:00 pm Map the System Worksheet 4 20/03/2026 5:00 pm Map the System Worksheet 5 27/03/2026 5:00 pm Map the System Worksheet 6 27/03/2026 5:00 pm Group Video and Report 21/04/2026 5:00 pm Worksheets due end of Seminar",
       "other_conditions": "Peer assessment factor, Longitudinal. See the conditions definitions",
@@ -113,7 +113,7 @@
       "id": "assessment-detail-1",
       "title": "Test the Problem: Peer Feedback",
       "mode": "Written",
-      "category": "Essay/ Critique, Participation/ Student contribution",
+      "category": "Essay/ Critique, Participation",
       "weight": "21%",
       "due_date": "7/05/2026 5:00 pm",
       "learning_outcomes_assessed": "L03, L04",
@@ -127,7 +127,7 @@
       "id": "assessment-detail-2",
       "title": "Test the Solution: Group Presentation and Report",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Paper/ Report/ Annotation, Presentation",
+      "category": "Written assessment, Presentation",
       "weight": "24%",
       "due_date": "21/05/2026 5:00 pm All materials must be uploaded by the due date. Presentations will occur across weeks 12 and 13.",
       "other_conditions": "Peer assessment factor. See the conditions definitions",
