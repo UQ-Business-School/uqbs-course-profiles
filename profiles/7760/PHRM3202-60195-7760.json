@@ -1,0 +1,207 @@
+{
+  "url": "https://course-profiles.uq.edu.au/course-profiles/PHRM3202-60195-7760",
+  "scraped_at": "2026-12-19T11:06:08.710009+00:00",
+  "course_code": "PHRM3202",
+  "class_code": "60195",
+  "semester_code": "7760",
+  "full_course_code": "PHRM3202-60195-7760",
+  "course_title": "Pharmaceutical Sciences 3B",
+  "study_period": "Semester 2, 2027 (26/07/2027 - 20/11/2027)",
+  "study_level": "Undergraduate",
+  "location": "Dutton Park",
+  "attendance_mode": "In Person",
+  "units": "2",
+  "administrative_campus": "Dutton Park",
+  "coordinating_unit": "Pharmacy and Pharmaceutical Sciences School",
+  "course_description": "This pharmaceutical science course focuses on the study and application of research in pharmaceutical drug delivery technologies and how it can be applied to clinical context. The objectives are to educate students in research-based strategies for drug formulation development and enable them to integrate their understanding of quality medicine use, drug discovery, and dosage form design concepts.\n\nThis course, centred on an inquiry-based curriculum, immerses students in independent research to tackle clinical cases through formulation approaches. Working collaboratively in groups, students will engage in hands-on laboratory work over a three-week period (6 h per week), applying their theoretical knowledge to develop hypotheses, and to develop and optimise pharmaceutical formulations. This course aims to enhance critical thinking, problem-solving skills, and practical expertise, preparing students for the complexities of pharmaceutical research and development to be applied in clinical scenarios such as compounding pharmacy, hospitals, R&D, and community pharmacy. Through this immersive experience, students will gain invaluable insights into the intricacies of drug formulation and its clinical applications.",
+  "requirements": {
+    "prerequisites": [
+      "We recommend completing the following courses before enrolling in this one:",
+      "PHRM2201",
+      "PHRM2202"
+    ],
+    "restrictions": [
+      "2373 - Bachelor of Pharmacy (Honours)"
+    ]
+  },
+  "course_contacts": [
+    {
+      "role": "Course coordinator",
+      "name": "Professor Amirali Popat",
+      "email": "a.popat@uq.edu.au"
+    }
+  ],
+  "course_staff": [
+    {
+      "role": "Lecturer",
+      "name": "Professor Amirali Popat",
+      "email": "a.popat@uq.edu.au"
+    }
+  ],
+  "timetable": "The timetable for this course is available on the\nUQ Public Timetable\n.\nAdditional timetable information\nTypically, in Weeks 1, 2 & 13, all students will participate in 2-hour face-to-face workshops. From Week 3 through to Week 9, students will be scheduled into 3-week blocks of 6 hours per week to conduct group-based laboratory research projects. Please refer to the timetable for further details.",
+  "course_aims": "Pharmacists need to grasp the physicochemical principles of drug formulation and delivery to compound medicines, choose suitable dosage forms, and predict drug effectiveness. This course heavily emphasizes research, active learning, data analysis, and interpretation. Students will conduct a research project in teams, simulating clinical scenarios, and develop a prototype formulation, assessing its validity using variety of quality control tests.",
+  "learning_outcomes": [
+    {
+      "number": "LO1.",
+      "description": "Demonstrate and apply principles of drug delivery to hypothesise, propose and justify optimum solutions in developing new formulation"
+    },
+    {
+      "number": "LO2.",
+      "description": "Integrate and apply Good Laboratory Practices (GLP) to range of formulation concepts in groups"
+    },
+    {
+      "number": "LO3.",
+      "description": "Integrate evidence from variety of sources and hypothesise a potential solution using the pharmaceutical sciences to solve a clinical problem"
+    },
+    {
+      "number": "LO4.",
+      "description": "Create and evaluate a pharmaceutical product using range of appropriate formulation and analytical methods with a view to optimise the properties of the product"
+    },
+    {
+      "number": "LO5.",
+      "description": "Justify the formulation design based on literature and experimental data via written and oral modes of communication"
+    }
+  ],
+  "assessment_summary": [
+    {
+      "category": "Problem set",
+      "title": "Quiz",
+      "weight": "20%",
+      "due_date": "13/08/2027 5:00 pm; Complete the quiz at any time during the 7 days prior to the due date."
+    },
+    {
+      "category": "Presentation",
+      "title": "Video/Oral Presentation",
+      "weight": "30%",
+      "due_date": "11/09/2026 2:00 pm",
+      "conditions": [
+        "Team or group-based"
+      ]
+    },
+    {
+      "category": "Presentation",
+      "title": "Creation of Suspension - Product Submission",
+      "weight": "20% Submit a final product with a compounding label.",
+      "due_date": "7/10/2027 - 21/10/2027; Please see the timetable on the Learn.UQ (Blackboard) site for your group’s due date.",
+      "conditions": [
+        "Team or group-based"
+      ]
+    },
+    {
+      "category": "Written assessment",
+      "title": "Research Report",
+      "weight": "30%",
+      "due_date": "9/11/2026 3:00 pm"
+    }
+  ],
+  "assessment_details": [
+    {
+      "id": "assessment-detail-0",
+      "title": "Quiz",
+      "mode": "Online",
+      "category": "Problem set",
+      "weight": "20%",
+      "due_date": "13/08/2027 5:00 pm Complete the quiz at any time during the 7 days prior to the due date.",
+      "learning_outcomes_assessed": "L01, L02",
+      "task_description": "The online open-book quiz will assess your learning in Weeks 1 and 2. The quiz will be available for a 7-day period and can be taken at any time during that window. The quiz duration is around 40-45 minutes. The format may be a mixture of question types, for example, multiple choice, multiple answer, matching, ordering, fill in the blank/s, jumbled sentence/s, either/or (e.g., true/false), short answer, and short essay style questions. Questions may be provided randomly from a pool; therefore, each student may receive a different but equivalent quiz. This is an online, open-book quiz undertaken in the venue of your choice. You are required to undertake the quiz without any form of communication with other students. Read full task description Hide full task description",
+      "assessment_security": "Open assessment: In this assessment you can use resources such as your notes, course materials, and other tools, including AI, while completing the task. The focus is not on memorising information, but on understanding, applying judgement, and demonstrating your own thinking.",
+      "submission_guidelines": "Deferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 28 days. Extensions are given in multiples of 24 hours.\nLate submission\nA penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "A penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0."
+    },
+    {
+      "id": "assessment-detail-1",
+      "title": "Video/Oral Presentation",
+      "mode": "In-person",
+      "category": "Presentation",
+      "weight": "30%",
+      "due_date": "11/09/2026 2:00 pm",
+      "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
+      "task_description": "This is a group assessment. In this video, you will describe your research plan and why you chose it. The report will be in the form of a pre-recorded video presentation using PowerPoint slides (or equivalent). Submit both the video and a PDF of the slides. All members of the team must contribute to the preparation of the slides and filming of the video. Your camera must be turned on and your face visible during the entire presentation video. Any parts of the presentation that do not comply with this requirement will receive a mark of zero. All members of the team will receive the same mark for this assessment. See the course Learn.UQ (Blackboard) site for more details and the marking criteria. Read full task description Hide full task description",
+      "assessment_security": "Open assessment: In this assessment you can use resources such as your notes, course materials, and other tools, including AI, while completing the task. The focus is not on memorising information, but on understanding, applying judgement, and demonstrating your own thinking.",
+      "submission_guidelines": "Submit your video file and PDF of the slides via the link provided on the PHRM3202 Learn.UQ site.\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 28 days. Extensions are given in multiples of 24 hours.\nYou can request an extension on behalf of your group for a group assessment item, provided that at least 50% of your group members also agree to the request for an extension. Download and complete this form, and attach this form to your extension request:\nExtension of Group Assessment - Group Member Acknowledgement (PDF, 144.9 KB)\nLate submission\nA penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "A penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "special_indicators": [
+        "Team or group-based"
+      ]
+    },
+    {
+      "id": "assessment-detail-2",
+      "title": "Creation of Suspension - Product Submission",
+      "mode": "In-person",
+      "category": "Presentation",
+      "weight": "20% Submit a final product with a compounding label.",
+      "due_date": "7/10/2027 - 21/10/2027 Please see the timetable on the Learn.UQ (Blackboard) site for your group’s due date.",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L02, L03, L04",
+      "task_description": "Your team will be assigned to formulate and prepare a suspension formulation of your given case. Your team will also conduct pharmaceutical assays as applicable to the dosage form (e.g. particle size, pH, viscosity content uniformity). Your final product will be submitted for the assessment. See the course Learn.UQ (Blackboard) site for more details and the marking criteria. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Submission occurs at the end of the 3rd laboratory session for each group.\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 28 days. Extensions are given in multiples of 24 hours.\nYou can request an extension on behalf of your group for a group assessment item, provided that at least 50% of your group members also agree to the request for an extension. Download and complete this form, and attach this form to your extension request:\nExtension of Group Assessment - Group Member Acknowledgement (PDF, 144.9 KB)\nLate submission\nA penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "A penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "special_indicators": [
+        "Team or group-based"
+      ]
+    },
+    {
+      "id": "assessment-detail-3",
+      "title": "Research Report",
+      "mode": "Online",
+      "category": "Written assessment",
+      "weight": "30%",
+      "due_date": "9/11/2026 3:00 pm",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
+      "task_description": "This is a written report/reflection on your research submitted via Turnitin. This is an individual assessment. You may use the data collected as part of your research in the laboratory sessions. See the course Learn.UQ (Blackboard) site for more details and the marking criteria. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Submission will be via the Turnitin link provided on Learn.UQ (Blackboard).\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 28 days. Extensions are given in multiples of 24 hours.\nLate submission\nA penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "A penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0."
+    }
+  ],
+  "learning_resources": {
+    "library_resources": "Library resources are available on the UQ Library website .",
+    "other_course_materials": "If we've listed something under further requirement, you'll need to provide your own. Required Item Description Further Requirement Laboratory coat For your health and safety, you will not be allowed to enter the laboratory without this item. own item needed Safety glasses For your health and safety, you will not be allowed to enter the laboratory without this item. own item needed",
+    "required": "Item Description Further Requirement Laboratory coat For your health and safety, you will not be allowed to enter the laboratory without this item. own item needed Safety glasses For your health and safety, you will not be allowed to enter the laboratory without this item. own item needed"
+  },
+  "learning_activities": [
+    {
+      "learning_period": "Multiple weeks From Week 1 To Week 4 (26 Jul - 22 Aug)",
+      "activity_type": "Workshop",
+      "topic": "Pharmaceutical research topics: workshops Attend a 2-hour workshop to discuss and practice questions: Week 1 - Pharmaceutical research and personalised medicine Week 2 - Delivery of Biologics & role of research in compounding Week 3 - Laboratory Research - 1-hour drop-in session Week 4 - Laboratory Research - 1-hour drop-in session (repeat) Learning outcomes: L01, L03",
+      "learning_outcomes": [
+        "L01",
+        "L03"
+      ]
+    },
+    {
+      "learning_period": "Multiple weeks From Week 1 To Week 2 (26 Jul - 08 Aug)",
+      "activity_type": "Not Timetabled",
+      "topic": "Pharmaceutical research topics: UQ Extend Online learning content for self-directed learning is provided in UQ Extend. Week 1 - Pharmaceutical research and personalised medicine Week 2 - Delivery of Biologics Learning outcomes: L01",
+      "learning_outcomes": [
+        "L01"
+      ]
+    },
+    {
+      "learning_period": "Multiple weeks From Week 3 To Week 12 (09 Aug - 24 Oct)",
+      "activity_type": "Practical",
+      "topic": "Practical Conduct your research in the laboratory during three 6 hour practicals with your team. See Blackboard for your team's schedule. Learning outcomes: L02, L03, L04",
+      "learning_outcomes": [
+        "L02",
+        "L03",
+        "L04"
+      ]
+    },
+    {
+      "learning_period": "Week 13 (25 Oct - 31 Oct)",
+      "activity_type": "Workshop",
+      "topic": "Final Q&A Week 13 - Closing workshop Learning outcomes: L01, L05",
+      "learning_outcomes": [
+        "L01",
+        "L05"
+      ]
+    }
+  ],
+  "policies_and_procedures": "University policies and procedures apply to all aspects of student life. As a UQ student, you must comply with University-wide and program-specific requirements, including the: Student Code of Conduct Policy Student Integrity and Misconduct Policy and Procedure Assessment Procedure Examinations Procedure Reasonable Adjustments for Students Policy and Procedure Recording of Teaching Policy and Procedure Learn more about UQ policies on my.UQ and the Policy and Procedure Library . Use of AI in Teaching: The University is exploring careful and responsible ways to use approved AI tools to support learning and teaching at UQ. The course Blackboard site will have further information about how AI tools might be used in this course. Please be aware that it is possible that student work may be used with approved AI tools. If you have questions about this, please consult the AI Student Hub and your Blackboard site and contact your Course Coordinator if you have any further questions. You'll also need to be aware of the following policies and procedures while completing this course: Occupational Health and Safety in the Laboratory Guideline Learning activities"
+}

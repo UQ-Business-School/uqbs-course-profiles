@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T11:30:37.942553+00:00",
-  "total_profiles": 1105,
+  "generated_at": "2026-12-19T11:06:12.666489+00:00",
+  "total_profiles": 1106,
   "semesters": {
     "7460": [
       {
@@ -19906,6 +19906,26 @@
         "assessment_count": 3,
         "lo_count": 7,
         "file": "profiles/7680/RBUS7999-80092-7680.json"
+      }
+    ],
+    "7720": [
+      {
+        "course_code": "ECON7012",
+        "class_code": "22362",
+        "semester_code": "7720",
+        "full_course_code": "ECON7012-22362-7720",
+        "course_title": "Business Economics",
+        "study_period": "Semester 1, 2027 (15/05/2027 - 14/06/2027)",
+        "study_level": "Postgraduate Coursework",
+        "location": "Brisbane City",
+        "attendance_mode": "Weekend",
+        "units": "2",
+        "coordinating_unit": "Economics School",
+        "url": "https://course-profiles.uq.edu.au/course-profiles/ECON7012-22362-7720",
+        "scraped_at": "2026-12-19T11:05:39.216378+00:00",
+        "assessment_count": 3,
+        "lo_count": 5,
+        "file": "profiles/7720/ECON7012-22362-7720.json"
       }
     ]
   }

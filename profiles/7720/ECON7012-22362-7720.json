@@ -1,0 +1,281 @@
+{
+  "url": "https://course-profiles.uq.edu.au/course-profiles/ECON7012-22362-7720",
+  "scraped_at": "2026-12-19T11:05:39.216378+00:00",
+  "course_code": "ECON7012",
+  "class_code": "22362",
+  "semester_code": "7720",
+  "full_course_code": "ECON7012-22362-7720",
+  "course_title": "Business Economics",
+  "study_period": "Semester 1, 2027 (15/05/2027 - 14/06/2027)",
+  "study_level": "Postgraduate Coursework",
+  "location": "Brisbane City",
+  "attendance_mode": "Weekend",
+  "units": "2",
+  "administrative_campus": "St Lucia",
+  "coordinating_unit": "Economics School",
+  "course_description": "This course endeavours to equip students with an extensive set of economic tools tailored for the world of business, fostering a comprehension of its mechanics and the impact of policies on operational outcomes. It will offer a comprehensive exploration of business economics, equipping students with the skills to understand the connection between micro-level decisions and macro-level forces.\n\nThis course covers a range of economic theories and concepts of direct relevance and application to the business environment. The course assumes little or no formal training in economics, notwithstanding the practical economic problems that businesses and consumers confront daily. It aims to provide a solid grounding in the way economists think, the core theories of contemporary economics and how this relates to the business environment and business strategy. Emphasis is placed upon the application of economic theory rather than the theory itself. This theme is developed not only in lectures, but also through student activities including reviewing current newspaper articles, in-class case discussions, and writing a reflective essay on their current work organization and experience.\n\nCourse Changes in Response to Previous Student Feedback\n\nDue to student feedback, adjustments have been made to the assessment weightings to better reflect the workload for each assessment.",
+  "requirements": {
+    "incompatible": [
+      "You can't enrol in this course if you've already completed the following:",
+      "ECON2010"
+    ],
+    "restrictions": [
+      "GCBA, GDipBA, MBA"
+    ]
+  },
+  "course_contacts": [
+    {
+      "role": "Course coordinator",
+      "name": "Associate Professor Carl Sherwood",
+      "email": "c.sherwood@uq.edu.au",
+      "phone": "+61 7 3365 6563",
+      "notes": "Consultation time to be advised once classes commence."
+    }
+  ],
+  "course_staff": [
+    {
+      "role": "Lecturer",
+      "name": "Associate Professor Carl Sherwood",
+      "email": "c.sherwood@uq.edu.au"
+    }
+  ],
+  "timetable": "The timetable for this course is available on the\nUQ Public Timetable\n.\nAdditional timetable information\nPlease note:\nTeaching staff do not have access to the timetabling system to help with class allocation. Therefore, should you need help with your timetable and/or allocation of classes, please ensure you email\nbusiness.mytimetable@uq.edu.au\nfrom your UQ student email account with the following details:\nFull Name\nStudent ID\nCourse Code",
+  "course_aims": "This course aims to enable you to develop the ability to link economic theory with everyday issues so as to encourage critical, independent thinking to promote alternative views and new solutions.",
+  "learning_outcomes": [
+    {
+      "number": "LO1.",
+      "description": "Interpret fundamental economic terminology."
+    },
+    {
+      "number": "LO2.",
+      "description": "Relate appropriate economic theory to decision making."
+    },
+    {
+      "number": "LO3.",
+      "description": "Apply economic theory to evaluate rather than describe economic behaviour."
+    },
+    {
+      "number": "LO4.",
+      "description": "Critically analyse choices by individuals or business using economic theory."
+    },
+    {
+      "number": "LO5.",
+      "description": "Communicate economic thinking in non-technical, plain language."
+    }
+  ],
+  "assessment_summary": [
+    {
+      "category": "Problem set",
+      "title": "CML Quizzes",
+      "weight": "10%",
+      "due_date": "CML1 First Attempt: Opens 9AM 15/05/27 and closes 4PM on 19/05/27; CML1 Second Attempt: Opens 9AM 20/05/27 and closes 4PM 21/05/27; -------------------------------------------------------------------------; CML2 First Attempt: Opens 9AM 22/05/27 and closes 4PM on 26/05/27; CML2 Second Attempt: Opens 9AM 27/05/27 and closes 4PM 28/05/27; -------------------------------------------------------------------------; CML3 First Attempt: Opens 9AM 29/05/27 and closes 4PM on 2/06/27; CML3 Second Attempt: Opens 9AM 3/06/27 and closes 4PM 4/06/27; -------------------------------------------------------------------------"
+    },
+    {
+      "category": "Written assessment, Presentation, Progressive assessment",
+      "title": "Newspaper Article Review",
+      "weight": "60%",
+      "due_date": "Oral Q&A Session 1: 22/05/2027 4:00 pm; Oral Q&A Session 2: 23/05/2027 1:00 pm; Oral Q&A Session 3: 23/05/2027 4:00 pm; Written Submission (1,000 words): 26/05/2027 4:00 pm; Oral Q&A Reflective Interview on Written Submission: 30/05/2027 1:00 pm"
+    },
+    {
+      "category": "Written assessment",
+      "title": "Board Paper",
+      "weight": "30%",
+      "due_date": "11/06/2027 4:00 pm"
+    }
+  ],
+  "assessment_details": [
+    {
+      "id": "assessment-detail-0",
+      "title": "CML Quizzes",
+      "mode": "Online",
+      "category": "Problem set",
+      "weight": "10%",
+      "due_date": "CML1 First Attempt: Opens 9AM 15/05/27 and closes 4PM on 19/05/27 CML1 Second Attempt: Opens 9AM 20/05/27 and closes 4PM 21/05/27 ------------------------------------------------------------------------- CML2 First Attempt: Opens 9AM 22/05/27 and closes 4PM on 26/05/27 CML2 Second Attempt: Opens 9AM 27/05/27 and closes 4PM 28/05/27 ------------------------------------------------------------------------- CML3 First Attempt: Opens 9AM 29/05/27 and closes 4PM on 2/06/27 CML3 Second Attempt: Opens 9AM 3/06/27 and closes 4PM 4/06/27 -------------------------------------------------------------------------",
+      "learning_outcomes_assessed": "L01, L02, L03",
+      "task_description": "CML Quizzes ( C omputer M anaged L earning Quizzes) Students complete 3 quizzes to assess understanding of the lecture content: CML Quiz 1 – Lectures 1 to 4 (15 questions) 3% CML Quiz 2 – Lectures 1 to 7 (15 questions) 3% CML Quiz 3 – Lectures 8 to 10 (20 questions) 4% A student that misses the first attempt for any CML quiz will be able to complete an optional second attempt. The optional second attempt becomes available to all students only after the first attempt closes. Non-submission of a CML quiz will incur a mark of zero for that quiz. For step-by-step instructions on accessing, completing and submitting CML quizzes, please refer to the CML Information Sheet on the course Blackboard site located under Assessment > Assessment 1: Computer Managed Learning (CML) Quizzes > Assessment 1: Overview and CML Information Sheet > ECON7012 CML Information Sheet. No marks are awarded for incorrect numerical answers, or answers that do not follow all the instructions in the CML Information Sheet. Marks for questions are as indicated in the quiz. Note that an optional second attempt is given for each CML quiz. If only one attempt is submitted and a score received for a CML quiz (either the first attempt or just the second attempt), that quiz score will become the student's CML quiz mark. If both the first and second attempts are submitted for a CML quiz , the student's best score from their two attempts will become their CML quiz mark. Read full task description Hide full task description",
+      "assessment_security": "Open assessment: In this assessment you can use resources such as your notes, course materials, and other tools, including AI, while completing the task. The focus is not on memorising information, but on understanding, applying judgement, and demonstrating your own thinking.",
+      "submission_guidelines": "Enter answers into Blackboard prior to due date and time.\nDeferral or extension\nYou cannot defer or apply for an extension for this assessment.\nExtensions or deferrals are not available for this assessment due to the intensive nature of the course.\nLate submission\nLate submissions after the deadline for each CML quiz will not be possible . Access to each CML quiz on Blackboard is blocked once the due date and time has expired. A missed CML quiz will result in a mark of zero.",
+      "deferral_or_extension": "You cannot defer or apply for an extension for this assessment.",
+      "late_submission": "Late submissions after the deadline for each CML quiz will not be possible . Access to each CML quiz on Blackboard is blocked once the due date and time has expired. A missed CML quiz will result in a mark of zero."
+    },
+    {
+      "id": "assessment-detail-1",
+      "title": "Newspaper Article Review",
+      "mode": "Online",
+      "category": "Written assessment, Presentation, Progressive assessment",
+      "weight": "60%",
+      "due_date": "Oral Q&A Session 1: 22/05/2027 4:00 pm Oral Q&A Session 2: 23/05/2027 1:00 pm Oral Q&A Session 3: 23/05/2027 4:00 pm Written Submission (1,000 words): 26/05/2027 4:00 pm Oral Q&A Reflective Interview on Written Submission: 30/05/2027 1:00 pm",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
+      "task_description": "Students are required to select one newspaper article from an Australian or international newspaper, or an online news website, that examines economic concepts covered in Lecture 1 to Lecture 7 (inclusive). The article must be: written in English; sourced from a print or online newspaper, or an online news website; and published between 1 January and 30 April 2027 (inclusive). The assessment comprises three components that support and demonstrate student learning, namely: Component (weighting) Part A: Progressive Oral Q&A Sessions and Learning Diary (15%) Part B: Written Submission (1,000 words) ( 30%) Part C: Oral Q&A Reflective Interview on Written Submission ( 15%) Detailed marking criteria for each component are available on the course Blackboard site under Assessment > Assessment 2: Newspaper Article Review . Part A: Progressive Oral Q&A Sessions and Learning Diary Students will participate in three in-class oral Q&A sessions and maintain handwritten learning diary notes during the three in-class sessions. These sessions are designed to provide formative feedback and support the development of the written submission. Each oral Q&A session (weighting 5%) addresses a specific criterion from the Newspaper Article Review Marking Criteria (Written Submission) document found on the course Blackboard site: Oral Q&A Session 1: Criterion 1 (5%) Oral Q&A Session 2: Criterion 2 (5%) Oral Q&A Session 3: Criterion 3 (5%) Students are expected to attend each in-class Q&A session prepared to discuss their selected newspaper article and record key feedback and reflections in their learning diary. Part B: Written Submission (1,000 words) Students are required to submit a 1,000-word written analysis of their selected newspaper article. The submission should apply relevant economic concepts and demonstrate how feedback from the oral Q&A sessions has informed the student's analysis. Part C: Oral Q&A Reflective Interview on Written Submission Following submission of their written analysis, students will participate in an individual in-class oral Q&A reflective interview about their written submission. Students will respond to questions from the teaching team about their written submission to demonstrate their understanding of the economic concepts, analysis, and conclusions. Approximately 10 minutes will be allocated per student for their oral Q&A reflective interview. AI Statement For Part B (Written Submission), students are allowed to appropriately use AI to refine their Written Submission, but the Written Submission must reflect the discussions and a student's learning during Part A (i.e., the three in-class oral Q&A Sessions and handwritten learning diary notes). AI however is not allowed to be used during Part A (i.e., the three in-class oral Q&A Sessions and handwritten learning diary notes) and Part C (Oral Q&A Reflective Interview). Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "All Oral Q&A sessions will only be conducted during the scheduled in-class times. Students must attend either in person or via Zoom. Any student that misses an oral Q&A session will not be able to have it rescheduled (without prior application and written approval).\nThe written submission (1,000 words) must be submitted electronically (via Blackboard using the Turnitin submission folder) by the due date and time.\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 5 days. Extensions are given in multiples of 24 hours.\nExtensions or deferrals are not available for any oral Q&A in-class sessions (without prior application and written approval).\nAn extension may be available for the written submission (1,000 words). Extensions are limited to 5 calendar days to ensure timely feedback to other students.\nLate submission\nA penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.\n10% late penalty applies only to the written submission (1,000 words).\nNot attending a scheduled in-class oral Q&A sessions will result in a mark of zero being awarded for that Q&A session.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "A penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0."
+    },
+    {
+      "id": "assessment-detail-2",
+      "title": "Board Paper",
+      "mode": "Online",
+      "category": "Written assessment",
+      "weight": "30%",
+      "due_date": "11/06/2027 4:00 pm",
+      "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
+      "task_description": "The focus of the course is to better understand economic concepts and apply them in business situations. This in part will require interventions at times by managers and choices to be made to coordinate information and knowledge to avoid wasted opportunities. The course also highlights the importance of understanding the roles consumption, investment, and government actions play in making business decisions, coordinating activities, and assessing strategic directions. Economic theories and concepts used in the course examine how and why businesses and markets work the way they do. With this knowledge, students are given the tools to assist them in making informed, strategic, business decisions. Using the perspectives outlined above, the assessment task requires students to write an individual economic analysis paper that can be presented to the Board of a particular business where they work (have worked, or plan to work). It should draw on economic concepts presented in the course to critically analyse options for addressing the key strategic issue currently being faced by the business. Students must write no more than 1,800 words to address each section of the Board Paper Marking Criteria, with full details of the marking criteria available on the course Blackboard site under Assessment. Read full task description Hide full task description",
+      "assessment_security": "Open assessment: In this assessment you can use resources such as your notes, course materials, and other tools, including AI, while completing the task. The focus is not on memorising information, but on understanding, applying judgement, and demonstrating your own thinking.",
+      "submission_guidelines": "The assignment must be submitted electronically using Blackboard and the submission folder for Turnitin.\nPlease note that words exceeding the 1,800 total word limit will not be marked.\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 5 days. Extensions are given in multiples of 24 hours.\nExtensions are limited to 5 calendar days to ensure timely feedback to other students.\nLate submission\nA penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "A penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0."
+    }
+  ],
+  "learning_resources": {
+    "library_resources": "Find the required and recommended resources for this course on the UQ Library website."
+  },
+  "learning_activities": [
+    {
+      "learning_period": "Week 1",
+      "activity_type": "Lecture",
+      "topic": "Day 1 Lectures - Saturday 15/05/2027 Lecture 1: Introduction and Key Economic Concepts Establishes the important themes of the course. Outlines learning approaches, the structure of the lectures and tutorials and the assessment items. Introduces important questions of economics - what economics studies, why and how economists approach these topics. Key principles include acknowledgement of scarcity the assumption of rationality, opportunity cost, economic surplus, specialisation, cost benefit principle, and marginal analysis. Lecture 2: Demand and Supply - Part 1 An introduction to markets. Understanding supply and demand, using supply and demand models in business decision making, predicting likely market responses to different choices and strategies ensuring efficient uses of resources. Learning outcomes: L01, L02, L03, L04, L05",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Week 1",
+      "activity_type": "Tutorial",
+      "topic": "Day 1 Tutorials - Saturday 15/05/2027 Tutorial 1: Introduction and Key Economic Concepts Tutorial 2: Demand and Supply - Part 1 Learning outcomes: L01, L02, L03, L04, L05",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Week 1",
+      "activity_type": "Lecture",
+      "topic": "Day 2 Lectures - Sunday 16/05/2027 Lecture 3: Elasticity of Demand and Supply - Part 2 The concept of elasticity of demand and supply. Examine the application and implications of elasticity theory for business managers and pricing strategies. Lecture 4: Economic Efficiency and Market Failure Defining key terms such as producer and consumer surplus, maximising the surplus, and dead weight loss. Assessing the impacts on “free markets” where governments intervene. Examine price ceilings, price floors, black-markets, impacts of subsidies, quotas, and import tariffs, and the implications for businesses. Learning outcomes: L01, L02, L03, L04, L05",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Week 1",
+      "activity_type": "Tutorial",
+      "topic": "Day 2 Tutorials - Sunday 16/05/2027 Tutorial 3: Elasticity of Demand and Supply - Part 2 Tutorial 4: Economic Efficiency and Market Failure Learning outcomes: L01, L02, L03, L04, L05",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Week 2",
+      "activity_type": "Lecture",
+      "topic": "Day 3 Lectures - Saturday 22/05/2027 Lecture 5: Profit Maximising using Microeconomic Theory Assess short run and long run productions costs of a firm, Total Cost, Average Cost, Marginal Cost. Introduce the theory of Perfect Competition as a basis for analysing more realistic market structures. Examine a perfectly competitive firm's profit maximising output, loss minimising and shutdown situations. Lecture 6: Monopolies, Cartels and the ACCC How monopolies emerge, how a monopoly maximises profit, real world applications of the theory, the implications to society from both economic and business perspectives, the role of the ACCC and the economic theory behind their decisions, cartel behaviour and some recent examples. Learning outcomes: L01, L02, L03, L04, L05",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Week 2",
+      "activity_type": "Tutorial",
+      "topic": "Day 3 Tutorials - Saturday 22/05/2027 Tutorial 5: Profit Maximising using Microeconomic Theory Tutorial 6: Monopolies, Cartels and the ACCC; Oral Q&A Session 1 (for Newspaper Article Review Assignment) Learning outcomes: L01, L02, L03, L04, L05",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Week 2",
+      "activity_type": "Lecture",
+      "topic": "Day 4 Lectures - Sunday 23/05/2027 Guest Lecturer Lecture 7: Monopolistic Competition Monopolistic firms, their business strategies and characteristics, profit maximising criteria, comparisons to other market structures and implications for strategic decision making. Lecture 8: Introduction to Macroeconomics Key concepts - defining and measuring GDP, economic growth, unemployment, inflation and CPI, along with other metrics and how they all impact businesses and their decision making. Learning outcomes: L01, L02, L03, L04, L05",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Week 2",
+      "activity_type": "Tutorial",
+      "topic": "Day 4 Tutorials - Sunday 23/05/2027 Tutorial 7: Monopolistic Competition; Oral Q&A Session 2 (for Newspaper Article Review Assignment) Tutorial 8: Introduction to Macroeconomics; Oral Q&A Session 3 (for Newspaper Article Review Assignment) Learning outcomes: L01, L02, L03, L04, L05",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Week 3",
+      "activity_type": "Lecture",
+      "topic": "Day 5 Lectures - Saturday 29/05/2027 Lecture 9: Aggregate Demand and Aggregate Supply (AD-AS) Establish linkages between various economic variables using the AD-AS Model. Review reasons for shifts in aggregate demand and supply, and using the AD-AS model consider implications of various macroeconomic events. Show how the model is applied to predict real world possible outcomes from specific policy actions. Lecture 10: Monetary and Fiscal Policy Define Monetary Policy and the role of the RBA regarding interest rates. Review fiscal policy, government deficit and surplus, levels of debt, crowding out private investment. Understand the various policy measures governments take to stabilise economies during periods of boom and bust. Applying theoretical models to help analyse fiscal policy decisions. Adopt the models to provide a framework to appreciate the ongoing political debates about an economy. Examine how to apply the models to make more informed strategic business decisions. Learning outcomes: L01, L02, L03, L04, L05",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Week 3",
+      "activity_type": "Tutorial",
+      "topic": "Day 5 Tutorials - Saturday 29/05/2027 Tutorial 9: Aggregate Demand and Aggregate Supply (AD-AS) Tutorial 10: Monetary and Fiscal Policy Learning outcomes: L01, L02, L03, L04, L05",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Week 3",
+      "activity_type": "Lecture",
+      "topic": "Day 6 Lectures - Sunday 30/05/2027 Lecture 11: Overview course concepts Review of course concepts. A discussion on the applicability of course theories for business managers. Focus to be on how theories can be applied to students' work situations, personal behaviour, and ideas relating their Board Paper assignment. Student individual preparation for Oral Q&A Reflective Interview. Learning outcomes: L01, L02, L03, L04, L05",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Week 3",
+      "activity_type": "Tutorial",
+      "topic": "Day 6 Tutorials - Sunday 30/05/2027 Tutorial 11: Oral Q&A Reflective Interviews. Tutorial 12: Industry panel to provide insights and feedback to students on writing their Board Paper assignment. Learning outcomes: L01, L02, L03, L04, L05",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
+      ]
+    }
+  ],
+  "policies_and_procedures": "University policies and procedures apply to all aspects of student life. As a UQ student, you must comply with University-wide and program-specific requirements, including the: Student Code of Conduct Policy Student Integrity and Misconduct Policy and Procedure Assessment Procedure Examinations Procedure Reasonable Adjustments for Students Policy and Procedure Recording of Teaching Policy and Procedure Learn more about UQ policies on my.UQ and the Policy and Procedure Library . Use of AI in Teaching: The University is exploring careful and responsible ways to use approved AI tools to support learning and teaching at UQ. The course Blackboard site will have further information about how AI tools might be used in this course. Please be aware that it is possible that student work may be used with approved AI tools. If you have questions about this, please consult the AI Student Hub and your Blackboard site and contact your Course Coordinator if you have any further questions. Learning activities"
+}

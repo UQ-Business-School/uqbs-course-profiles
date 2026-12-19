@@ -1,0 +1,239 @@
+{
+  "url": "https://course-profiles.uq.edu.au/course-profiles/MIDW3102-20984-7720",
+  "scraped_at": "2026-12-19T11:05:53.276156+00:00",
+  "course_code": "MIDW3102",
+  "class_code": "20984",
+  "semester_code": "7720",
+  "full_course_code": "MIDW3102-20984-7720",
+  "course_title": "Clinical Midwifery Practice 5",
+  "study_period": "Semester 1, 2027 (21/12/2026 - 19/06/2027)",
+  "study_level": "Undergraduate",
+  "location": "St Lucia",
+  "attendance_mode": "In Person",
+  "units": "4",
+  "administrative_campus": "St Lucia",
+  "coordinating_unit": "Nursing, Midwifery & Social Wk",
+  "course_description": "This course will consolidate students' midwifery practice within the Continuity of Care Experiences (CoCE). Clinical practice hours are allocated to the recruitment and continuation of the 10 CoCE required for AHPRA registration as a midwife. It is the student's responsibility to ensure that all clinical midwifery practice experiences including the achieved number of births in which they acted as the primary accoucheur and the required number of CoCE are documented in the student's ePAD. It is a requirement of the course that at least two (2) CoCE are recruited this semester.\n\nMIDW3102 is the fifth course in the Clinical Practice stream. The educational focus is on developing in depth midwifery knowledge and practice within the clinical setting and with Continuity of Care Experiences (CoCE). Clinical experiences will occur throughout the semester, commencing in Week 1 of the semester, or early commencement before the university year. In this period, students are allocated 160 hours of clinical practice. This includes allocated shifts in the antenatal clinic, to enable and support students to recruit women for their required CoCE, as well as continuing to meet the requirements of birth and postnatal experiences. Students will attend care during the 24 hour time period across seven (7) days of the week, as determined by the requirements and needs of each woman in the CoCE, as well as rostered clinical shifts. Students must be aware that when they are attending care encounters with their CoCE or clinical shifts,ﾠthat they are there as representatives of the School of Nursing, Midwifery & Social Work of the University of Queensland. Therefore, professional presentation, deportment and behaviour is essential.\n\nIt is a requirement of the clinical course MIDW3102 that students recruit at least two (2) CoCE, with the view of being in the position of recruiting most of the ten (10) required. It is the responsibility of the Course Coordinator and Practice Educator assigned to the student to provide support and regular ongoing evaluation of each student's clinical midwifery experience through the Mid-Point and Final Assessments aligned with this clinical course.ﾠ\n\nThe Australian Nursing and Midwifery Accreditation Council (ANMAC) requires documentation of each student’s achievement of all required midwifery practice experiences for graduation as a Midwife. Your ePAD is the documentation platform and needs to be completed each shift, in a live environment with the midwife , to sign off experiences as they occur during each shift or experience.\n\nThroughout the semester students are required to submit evidence of progress when on placement according to the assessment requirements. Students who have not achieved/maintained performance commensurate with experience at any point in time throughout the semester will be notified and a formal placement learning plan will be implemented by the Course Coordinatorﾠ(in consultation with the Practice Education Manager - Midwifery). If fitness to practice concerns are raised, students may be withdrawn from the placement at the discretion of the Program Lead, and in consultation with the Head of School.",
+  "requirements": {
+    "prerequisites": [
+      "You'll need to complete the following courses before enrolling in this one:",
+      "MIDW2106"
+    ],
+    "incompatible": [
+      "You can't enrol in this course if you've already completed the following:",
+      "MIDW3001"
+    ],
+    "restrictions": [
+      "BMid"
+    ]
+  },
+  "course_contacts": [
+    {
+      "role": "Course coordinator",
+      "name": "Ms Emma Shipton",
+      "email": "e.shipton@uq.edu.au"
+    }
+  ],
+  "course_staff": [
+    {
+      "role": "Lecturer",
+      "name": "Ms Emma Shipton",
+      "email": "e.shipton@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Ms Maggie Ciranni",
+      "email": "m.ciranni@uq.edu.au"
+    },
+    {
+      "role": "Program lead",
+      "name": "Ms Peta Winters-Chang",
+      "email": "p.winterschang@uq.edu.au"
+    }
+  ],
+  "timetable": "The timetable for this course is available on the\nUQ Public Timetable\n.\nAdditional timetable information\nThis course profile uses has a calendar variation, which means that Week 1 is the first week of placement: week beginning 21st December 2026. Make sure to refer to your timetable for the actual dates of your classes, as UQ weeks are not the same as the weeks used in this profile.\nAdditional timetable information relating to the on-campus or online workshop sessions can be obtained from your Course Coordinator or the companion\nBlackboard website\n.",
+  "course_aims": "This course is the fifth clinical practice course and provides students with professional experience following their Continuity of Care Experiences and consolidating skills in the clinical practice environment. This will enable students to develop their overall practice skills emphasising woman centred care. Students will practice in accordance with the Nursing and Midwifery Board of Australia (NMBA) Midwife Standards for Practice (2018).",
+  "learning_outcomes": [
+    {
+      "number": "LO1.",
+      "description": "Critique the evidence of the impact of continuity of care on outcomes for mothers and babies."
+    },
+    {
+      "number": "LO2.",
+      "description": "Prioritise effective relationships when working in partnership with women and families during continuity of care experiences that involves collaborative midwifery practice, utilising effective communication and digital technologies."
+    },
+    {
+      "number": "LO3.",
+      "description": "Evaluate the legal and professional responsibilities of the midwifery student as part of the multidisciplinary team when caring for women and families in the continuity of care experiences."
+    },
+    {
+      "number": "LO4.",
+      "description": "Prioritise the practice skills required to provide safe woman centred care including monitoring, assessment, and effective communication in the context of all midwifery practice experiences."
+    },
+    {
+      "number": "LO5.",
+      "description": "Reflect on the midwifery student’s role in all midwifery practice experiences and the positive impact this can have on health and well-being of mothers and babies."
+    },
+    {
+      "number": "LO6.",
+      "description": "Apply interprofessional collaboration skills of processing team differences and disagreements (including trauma informed self-care) and collaborative leadership to support trauma informed, relationship-focused-care/services."
+    }
+  ],
+  "assessment_summary": [
+    {
+      "category": "Quiz, Written assessment, Work integrated learning assessment",
+      "title": "Clinical Placement Preparation and Development",
+      "weight": "NGP",
+      "due_date": "To be completed halfway (approx. 80 hours) through your clinical placement."
+    },
+    {
+      "category": "Written assessment, Work integrated learning assessment",
+      "title": "Clinical Placement Completion",
+      "weight": "NGP",
+      "due_date": "The due date for these assessments is the completion of clinical placement (160 hours).",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Written assessment, Project",
+      "title": "IPCP Curriculum Assessment",
+      "weight": "Pass/Fail (Must Pass)",
+      "due_date": "Two weeks after your last allocated tutorial session (this will range from Thursday 13 May – Friday 4 June 2027). Refer to due dates and times for each tutorial group on the HMBS1240 Learn.UQ site.",
+      "conditions": [
+        "Hurdle",
+        "Team or group-based"
+      ]
+    }
+  ],
+  "assessment_details": [
+    {
+      "id": "assessment-detail-0",
+      "title": "Clinical Placement Preparation and Development",
+      "mode": "In-person",
+      "category": "Quiz, Written assessment, Work integrated learning assessment",
+      "weight": "NGP",
+      "due_date": "To be completed halfway (approx. 80 hours) through your clinical placement.",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
+      "task_description": "This assessment task comprises of three (3) parts which will examine and extend your preparedness and development of clinical placement. Part 1. Medication Safety This assessment comprises of two (2) assessment tasks and requires the student to undertake online assessments on medication rights and drug calculations. To pass this assessment students must achieve 100% in both assessment tasks and is to be completed by Wednesday of week one (1) of commencement of clinical practice. Part 2. Demonstration of knowledge and reflective practice through Observed Clinical Practice and Feedback submissions Choose and complete two (2) skills by mid-point assessment and complete the required reflections. Part 3. Demonstrated capability in clinical practice commensurate with the Course Learning Outcomes evidenced by completion and submission of the Australian Midwifery Standards Assessment Tool (AMSAT). Submission of your signed Mid-Point AMSAT to be completed via your ePAD. Please access the task description in the BlackBoard site for more detailed information about these assessment tasks. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Students are required to upload and submit their completed medication safety certificates to the link under Assessment in the MIDW3102 BlackBoard site.\nStudents are to submit their Mid-Point AMSAT form via their ePAD, and MPEs and CoCe will be submitted at the time of completion, in a live environment , via their ePAD with the midwife verification.\nDeferral or extension\nYou cannot defer or apply for an extension for this assessment.\nPlease contact your Course Coordinator.",
+      "deferral_or_extension": "You cannot defer or apply for an extension for this assessment."
+    },
+    {
+      "id": "assessment-detail-1",
+      "title": "Clinical Placement Completion",
+      "mode": "In-person",
+      "category": "Written assessment, Work integrated learning assessment",
+      "weight": "NGP",
+      "due_date": "The due date for these assessments is the completion of clinical placement (160 hours).",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L01, L02, L03, L04, L05",
+      "task_description": "This assessment requires you to demonstrate successful completion of clinical placement. Final year midwifery students' practice should align with the Midwife Standards for Practice (NMBA, 2018), learning outcomes and identified goals for the semester. There are three (3) parts to this assessment: Part 1. Demonstration of performance, knowledge and reflective practice through Observed Clinical Practice and Feedback submissions. Choose and complete three (3) skills by final-point assessment and complete the required reflections. Part 2. Completion and upload of Midwifery Practice Experiences. Students are required to complete and have verified/signed off the following midwifery practice experiences, which are dependent on your clinical placement: 40 midwifery practice experiences Students are required to recruit and commence the following amount of COCEs which includes upload of consent forms in Myprogress ePAD: At least two (2) women Part 3. Demonstrated capability in clinical practice commensurate with the MIDW3102 Course Learning Objectives evidenced by completion and submission of the Australian Midwifery Standards Assessment Tool (AMSAT). Submission of your signed Final-Point AMSAT with skills to be completed via your ePAD. Please access the task description in the BlackBoard site for more detailed information about these assessments. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Students are to submit their Final AMSAT form via their ePAD, and MPEs and CoCe will be submitted at the time of completion, in a live environment , via their ePAD with the midwife verification.\nDeferral or extension\nYou cannot defer or apply for an extension for this assessment.\nPlease contact your Course Coordinator.",
+      "deferral_or_extension": "You cannot defer or apply for an extension for this assessment.",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-2",
+      "title": "IPCP Curriculum Assessment",
+      "mode": "In-person",
+      "category": "Written assessment, Project",
+      "weight": "Pass/Fail (Must Pass)",
+      "due_date": "Two weeks after your last allocated tutorial session (this will range from Thursday 13 May – Friday 4 June 2027). Refer to due dates and times for each tutorial group on the HMBS1240 Learn.UQ site.",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L06",
+      "task_description": "Please refer to the assessment information on Learn.UQ for the assessment due date for your team. This is a team assessment. Teams will be assigned prior to, or during your first tutorial. There are three (3) parts to this assessment: Part One requires you to complete a worksheet and will draw on content from Module 4-6 of the IPCP curriculum focusing on processing team differences and disagreements, collaborative leadership, underpinned by trauma-informed approaches and in the context of relationship focused care/services. There is no word limit for the worksheet. Part Two involves creating a 3-minute video which draws upon the content from Modules 4,5 and 6 of the IPCP curriculum focusing on processing team differences and disagreements, collaborative leadership, underpinned by trauma-informed approaches and in the context of relationship focused care and services. Length: Video 3 minutes. Part Three involves a check-in with a facilitator (tutor), to assess and reflect on processes of collaboration Length: approx. 10 minutes. You will have the opportunity to begin work on each part of the assessment with your team during tutorials and will be expected to spend additional time with your team to complete each task. Teams will need to submit Part One and Part Two of the assessment via the HMBS1240 IPCP Learn.UQ course site. Additional information regarding submission will be provided on the HMBS1240 IPCP Learn.UQ course site. Part Three must be completed within the tutorial and does not require any submissions. Please refer to the assessment information on Learn.UQ for further details and requirements for the assessment. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Online submission via Learn.UQ.\nThe IPCP module is a Pass/Fail assessment task. Students who pass the module will receive a course grade based on the remaining assessment in the course.\n· For students who engage with the modules, participate in the group work and submit a genuine attempt at the assessment but do not achieve a pass grade for their submitted work, there will be a second opportunity to pass the modules by completing a reflective essay. If this is task is successfully completed, a grade will be awarded based on the remaining assessment in the course.\n· Students who do not engage with the modules, fail to participate in the group work, or do not submit a genuine attempt at the assessment, will be given an opportunity to complete a 5,000-word assignment on teamwork. Successful completion of this assignment to a satisfactory level will enable the student to be eligible to achieve a Pass grade for the course (if the remaining assessment in the course would result in a Pass).\n· Students who fail the modules AND do not complete the subsequent task (either the reflective essay or the teamwork assignment) will be awarded a Fail grade for the course (if the remaining assessment in the course would result in a Pass, a Fail grade will be awarded).\nDeferral or extension\nYou cannot defer or apply for an extension for this assessment.\nSee alternative task in late submission notes.",
+      "deferral_or_extension": "You cannot defer or apply for an extension for this assessment.",
+      "special_indicators": [
+        "Hurdle",
+        "Team or group-based"
+      ]
+    }
+  ],
+  "learning_resources": {
+    "library_resources": "Find the required and recommended resources for this course on the UQ Library website."
+  },
+  "learning_activities": [
+    {
+      "learning_period": "Multiple weeks From Week 1 To Week 23 (21 Dec - 30 May)",
+      "activity_type": "Practical",
+      "topic": "Clinical Practice Clinical practice attendance at your allocated clinical practice hospital. Completion of 160 hours of clinical practice is compulsory. Students will be allocated placement dates according to the allocation provided by the Practice Education Manager (Midwifery) that is specific to hospital sites. Learning outcomes: L01, L02, L03, L04, L05",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Week 1 (21 Dec - 27 Dec)",
+      "activity_type": "Lecture",
+      "topic": "Introduction to Course - early starters This lecture will provide students with the information to commence and complete their semester practice requirements as they work towards developing their midwifery practice and completing their midwifery practice experiences. This session is for students starting their clinical placement before Week 1 of the semester. Please see timetable for date and time of this online lecture. Learning outcomes: L03, L05",
+      "learning_outcomes": [
+        "L03",
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Multiple weeks From Week 4 To Week 17 (11 Jan - 18 Apr)",
+      "activity_type": "Tutorial",
+      "topic": "Midwifery Practice Consultation These sessions will provide additional support and activities for students to share their clinical practice experiences, work through practice issues, to apply to their midwifery practice for future practice development. See timetable for weeks, dates, and times. Learning outcomes: L03, L05",
+      "learning_outcomes": [
+        "L03",
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Week 4 (11 Jan - 17 Jan)",
+      "activity_type": "Lecture",
+      "topic": "Repeated Introduction to Course This pre-recorded lecture will provide students with the information to commence and complete their semester practice requirements as they work towards developing their midwifery practice and completing their midwifery practice experiences. Learning outcomes: L03, L05",
+      "learning_outcomes": [
+        "L03",
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Multiple weeks From Week 9 To Week 10 (15 Feb - 28 Feb)",
+      "activity_type": "Workshop",
+      "topic": "Perineal suturing workshop Students will learn and practice the skill of perineal suturing using innovative technologies. Students will be allocated to one workshop. See BlackBoard for further information and schedule. Learning outcomes: L04, L05",
+      "learning_outcomes": [
+        "L04",
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Multiple weeks From Week 10 To Week 23 (22 Feb - 30 May)",
+      "activity_type": "Tutorial",
+      "topic": "Interprofessional Collaborative Practice Modules (Thursday/Friday) You will work in small teams in tutorial groups with your peers from Dentistry, Exercise Physiology, Midwifery, Nursing, Occupational Therapy, Pharmacy, Physiotherapy, Social Work and Speech Pathology. There are three modules that consist of online preparation and face-to-face in class learning activities. You will be allocated to a small team of students from different disciplinary backgrounds to engage in a range of learning activities to develop your knowledge and skills to help prepare you for working in interprofessional collaborative teams when caring for person(s) receiving care/services and their care team. In Module Four, you will develop knowledge and skills in collaborative leadership in healthcare teams. In Modules Five and Six you will develop your skills for processing team differences and disagreements, incorporate trauma-informed self-care practices, and support trauma-informed, relationship-focused care and services. Learning outcomes: L06",
+      "learning_outcomes": [
+        "L06"
+      ]
+    },
+    {
+      "learning_period": "Week 18 (19 Apr - 25 Apr)",
+      "activity_type": "Workshop",
+      "topic": "Employability Workshop This session will be provided by the Career Development Team with information in preparation for graduate applications, including writing resumes, cover letters, and responding to selection criteria. See BlackBoard for further information, date and time. Learning outcomes: L03, L05",
+      "learning_outcomes": [
+        "L03",
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Week 22 (17 May - 23 May)",
+      "activity_type": "Symposium",
+      "topic": "Graduate Programs and Employability Opportunities This symposium invites representatives from Hospital Health Services (HHS) and key organisations to provide students with information relating to graduate opportunities and registration. See BlackBoard for further information, date and time. Learning outcomes: L02",
+      "learning_outcomes": [
+        "L02"
+      ]
+    }
+  ],
+  "policies_and_procedures": "University policies and procedures apply to all aspects of student life. As a UQ student, you must comply with University-wide and program-specific requirements, including the: Student Code of Conduct Policy Student Integrity and Misconduct Policy and Procedure Assessment Procedure Examinations Procedure Reasonable Adjustments for Students Policy and Procedure Recording of Teaching Policy and Procedure Learn more about UQ policies on my.UQ and the Policy and Procedure Library . Use of AI in Teaching: The University is exploring careful and responsible ways to use approved AI tools to support learning and teaching at UQ. The course Blackboard site will have further information about how AI tools might be used in this course. Please be aware that it is possible that student work may be used with approved AI tools. If you have questions about this, please consult the AI Student Hub and your Blackboard site and contact your Course Coordinator if you have any further questions. You'll also need to be aware of the following policies and procedures while completing this course: Vaccinations and Immunisation Procedure Work Integrated Learning and Work Experience Policy Supporting Students' Fitness to Study Policy Learning activities"
+}
