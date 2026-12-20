@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2021-20803-7620",
-  "scraped_at": "2026-12-13T11:09:48.249689+00:00",
+  "scraped_at": "2026-12-20T11:09:13.143174+00:00",
   "course_code": "ECON2021",
   "class_code": "20803",
   "semester_code": "7620",
@@ -126,7 +126,7 @@
       ]
     },
     {
-      "category": "Creative Production/ Exhibition, Performance, Practical/ Demonstration, Presentation, Project",
+      "category": "Creative Production/ Exhibition, Performance, Work integrated learning assessment, Presentation, Project",
       "title": "Team Presentation (Hurdle!)",
       "weight": "50%",
       "due_date": "Allocated time slot in Examination Period. We will offer a lot of times for you to chose from. Typically 5 teams will present in a two hour block. More details TBA in class + blackboard.",
@@ -228,7 +228,7 @@
       "id": "assessment-detail-5",
       "title": "Team Presentation (Hurdle!)",
       "mode": "Activity/ Performance, Oral",
-      "category": "Creative Production/ Exhibition, Performance, Practical/ Demonstration, Presentation, Project",
+      "category": "Creative Production/ Exhibition, Performance, Work integrated learning assessment, Presentation, Project",
       "weight": "50%",
       "due_date": "Allocated time slot in Examination Period. We will offer a lot of times for you to chose from. Typically 5 teams will present in a two hour block. More details TBA in class + blackboard.",
       "other_conditions": "Student specific, Peer assessed, Secure. See the conditions definitions",

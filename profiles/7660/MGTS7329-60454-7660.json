@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7329-60454-7660",
-  "scraped_at": "2026-12-13T11:21:11.847283+00:00",
+  "scraped_at": "2026-12-20T11:20:36.064521+00:00",
   "course_code": "MGTS7329",
   "class_code": "60454",
   "semester_code": "7660",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Practical/ Demonstration, Project",
+      "category": "Essay/ Critique, Work integrated learning assessment, Project",
       "title": "Cross-Cultural Work Adjustment Assignment",
       "weight": "30%",
       "due_date": "15/10/2026 1:00 pm"
@@ -115,7 +115,7 @@
       "id": "assessment-detail-1",
       "title": "Cross-Cultural Work Adjustment Assignment",
       "mode": "Activity/ Performance, Written",
-      "category": "Essay/ Critique, Practical/ Demonstration, Project",
+      "category": "Essay/ Critique, Work integrated learning assessment, Project",
       "weight": "30%",
       "due_date": "15/10/2026 1:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",

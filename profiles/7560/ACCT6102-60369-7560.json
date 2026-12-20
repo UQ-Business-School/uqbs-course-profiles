@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ACCT6102-60369-7560",
-  "scraped_at": "2026-12-13T11:03:20.891765+00:00",
+  "scraped_at": "2026-12-20T11:02:44.321536+00:00",
   "course_code": "ACCT6102",
   "class_code": "60369",
   "semester_code": "7560",
@@ -82,7 +82,7 @@
       "due_date": "14/10/2025 1:00 pm"
     },
     {
-      "category": "Written assessment, Practical/ Demonstration",
+      "category": "Written assessment, Work integrated learning assessment",
       "title": "Valuation Assignment",
       "weight": "40%",
       "due_date": "31/10/2025 1:00 pm"
@@ -140,7 +140,7 @@
       "id": "assessment-detail-3",
       "title": "Valuation Assignment",
       "mode": "Written",
-      "category": "Written assessment, Practical/ Demonstration",
+      "category": "Written assessment, Work integrated learning assessment",
       "weight": "40%",
       "due_date": "31/10/2025 1:00 pm",
       "learning_outcomes_assessed": "L01, L02, L04",

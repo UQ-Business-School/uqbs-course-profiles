@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN2204-20318-7620",
-  "scraped_at": "2026-12-13T11:07:36.008640+00:00",
+  "scraped_at": "2026-12-20T11:07:02.163350+00:00",
   "course_code": "BSAN2204",
   "class_code": "20318",
   "semester_code": "7620",
@@ -99,7 +99,7 @@
       ]
     },
     {
-      "category": "Computer Code, Examination, Practical/ Demonstration",
+      "category": "Computer Code, Examination, Work integrated learning assessment",
       "title": "Practical Demonstration (A3)",
       "weight": "30%",
       "due_date": "End of Semester Exam Period; 6/06/2026 - 20/06/2026; The Practical Demonstration (A3) will be scheduled during the Examination Period",
@@ -149,7 +149,7 @@
       "id": "assessment-detail-2",
       "title": "Practical Demonstration (A3)",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Computer Code, Examination, Practical/ Demonstration",
+      "category": "Computer Code, Examination, Work integrated learning assessment",
       "weight": "30%",
       "due_date": "End of Semester Exam Period 6/06/2026 - 20/06/2026 The Practical Demonstration (A3) will be scheduled during the Examination Period",
       "other_conditions": "Time limited, Secure. See the conditions definitions",

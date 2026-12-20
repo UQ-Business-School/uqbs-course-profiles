@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7233-20315-7620",
-  "scraped_at": "2026-12-13T11:06:52.742255+00:00",
+  "scraped_at": "2026-12-20T11:06:18.575795+00:00",
   "course_code": "BISM7233",
   "class_code": "20315",
   "semester_code": "7620",
@@ -74,13 +74,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Computer Code, Essay/ Critique, Practical/ Demonstration",
+      "category": "Computer Code, Essay/ Critique, Work integrated learning assessment",
       "title": "Data Integration Using SSIS",
       "weight": "20%",
       "due_date": "20/04/2026 2:00 pm"
     },
     {
-      "category": "Computer Code, Written assessment, Practical/ Demonstration",
+      "category": "Computer Code, Written assessment, Work integrated learning assessment",
       "title": "Business Analytics Case Study",
       "weight": "40%",
       "due_date": "25/05/2026 2:00 pm"
@@ -101,7 +101,7 @@
       "id": "assessment-detail-0",
       "title": "Data Integration Using SSIS",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Computer Code, Essay/ Critique, Practical/ Demonstration",
+      "category": "Computer Code, Essay/ Critique, Work integrated learning assessment",
       "weight": "20%",
       "due_date": "20/04/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03",
@@ -115,7 +115,7 @@
       "id": "assessment-detail-1",
       "title": "Business Analytics Case Study",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Computer Code, Written assessment, Practical/ Demonstration",
+      "category": "Computer Code, Written assessment, Work integrated learning assessment",
       "weight": "40%",
       "due_date": "25/05/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L05",

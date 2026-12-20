@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM3222-20307-7620",
-  "scraped_at": "2026-12-13T11:06:01.678271+00:00",
+  "scraped_at": "2026-12-20T11:05:28.205398+00:00",
   "course_code": "BISM3222",
   "class_code": "20307",
   "semester_code": "7620",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "category": "Computer Code, Examination, Practical/ Demonstration",
+      "category": "Computer Code, Examination, Work integrated learning assessment",
       "title": "Analysis and Design UML Modelling with Enterprise Architect Assessment",
       "weight": "35%",
       "due_date": "Week 9 Mon - Fri; The assessment takes place during the tutorial time in Week 9. Student can only take the assessment during their enrolled tutorial times.",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "category": "Creative Production/ Exhibition, Written assessment, Practical/ Demonstration, Presentation, Product/ Design",
+      "category": "Creative Production/ Exhibition, Written assessment, Work integrated learning assessment, Presentation, Product/ Design",
       "title": "Analysis and Design Project",
       "weight": "25%",
       "due_date": "Written Project Report (word file and slides) Week 11, Fri 2:00 pm; Presentation during Tutorials Week 12, Mon 9:00 am; The assessment focus is a team presentation on the design, analysis and development of an information system (i.e., an app). To support the presentation, project report (Word file and the slides) must be submitted via the available Blackboard link. The presentation is in Week 12 (and if required, Week 13) during the tutorial time.",
@@ -117,7 +117,7 @@
       "id": "assessment-detail-1",
       "title": "Analysis and Design UML Modelling with Enterprise Architect Assessment",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Computer Code, Examination, Practical/ Demonstration",
+      "category": "Computer Code, Examination, Work integrated learning assessment",
       "weight": "35%",
       "due_date": "Week 9 Mon - Fri The assessment takes place during the tutorial time in Week 9. Student can only take the assessment during their enrolled tutorial times.",
       "other_conditions": "Time limited. See the conditions definitions",
@@ -135,7 +135,7 @@
       "id": "assessment-detail-2",
       "title": "Analysis and Design Project",
       "mode": "Oral, Product/ Artefact/ Multimedia, Written",
-      "category": "Creative Production/ Exhibition, Written assessment, Practical/ Demonstration, Presentation, Product/ Design",
+      "category": "Creative Production/ Exhibition, Written assessment, Work integrated learning assessment, Presentation, Product/ Design",
       "weight": "25%",
       "due_date": "Written Project Report (word file and slides) Week 11, Fri 2:00 pm Presentation during Tutorials Week 12, Mon 9:00 am The assessment focus is a team presentation on the design, analysis and development of an information system (i.e., an app). To support the presentation, project report (Word file and the slides) must be submitted via the available Blackboard link. The presentation is in Week 12 (and if required, Week 13) during the tutorial time.",
       "other_conditions": "Peer assessed, Longitudinal. See the conditions definitions",

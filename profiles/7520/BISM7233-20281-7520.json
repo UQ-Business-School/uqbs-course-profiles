@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7233-20281-7520",
-  "scraped_at": "2026-12-13T11:06:49.967286+00:00",
+  "scraped_at": "2026-12-20T11:06:15.407309+00:00",
   "course_code": "BISM7233",
   "class_code": "20281",
   "semester_code": "7520",
@@ -70,7 +70,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Computer Code, Essay/ Critique, Practical/ Demonstration, Project",
+      "category": "Computer Code, Essay/ Critique, Work integrated learning assessment, Project",
       "title": "Data Integration Using SSIS",
       "weight": "20%",
       "due_date": "29/04/2025 2:00 pm"
@@ -97,7 +97,7 @@
       "id": "assessment-detail-0",
       "title": "Data Integration Using SSIS",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Computer Code, Essay/ Critique, Practical/ Demonstration, Project",
+      "category": "Computer Code, Essay/ Critique, Work integrated learning assessment, Project",
       "weight": "20%",
       "due_date": "29/04/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L02",

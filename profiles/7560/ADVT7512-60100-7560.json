@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ADVT7512-60100-7560",
-  "scraped_at": "2026-12-13T11:05:09.009570+00:00",
+  "scraped_at": "2026-12-20T11:04:34.266419+00:00",
   "course_code": "ADVT7512",
   "class_code": "60100",
   "semester_code": "7560",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "category": "Notebook/ Logbook, Practical/ Demonstration, Project, Reflection",
+      "category": "Notebook/ Logbook, Work integrated learning assessment, Project, Reflection",
       "title": "Assessment 3 (Part A): AI-enabled Media Plan",
       "weight": "30%",
       "due_date": "24/09/2025 2:00 pm; This assessment is formative and will be due in week 9. Students will use feedback from teaching staff to revise their media plan and prepare their pitch to the client in week 11 and 12.",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "category": "Practical/ Demonstration, Presentation",
+      "category": "Work integrated learning assessment, Presentation",
       "title": "Assessment 3 (Part B) Media Plan Pitch",
       "weight": "20%",
       "due_date": "15/10/2025 - 22/10/2025; During Class; Please note:; additional presentation times may be scheduled outside class time if group numbers exceed allotted class times.",
@@ -129,7 +129,7 @@
       "id": "assessment-detail-2",
       "title": "Assessment 3 (Part A): AI-enabled Media Plan",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Notebook/ Logbook, Practical/ Demonstration, Project, Reflection",
+      "category": "Notebook/ Logbook, Work integrated learning assessment, Project, Reflection",
       "weight": "30%",
       "due_date": "24/09/2025 2:00 pm This assessment is formative and will be due in week 9. Students will use feedback from teaching staff to revise their media plan and prepare their pitch to the client in week 11 and 12.",
       "other_conditions": "Peer assessed. See the conditions definitions",
@@ -147,7 +147,7 @@
       "id": "assessment-detail-3",
       "title": "Assessment 3 (Part B) Media Plan Pitch",
       "mode": "Oral",
-      "category": "Practical/ Demonstration, Presentation",
+      "category": "Work integrated learning assessment, Presentation",
       "weight": "20%",
       "due_date": "15/10/2025 - 22/10/2025 During Class Please note: additional presentation times may be scheduled outside class time if group numbers exceed allotted class times.",
       "other_conditions": "Peer assessed, Work integrated learning, Secure. See the conditions definitions",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS1301-60319-7460",
-  "scraped_at": "2026-12-13T11:27:23.788836+00:00",
+  "scraped_at": "2026-12-20T11:26:47.151373+00:00",
   "course_code": "TIMS1301",
   "class_code": "60319",
   "semester_code": "7460",
@@ -63,7 +63,7 @@
       ]
     },
     {
-      "category": "Written assessment, Practical/ Demonstration",
+      "category": "Written assessment, Work integrated learning assessment",
       "title": "Understanding the customer problem",
       "weight": "35% Individual",
       "due_date": "20/09/2024 1:00 pm"
@@ -106,7 +106,7 @@
       "id": "assessment-detail-1",
       "title": "Understanding the customer problem",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Written assessment, Practical/ Demonstration",
+      "category": "Written assessment, Work integrated learning assessment",
       "weight": "35% Individual",
       "due_date": "20/09/2024 1:00 pm",
       "other_conditions": "Student specific, Peer assessed. See the conditions definitions",

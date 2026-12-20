@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/IBUS2309-60254-7460",
-  "scraped_at": "2026-12-13T11:17:38.610272+00:00",
+  "scraped_at": "2026-12-20T11:16:58.939076+00:00",
   "course_code": "IBUS2309",
   "class_code": "60254",
   "semester_code": "7460",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "category": "Essay/ Critique, Practical/ Demonstration, Project",
+      "category": "Essay/ Critique, Work integrated learning assessment, Project",
       "title": "Cross-Cultural Incident Analysis",
       "weight": "25%",
       "due_date": "17/10/2024 1:00 pm"
@@ -126,7 +126,7 @@
       "id": "assessment-detail-1",
       "title": "Cross-Cultural Incident Analysis",
       "mode": "Written",
-      "category": "Essay/ Critique, Practical/ Demonstration, Project",
+      "category": "Essay/ Critique, Work integrated learning assessment, Project",
       "weight": "25%",
       "due_date": "17/10/2024 1:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",

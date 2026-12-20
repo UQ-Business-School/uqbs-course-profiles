@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7308-20078-7520",
-  "scraped_at": "2026-12-13T11:21:01.080169+00:00",
+  "scraped_at": "2026-12-20T11:20:24.353513+00:00",
   "course_code": "MGTS7308",
   "class_code": "20078",
   "semester_code": "7520",
@@ -58,7 +58,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Written assessment, Practical/ Demonstration",
+      "category": "Written assessment, Work integrated learning assessment",
       "title": "Map the System Proposal & Group Update",
       "weight": "18%",
       "due_date": "Map the System Worksheet 1 Week 2, Tue 2:00 pm; Map the System Worksheet 2 Week 3, Tue 2:00 pm; Map the System Worksheet 3 Week 4, Tue 2:00 pm; Map the System Project Proposal Week 5, Tue 11:00 am; Worksheets must be completed in hard copy at the end of the seminar, which will be initialed by the course coordinator, and uploaded to Blackboard.; The proposal must be uploaded to Blackboard.",
@@ -98,7 +98,7 @@
       "id": "assessment-detail-0",
       "title": "Map the System Proposal & Group Update",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Written assessment, Practical/ Demonstration",
+      "category": "Written assessment, Work integrated learning assessment",
       "weight": "18%",
       "due_date": "Map the System Worksheet 1 Week 2, Tue 2:00 pm Map the System Worksheet 2 Week 3, Tue 2:00 pm Map the System Worksheet 3 Week 4, Tue 2:00 pm Map the System Project Proposal Week 5, Tue 11:00 am Worksheets must be completed in hard copy at the end of the seminar, which will be initialed by the course coordinator, and uploaded to Blackboard. The proposal must be uploaded to Blackboard.",
       "other_conditions": "Peer assessment factor. See the conditions definitions",

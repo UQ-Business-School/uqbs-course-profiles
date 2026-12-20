@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7233-60402-7660",
-  "scraped_at": "2026-12-13T11:06:54.082610+00:00",
+  "scraped_at": "2026-12-20T11:06:19.949896+00:00",
   "course_code": "BISM7233",
   "class_code": "60402",
   "semester_code": "7660",
@@ -75,7 +75,7 @@
       "due_date": "14/09/2026 2:00 pm"
     },
     {
-      "category": "Written assessment, Practical/ Demonstration",
+      "category": "Written assessment, Work integrated learning assessment",
       "title": "Business Analytics Case Study",
       "weight": "40%",
       "due_date": "26/10/2026 2:00 pm"
@@ -110,7 +110,7 @@
       "id": "assessment-detail-1",
       "title": "Business Analytics Case Study",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Written assessment, Practical/ Demonstration",
+      "category": "Written assessment, Work integrated learning assessment",
       "weight": "40%",
       "due_date": "26/10/2026 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L05",

@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2021-20884-7520",
-  "scraped_at": "2026-12-13T11:09:46.798156+00:00",
+  "scraped_at": "2026-12-20T11:09:11.711499+00:00",
   "course_code": "ECON2021",
   "class_code": "20884",
   "semester_code": "7520",
@@ -122,7 +122,7 @@
       ]
     },
     {
-      "category": "Creative Production/ Exhibition, Performance, Practical/ Demonstration, Presentation, Project",
+      "category": "Creative Production/ Exhibition, Performance, Work integrated learning assessment, Presentation, Project",
       "title": "Team Presentation",
       "weight": "50%",
       "due_date": "Allocated time slot in Examination Period. We will offer a lot of times for you to chose from. Typically 5 teams will present in a two hour block. More details TBA in class + blackboard.",
@@ -221,7 +221,7 @@
       "id": "assessment-detail-5",
       "title": "Team Presentation",
       "mode": "Activity/ Performance, Oral",
-      "category": "Creative Production/ Exhibition, Performance, Practical/ Demonstration, Presentation, Project",
+      "category": "Creative Production/ Exhibition, Performance, Work integrated learning assessment, Presentation, Project",
       "weight": "50%",
       "due_date": "Allocated time slot in Examination Period. We will offer a lot of times for you to chose from. Typically 5 teams will present in a two hour block. More details TBA in class + blackboard.",
       "other_conditions": "Student specific, Peer assessed. See the conditions definitions",

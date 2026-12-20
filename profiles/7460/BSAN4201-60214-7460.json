@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN4201-60214-7460",
-  "scraped_at": "2026-12-13T11:08:01.184443+00:00",
+  "scraped_at": "2026-12-20T11:07:24.647843+00:00",
   "course_code": "BSAN4201",
   "class_code": "60214",
   "semester_code": "7460",
@@ -76,7 +76,7 @@
       "due_date": "9/08/2024 4:00 pm"
     },
     {
-      "category": "Practical/ Demonstration, Presentation",
+      "category": "Work integrated learning assessment, Presentation",
       "title": "Case study analysis",
       "weight": "30%",
       "due_date": "30/09/2024 - 14/10/2024; Presentation During Class",
@@ -111,7 +111,7 @@
       "id": "assessment-detail-1",
       "title": "Case study analysis",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Practical/ Demonstration, Presentation",
+      "category": "Work integrated learning assessment, Presentation",
       "weight": "30%",
       "due_date": "30/09/2024 - 14/10/2024 Presentation During Class",
       "other_conditions": "Peer assessed. See the conditions definitions",

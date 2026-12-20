@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7202-20310-7620",
-  "scraped_at": "2026-12-13T11:06:13.701386+00:00",
+  "scraped_at": "2026-12-20T11:05:39.143778+00:00",
   "course_code": "BISM7202",
   "class_code": "20310",
   "semester_code": "7620",
@@ -67,7 +67,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Essay/ Critique, Practical/ Demonstration, Reflection",
+      "category": "Essay/ Critique, Work integrated learning assessment, Reflection",
       "title": "MS Excel Assignment and Reflective Essay",
       "weight": "40%",
       "due_date": "25/05/2026 5:00 pm"
@@ -88,7 +88,7 @@
       "id": "assessment-detail-0",
       "title": "MS Excel Assignment and Reflective Essay",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Essay/ Critique, Practical/ Demonstration, Reflection",
+      "category": "Essay/ Critique, Work integrated learning assessment, Reflection",
       "weight": "40%",
       "due_date": "25/05/2026 5:00 pm",
       "learning_outcomes_assessed": "L03, L04",

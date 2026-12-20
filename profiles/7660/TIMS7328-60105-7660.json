@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TIMS7328-60105-7660",
-  "scraped_at": "2026-12-13T11:28:16.247861+00:00",
+  "scraped_at": "2026-12-20T11:27:40.676274+00:00",
   "course_code": "TIMS7328",
   "class_code": "60105",
   "semester_code": "7660",
@@ -80,7 +80,7 @@
       "due_date": "30/10/2026 1:00 pm"
     },
     {
-      "category": "Examination, Practical/ Demonstration, Reflection",
+      "category": "Examination, Work integrated learning assessment, Reflection",
       "title": "Viva Voce",
       "weight": "30%",
       "due_date": "16/11/2026 - 20/11/2026",
@@ -138,7 +138,7 @@
       "id": "assessment-detail-3",
       "title": "Viva Voce",
       "mode": "Oral",
-      "category": "Examination, Practical/ Demonstration, Reflection",
+      "category": "Examination, Work integrated learning assessment, Reflection",
       "weight": "30%",
       "due_date": "16/11/2026 - 20/11/2026",
       "other_conditions": "Time limited, Secure. See the conditions definitions",

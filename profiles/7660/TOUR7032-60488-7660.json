@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR7032-60488-7660",
-  "scraped_at": "2026-12-13T11:29:48.210761+00:00",
+  "scraped_at": "2026-12-20T11:29:11.799847+00:00",
   "course_code": "TOUR7032",
   "class_code": "60488",
   "semester_code": "7660",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "category": "Practical/ Demonstration",
+      "category": "Work integrated learning assessment",
       "title": "Marketing Research - Part B - Live Interactive Oral Q&A",
       "weight": "15%",
       "due_date": "Week 12, Mon; During the live seminar. From 8 am - 11 am AEST.",
@@ -130,7 +130,7 @@
       "id": "assessment-detail-3",
       "title": "Marketing Research - Part B - Live Interactive Oral Q&A",
       "mode": "Oral",
-      "category": "Practical/ Demonstration",
+      "category": "Work integrated learning assessment",
       "weight": "15%",
       "due_date": "Week 12, Mon During the live seminar. From 8 am - 11 am AEST.",
       "other_conditions": "Time limited, Peer assessed, Secure. See the conditions definitions",

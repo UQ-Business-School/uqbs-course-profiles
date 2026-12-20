@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ENVM7524-62406-7560",
-  "scraped_at": "2026-12-13T11:12:39.284887+00:00",
+  "scraped_at": "2026-12-20T11:12:05.491431+00:00",
   "course_code": "ENVM7524",
   "class_code": "62406",
   "semester_code": "7560",
@@ -88,7 +88,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Practical/ Demonstration",
+      "category": "Work integrated learning assessment",
       "title": "Practical Assessments",
       "weight": "30%",
       "due_date": "1) Assessment 15/08/2025 8:00 am; 2) Assessment 29/08/2025 8:00 am; 3) Assessment 5/09/2025 8:00 am; 4) Assessment 12/09/2025 8:00 am; 5) Assessment 19/09/2025 8:00 am; 6) Assessment 26/09/2025 8:00 am; 7) Assessment 10/10/2025 8:00 am; 8) Assessment 17/10/2025 8:00 am; 9) Assessment 24/10/2025 8:00 am; 10) Assessment 31/10/2025 8:00 am",
@@ -131,7 +131,7 @@
       "id": "assessment-detail-0",
       "title": "Practical Assessments",
       "mode": "Written",
-      "category": "Practical/ Demonstration",
+      "category": "Work integrated learning assessment",
       "weight": "30%",
       "due_date": "1) Assessment 15/08/2025 8:00 am 2) Assessment 29/08/2025 8:00 am 3) Assessment 5/09/2025 8:00 am 4) Assessment 12/09/2025 8:00 am 5) Assessment 19/09/2025 8:00 am 6) Assessment 26/09/2025 8:00 am 7) Assessment 10/10/2025 8:00 am 8) Assessment 17/10/2025 8:00 am 9) Assessment 24/10/2025 8:00 am 10) Assessment 31/10/2025 8:00 am",
       "other_conditions": "Student specific. See the conditions definitions",

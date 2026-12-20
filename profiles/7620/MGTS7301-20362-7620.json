@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7301-20362-7620",
-  "scraped_at": "2026-12-13T11:20:50.584580+00:00",
+  "scraped_at": "2026-12-20T11:20:12.336224+00:00",
   "course_code": "MGTS7301",
   "class_code": "20362",
   "semester_code": "7620",
@@ -68,7 +68,7 @@
       ]
     },
     {
-      "category": "Written assessment, Practical/ Demonstration, Simulation, Problem set",
+      "category": "Written assessment, Work integrated learning assessment, Simulation, Problem set",
       "title": "Boardroom Roleplay",
       "weight": "40%",
       "due_date": "Site Visit Template - 5:00pm - 2/04/2026; Boardroom Roleplay 1; Boardroom Roleplay 2; Boardroom Roleplay 3; Boardroom Roleplay's in-person during allocated tutorials.",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "category": "Practical/ Demonstration, Presentation, Reflection",
+      "category": "Work integrated learning assessment, Presentation, Reflection",
       "title": "Business Tools For Making Decisions",
       "weight": "30%",
       "due_date": "9/06/2026 1:00 pm"
@@ -109,7 +109,7 @@
       "id": "assessment-detail-1",
       "title": "Boardroom Roleplay",
       "mode": "Written",
-      "category": "Written assessment, Practical/ Demonstration, Simulation, Problem set",
+      "category": "Written assessment, Work integrated learning assessment, Simulation, Problem set",
       "weight": "40%",
       "due_date": "Site Visit Template - 5:00pm - 2/04/2026 Boardroom Roleplay 1 Boardroom Roleplay 2 Boardroom Roleplay 3 Boardroom Roleplay's in-person during allocated tutorials.",
       "other_conditions": "Peer assessed, Longitudinal, Secure. See the conditions definitions",
@@ -129,7 +129,7 @@
       "id": "assessment-detail-2",
       "title": "Business Tools For Making Decisions",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Practical/ Demonstration, Presentation, Reflection",
+      "category": "Work integrated learning assessment, Presentation, Reflection",
       "weight": "30%",
       "due_date": "9/06/2026 1:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",

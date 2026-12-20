@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR7050-60476-7560",
-  "scraped_at": "2026-12-13T11:29:51.809398+00:00",
+  "scraped_at": "2026-12-20T11:29:15.052834+00:00",
   "course_code": "TOUR7050",
   "class_code": "60476",
   "semester_code": "7560",
@@ -85,7 +85,7 @@
       "due_date": "9/10/2025 5:00 pm"
     },
     {
-      "category": "Practical/ Demonstration, Product/ Design",
+      "category": "Work integrated learning assessment, Product/ Design",
       "title": "Special Interest Tour Design",
       "weight": "40% Individual or Group of 2 to 3 (max)",
       "due_date": "Week 13 - Week 13; Presetation in lecture and tutorials of Week 13.",
@@ -147,7 +147,7 @@
       "id": "assessment-detail-3",
       "title": "Special Interest Tour Design",
       "mode": "Oral",
-      "category": "Practical/ Demonstration, Product/ Design",
+      "category": "Work integrated learning assessment, Product/ Design",
       "weight": "40% Individual or Group of 2 to 3 (max)",
       "due_date": "Week 13 - Week 13 Presetation in lecture and tutorials of Week 13.",
       "other_conditions": "Secure. See the conditions definitions",

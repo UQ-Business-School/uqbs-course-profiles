@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ADVT7512-20266-7520",
-  "scraped_at": "2026-12-13T11:05:07.232068+00:00",
+  "scraped_at": "2026-12-20T11:04:32.865467+00:00",
   "course_code": "ADVT7512",
   "class_code": "20266",
   "semester_code": "7520",
@@ -63,7 +63,7 @@
       "due_date": "3/04/2025 1:00 pm"
     },
     {
-      "category": "Notebook/ Logbook, Practical/ Demonstration, Project, Reflection",
+      "category": "Notebook/ Logbook, Work integrated learning assessment, Project, Reflection",
       "title": "Assessment 2 (Part A): AI-enabled Media Plan",
       "weight": "30%",
       "due_date": "1/05/2025 1:00 pm; This assessment is formative and will be due in week 9. Students will use feedback from teaching staff to revise their media plan and prepare their pitch to the client in week 11.",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "category": "Practical/ Demonstration, Presentation",
+      "category": "Work integrated learning assessment, Presentation",
       "title": "Assessment 2 (Part B) Media Plan Pitch",
       "weight": "20%",
       "due_date": "15/05/2025 - 22/05/2025",
@@ -111,7 +111,7 @@
       "id": "assessment-detail-1",
       "title": "Assessment 2 (Part A): AI-enabled Media Plan",
       "mode": "Product/ Artefact/ Multimedia",
-      "category": "Notebook/ Logbook, Practical/ Demonstration, Project, Reflection",
+      "category": "Notebook/ Logbook, Work integrated learning assessment, Project, Reflection",
       "weight": "30%",
       "due_date": "1/05/2025 1:00 pm This assessment is formative and will be due in week 9. Students will use feedback from teaching staff to revise their media plan and prepare their pitch to the client in week 11.",
       "other_conditions": "Time limited, Peer assessed, Work integrated learning. See the conditions definitions",
@@ -129,7 +129,7 @@
       "id": "assessment-detail-2",
       "title": "Assessment 2 (Part B) Media Plan Pitch",
       "mode": "Oral",
-      "category": "Practical/ Demonstration, Presentation",
+      "category": "Work integrated learning assessment, Presentation",
       "weight": "20%",
       "due_date": "15/05/2025 - 22/05/2025",
       "other_conditions": "Peer assessed, Work integrated learning. See the conditions definitions",

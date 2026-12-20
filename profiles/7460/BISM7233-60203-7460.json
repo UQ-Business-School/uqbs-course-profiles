@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7233-60203-7460",
-  "scraped_at": "2026-12-13T11:06:48.590369+00:00",
+  "scraped_at": "2026-12-20T11:06:13.666763+00:00",
   "course_code": "BISM7233",
   "class_code": "60203",
   "semester_code": "7460",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "category": "Computer Code, Essay/ Critique, Practical/ Demonstration, Project",
+      "category": "Computer Code, Essay/ Critique, Work integrated learning assessment, Project",
       "title": "Data Visualisation Using Microsoft PowerBI",
       "weight": "20%",
       "due_date": "4/10/2024 4:00 pm"
@@ -115,7 +115,7 @@
       "id": "assessment-detail-1",
       "title": "Data Visualisation Using Microsoft PowerBI",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Computer Code, Essay/ Critique, Practical/ Demonstration, Project",
+      "category": "Computer Code, Essay/ Critique, Work integrated learning assessment, Project",
       "weight": "20%",
       "due_date": "4/10/2024 4:00 pm",
       "learning_outcomes_assessed": "L01, L04",

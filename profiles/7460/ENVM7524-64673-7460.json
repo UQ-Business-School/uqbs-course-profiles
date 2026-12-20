@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ENVM7524-64673-7460",
-  "scraped_at": "2026-12-13T11:12:36.552133+00:00",
+  "scraped_at": "2026-12-20T11:12:02.500595+00:00",
   "course_code": "ENVM7524",
   "class_code": "64673",
   "semester_code": "7460",
@@ -102,7 +102,7 @@
       ]
     },
     {
-      "category": "Practical/ Demonstration",
+      "category": "Work integrated learning assessment",
       "title": "Practical Assessments",
       "weight": "30% Individual",
       "due_date": "12/08/2024 - 21/10/2024",
@@ -149,7 +149,7 @@
       "id": "assessment-detail-1",
       "title": "Practical Assessments",
       "mode": "Written",
-      "category": "Practical/ Demonstration",
+      "category": "Work integrated learning assessment",
       "weight": "30% Individual",
       "due_date": "12/08/2024 - 21/10/2024",
       "task_description": "Practicals - Based on the questions in the practicals. There will be 10 submissions (3% each) based on the questions in the practicals. This is subjective and requires written answers by the students. (Recommended structure - 3% is divided into roughly 3 questions) Read full task description Hide full task description",

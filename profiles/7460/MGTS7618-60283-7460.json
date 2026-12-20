@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7618-60283-7460",
-  "scraped_at": "2026-12-13T11:22:17.339467+00:00",
+  "scraped_at": "2026-12-20T11:21:42.864819+00:00",
   "course_code": "MGTS7618",
   "class_code": "60283",
   "semester_code": "7460",
@@ -63,7 +63,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Practical/ Demonstration, Simulation",
+      "category": "Work integrated learning assessment, Simulation",
       "title": "Mentorship and Assisting Others' Development",
       "weight": "10%",
       "due_date": "20/09/2024 4:00 pm; 1-2 lectures, depending on enrolment numbers"
@@ -89,7 +89,7 @@
       "id": "assessment-detail-0",
       "title": "Mentorship and Assisting Others' Development",
       "mode": "Activity/ Performance",
-      "category": "Practical/ Demonstration, Simulation",
+      "category": "Work integrated learning assessment, Simulation",
       "weight": "10%",
       "due_date": "20/09/2024 4:00 pm 1-2 lectures, depending on enrolment numbers",
       "learning_outcomes_assessed": "L01, L03, L04, L05",

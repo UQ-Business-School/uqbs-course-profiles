@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2022-61126-7660",
-  "scraped_at": "2026-12-13T11:09:52.378856+00:00",
+  "scraped_at": "2026-12-20T11:09:17.277497+00:00",
   "course_code": "ECON2022",
   "class_code": "61126",
   "semester_code": "7660",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "category": "Participation, Practical/ Demonstration, Presentation",
+      "category": "Participation, Work integrated learning assessment, Presentation",
       "title": "In class Team Presentations",
       "weight": "20% 2*10%",
       "due_date": "Allocated workshop. In the first 3 weeks voluntary participation is encouraged.",
@@ -117,7 +117,7 @@
       ]
     },
     {
-      "category": "Creative Production/ Exhibition, Performance, Practical/ Demonstration, Presentation, Project",
+      "category": "Creative Production/ Exhibition, Performance, Work integrated learning assessment, Presentation, Project",
       "title": "Research Team Presentation",
       "weight": "40%",
       "due_date": "9/11/2026 - 20/11/2026; Allocated time slot in examination period",
@@ -168,7 +168,7 @@
       "id": "assessment-detail-2",
       "title": "In class Team Presentations",
       "mode": "Oral",
-      "category": "Participation, Practical/ Demonstration, Presentation",
+      "category": "Participation, Work integrated learning assessment, Presentation",
       "weight": "20% 2*10%",
       "due_date": "Allocated workshop. In the first 3 weeks voluntary participation is encouraged.",
       "other_conditions": "Secure. See the conditions definitions",
@@ -188,7 +188,7 @@
       "id": "assessment-detail-3",
       "title": "Research Team Presentation",
       "mode": "Activity/ Performance, Oral",
-      "category": "Creative Production/ Exhibition, Performance, Practical/ Demonstration, Presentation, Project",
+      "category": "Creative Production/ Exhibition, Performance, Work integrated learning assessment, Presentation, Project",
       "weight": "40%",
       "due_date": "9/11/2026 - 20/11/2026 Allocated time slot in examination period",
       "other_conditions": "Student specific, Peer assessed, Secure. See the conditions definitions",

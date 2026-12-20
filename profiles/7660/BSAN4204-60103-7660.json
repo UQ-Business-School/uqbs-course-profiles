@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BSAN4204-60103-7660",
-  "scraped_at": "2026-12-13T11:08:09.039123+00:00",
+  "scraped_at": "2026-12-20T11:07:32.860768+00:00",
   "course_code": "BSAN4204",
   "class_code": "60103",
   "semester_code": "7660",
@@ -80,7 +80,7 @@
       "due_date": "9/10/2026 4:00 pm"
     },
     {
-      "category": "Practical/ Demonstration, Product/ Design",
+      "category": "Work integrated learning assessment, Product/ Design",
       "title": "Technical Demonstration (A3)",
       "weight": "35%",
       "due_date": "Week 12 - Week 13; Scheduled during Weeks 12/13.",
@@ -125,7 +125,7 @@
       "id": "assessment-detail-2",
       "title": "Technical Demonstration (A3)",
       "mode": "Oral, Product/ Artefact/ Multimedia",
-      "category": "Practical/ Demonstration, Product/ Design",
+      "category": "Work integrated learning assessment, Product/ Design",
       "weight": "35%",
       "due_date": "Week 12 - Week 13 Scheduled during Weeks 12/13.",
       "other_conditions": "Time limited, Work integrated learning, Secure. See the conditions definitions",

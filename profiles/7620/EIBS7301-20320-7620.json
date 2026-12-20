@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/EIBS7301-20320-7620",
-  "scraped_at": "2026-12-13T11:12:13.941165+00:00",
+  "scraped_at": "2026-12-20T11:11:38.324217+00:00",
   "course_code": "EIBS7301",
   "class_code": "20320",
   "semester_code": "7620",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "category": "Notebook/ Logbook, Practical/ Demonstration, Reflection",
+      "category": "Notebook/ Logbook, Work integrated learning assessment, Reflection",
       "title": "Practical reflection on innovation",
       "weight": "40%",
       "due_date": "8/05/2026 1:00 pm"
@@ -113,7 +113,7 @@
       "id": "assessment-detail-1",
       "title": "Practical reflection on innovation",
       "mode": "Written",
-      "category": "Notebook/ Logbook, Practical/ Demonstration, Reflection",
+      "category": "Notebook/ Logbook, Work integrated learning assessment, Reflection",
       "weight": "40%",
       "due_date": "8/05/2026 1:00 pm",
       "other_conditions": "Longitudinal. See the conditions definitions",

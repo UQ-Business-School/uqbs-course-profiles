@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS3603-60449-7660",
-  "scraped_at": "2026-12-13T11:20:10.862045+00:00",
+  "scraped_at": "2026-12-20T11:19:32.719580+00:00",
   "course_code": "MGTS3603",
   "class_code": "60449",
   "semester_code": "7660",
@@ -66,7 +66,7 @@
   ],
   "assessment_summary": [
     {
-      "category": "Practical/ Demonstration, Progressive assessment",
+      "category": "Work integrated learning assessment, Progressive assessment",
       "title": "Weekly Portfolio (Group)",
       "weight": "35%",
       "due_date": "Week 2 Mon - Week 12 Mon",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "category": "Examination, Practical/ Demonstration",
+      "category": "Examination, Work integrated learning assessment",
       "title": "Case Study Practical Exam (Individual)",
       "weight": "40%",
       "due_date": "End of Semester Exam Period; 7/11/2026 - 21/11/2026",
@@ -102,7 +102,7 @@
       "id": "assessment-detail-0",
       "title": "Weekly Portfolio (Group)",
       "mode": "Written",
-      "category": "Practical/ Demonstration, Progressive assessment",
+      "category": "Work integrated learning assessment, Progressive assessment",
       "weight": "35%",
       "due_date": "Week 2 Mon - Week 12 Mon",
       "other_conditions": "Time limited, Secure. See the conditions definitions",
@@ -141,7 +141,7 @@
       "id": "assessment-detail-2",
       "title": "Case Study Practical Exam (Individual)",
       "mode": "Written",
-      "category": "Examination, Practical/ Demonstration",
+      "category": "Examination, Work integrated learning assessment",
       "weight": "40%",
       "due_date": "End of Semester Exam Period 7/11/2026 - 21/11/2026",
       "other_conditions": "Time limited, Secure. See the conditions definitions",

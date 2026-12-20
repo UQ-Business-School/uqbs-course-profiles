@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/BISM7233-60389-7560",
-  "scraped_at": "2026-12-13T11:06:51.317191+00:00",
+  "scraped_at": "2026-12-20T11:06:16.766873+00:00",
   "course_code": "BISM7233",
   "class_code": "60389",
   "semester_code": "7560",
@@ -69,13 +69,13 @@
   ],
   "assessment_summary": [
     {
-      "category": "Computer Code, Essay/ Critique, Practical/ Demonstration, Project",
+      "category": "Computer Code, Essay/ Critique, Work integrated learning assessment, Project",
       "title": "Data Visualisation with Power BI",
       "weight": "20%",
       "due_date": "24/09/2025 2:00 pm"
     },
     {
-      "category": "Computer Code, Written assessment, Practical/ Demonstration",
+      "category": "Computer Code, Written assessment, Work integrated learning assessment",
       "title": "Business Analytics Case Study",
       "weight": "40%",
       "due_date": "27/10/2025 2:00 pm"
@@ -96,7 +96,7 @@
       "id": "assessment-detail-0",
       "title": "Data Visualisation with Power BI",
       "mode": "Product/ Artefact/ Multimedia, Written",
-      "category": "Computer Code, Essay/ Critique, Practical/ Demonstration, Project",
+      "category": "Computer Code, Essay/ Critique, Work integrated learning assessment, Project",
       "weight": "20%",
       "due_date": "24/09/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L03, L04",
@@ -110,7 +110,7 @@
       "id": "assessment-detail-1",
       "title": "Business Analytics Case Study",
       "mode": "Written",
-      "category": "Computer Code, Written assessment, Practical/ Demonstration",
+      "category": "Computer Code, Written assessment, Work integrated learning assessment",
       "weight": "40%",
       "due_date": "27/10/2025 2:00 pm",
       "learning_outcomes_assessed": "L01, L02, L03, L05",

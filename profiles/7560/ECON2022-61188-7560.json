@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/ECON2022-61188-7560",
-  "scraped_at": "2026-12-13T11:09:50.988757+00:00",
+  "scraped_at": "2026-12-20T11:09:15.904132+00:00",
   "course_code": "ECON2022",
   "class_code": "61188",
   "semester_code": "7560",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "category": "Participation, Practical/ Demonstration, Presentation",
+      "category": "Participation, Work integrated learning assessment, Presentation",
       "title": "In class Team Presentations",
       "weight": "20% 2*10%",
       "due_date": "Allocated workshop. In the first 3 weeks voluntary participation is encouraged.",
@@ -117,7 +117,7 @@
       ]
     },
     {
-      "category": "Creative Production/ Exhibition, Performance, Practical/ Demonstration, Presentation, Project",
+      "category": "Creative Production/ Exhibition, Performance, Work integrated learning assessment, Presentation, Project",
       "title": "Research Team Presentation",
       "weight": "40%",
       "due_date": "10/11/2025 - 21/11/2025; Allocated time slot in examination period",
@@ -168,7 +168,7 @@
       "id": "assessment-detail-2",
       "title": "In class Team Presentations",
       "mode": "Oral",
-      "category": "Participation, Practical/ Demonstration, Presentation",
+      "category": "Participation, Work integrated learning assessment, Presentation",
       "weight": "20% 2*10%",
       "due_date": "Allocated workshop. In the first 3 weeks voluntary participation is encouraged.",
       "learning_outcomes_assessed": "L01, L02, L03, L05",
@@ -187,7 +187,7 @@
       "id": "assessment-detail-3",
       "title": "Research Team Presentation",
       "mode": "Activity/ Performance, Oral",
-      "category": "Creative Production/ Exhibition, Performance, Practical/ Demonstration, Presentation, Project",
+      "category": "Creative Production/ Exhibition, Performance, Work integrated learning assessment, Presentation, Project",
       "weight": "40%",
       "due_date": "10/11/2025 - 21/11/2025 Allocated time slot in examination period",
       "other_conditions": "Student specific, Peer assessed. See the conditions definitions",

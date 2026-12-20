@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/TOUR7052-20394-7620",
-  "scraped_at": "2026-12-13T11:30:01.107321+00:00",
+  "scraped_at": "2026-12-20T11:29:23.577609+00:00",
   "course_code": "TOUR7052",
   "class_code": "20394",
   "semester_code": "7620",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "category": "Practical/ Demonstration, Simulation",
+      "category": "Work integrated learning assessment, Simulation",
       "title": "Reflective Learning Assessment",
       "weight": "40%",
       "due_date": "Week 12 - Week 13; Each student will have a maximum of 10 minutes to complete this in-person assessment during an allocated time slot. Your specific time slot will be allocated by Week 11 of semester.",
@@ -102,7 +102,7 @@
       "id": "assessment-detail-1",
       "title": "Reflective Learning Assessment",
       "mode": "Oral",
-      "category": "Practical/ Demonstration, Simulation",
+      "category": "Work integrated learning assessment, Simulation",
       "weight": "40%",
       "due_date": "Week 12 - Week 13 Each student will have a maximum of 10 minutes to complete this in-person assessment during an allocated time slot. Your specific time slot will be allocated by Week 11 of semester.",
       "other_conditions": "Time limited, Secure. See the conditions definitions",

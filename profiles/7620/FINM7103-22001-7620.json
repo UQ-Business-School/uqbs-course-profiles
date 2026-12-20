@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/FINM7103-22001-7620",
-  "scraped_at": "2026-12-13T11:15:06.346789+00:00",
+  "scraped_at": "2026-12-20T11:14:30.468028+00:00",
   "course_code": "FINM7103",
   "class_code": "22001",
   "semester_code": "7620",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "category": "Practical/ Demonstration",
+      "category": "Work integrated learning assessment",
       "title": "A3: Oral Interview",
       "weight": "20%",
       "due_date": "11/05/2026 - 15/05/2026; Interviews will be scheduled individually",
@@ -126,7 +126,7 @@
       "id": "assessment-detail-2",
       "title": "A3: Oral Interview",
       "mode": "Oral",
-      "category": "Practical/ Demonstration",
+      "category": "Work integrated learning assessment",
       "weight": "20%",
       "due_date": "11/05/2026 - 15/05/2026 Interviews will be scheduled individually",
       "other_conditions": "Secure. See the conditions definitions",

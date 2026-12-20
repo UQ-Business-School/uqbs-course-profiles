@@ -1,6 +1,6 @@
 {
   "url": "https://course-profiles.uq.edu.au/course-profiles/MGTS7612-60212-7560",
-  "scraped_at": "2026-12-13T11:22:12.746611+00:00",
+  "scraped_at": "2026-12-20T11:21:37.928735+00:00",
   "course_code": "MGTS7612",
   "class_code": "60212",
   "semester_code": "7560",
@@ -88,7 +88,7 @@
       ]
     },
     {
-      "category": "Examination, Practical/ Demonstration",
+      "category": "Examination, Work integrated learning assessment",
       "title": "Recruitment & Selection Case Practical",
       "weight": "30%",
       "due_date": "End of Semester Exam Period; 8/11/2025 - 22/11/2025",
@@ -142,7 +142,7 @@
       "id": "assessment-detail-2",
       "title": "Recruitment & Selection Case Practical",
       "mode": "Written",
-      "category": "Examination, Practical/ Demonstration",
+      "category": "Examination, Work integrated learning assessment",
       "weight": "30%",
       "due_date": "End of Semester Exam Period 8/11/2025 - 22/11/2025",
       "other_conditions": "Time limited, Secure. See the conditions definitions",
