@@ -1,0 +1,189 @@
+{
+  "url": "https://course-profiles.uq.edu.au/course-profiles/DENT7411-20003-7720",
+  "scraped_at": "2026-12-26T11:05:54.948928+00:00",
+  "course_code": "DENT7411",
+  "class_code": "20003",
+  "semester_code": "7720",
+  "full_course_code": "DENT7411-20003-7720",
+  "course_title": "Advanced Clinical Dentistry IIIB",
+  "study_period": "Semester 1, 2027 (11/01/2027 - 19/06/2027)",
+  "study_level": "Postgraduate Coursework",
+  "location": "Herston",
+  "attendance_mode": "In Person",
+  "units": "6",
+  "administrative_campus": "Herston",
+  "coordinating_unit": "Dentistry School",
+  "course_description": "Development of professional clinical skills in the general dental practice environment of clinics such as the regional government dental clinics, Community Controlled Health Services and Oral Health Centre clinics. Students will be rotated through several clinics & will be expected to provide comprehensive oral health care to allocated patients. Hours and arrangements will vary according to external placement operations.",
+  "requirements": {
+    "restrictions": [
+      "Restricted to students enrolled in the DMD program only."
+    ]
+  },
+  "course_contacts": [
+    {
+      "role": "Course coordinator",
+      "name": "Dr Sepanta Hosseinpour",
+      "email": "s.hosseinpour@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Dr Sepanta Hosseinpour",
+      "email": "s.hosseinpour@uq.edu.au"
+    }
+  ],
+  "course_aims": "Development of professional clinical skills in the general dental practice environment of clinics such as the regional government dental clinics, Community Controlled Health Services and Oral Health Centre clinics. Students will be rotated through several clinics & will be expected to provide comprehensive oral health care to allocated patients.",
+  "learning_outcomes": [
+    {
+      "number": "LO1.",
+      "description": "Consistently demonstrate the ability to work cooperatively, safely, ethically, inter-professionally and to communicate effectively to provide patient-centred care using a reflective approach."
+    },
+    {
+      "number": "LO2.",
+      "description": "Demonstrate implementation of strategies relevant to clinical dental practice to develop personal and professional leadership qualities, including resilience to work with possible health system challenges in delivering culturally safe health care."
+    },
+    {
+      "number": "LO3.",
+      "description": "Collect and record information that is necessary and relevant for patient care by independently maintaining accurate, consistent, legible, and contemporaneous records of patient management, while protecting patient privacy."
+    },
+    {
+      "number": "LO4.",
+      "description": "Perform comprehensive examinations for health, disease and abnormalities of the dentition, mouth, and associated structures; and evaluate individual patient risk factors for oral disease."
+    },
+    {
+      "number": "LO5.",
+      "description": "Justify necessary clinical, pathology, and other diagnostic procedures and interpret results."
+    },
+    {
+      "number": "LO6.",
+      "description": "Evaluate principles of patient-centred care and evidence-based practice to justify clinical reasoning, and to plan appropriately sequenced oral health care."
+    },
+    {
+      "number": "LO7.",
+      "description": "Determine the impact of risk factors, systemic disease and medications on oral health and treatment planning."
+    },
+    {
+      "number": "LO8.",
+      "description": "Defend clinical reasoning, and judgement to manage oral conditions, pathology, and medically related disorders and diseases associated with the dentition, mouth and associated structures."
+    }
+  ],
+  "assessment_summary": [
+    {
+      "category": "Progressive assessment",
+      "title": "Final Clinical Competence Assessment",
+      "weight": "P/F MUST PASS",
+      "due_date": "5/04/2027 - 31/05/2027",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Presentation",
+      "title": "Case-based Oral Examination",
+      "weight": "60% MUST PASS",
+      "due_date": "15/06/2027",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Performance",
+      "title": "Objective Structured Clinical Examination",
+      "weight": "40% MUST PASS",
+      "due_date": "17/06/2027",
+      "conditions": [
+        "Hurdle"
+      ]
+    }
+  ],
+  "assessment_details": [
+    {
+      "id": "assessment-detail-0",
+      "title": "Final Clinical Competence Assessment",
+      "mode": "In-person",
+      "category": "Progressive assessment",
+      "weight": "P/F MUST PASS",
+      "due_date": "5/04/2027 - 31/05/2027",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L01, L02, L03, L04, L05, L06, L07, L08",
+      "task_description": "For further information, including instructions for each part and specific due dates, please see the Blackboard Task Sheet for this assessment item. In this task, students are required to complete and submit a Clinical Practice Portfolio over the course of the semester in order to document clinical performance within the patient clinic. Students must complete the portfolio for ALL clinical, dental assisting, fail to attend, and observational sessions. To achieve a pass, the following conditions must be met: Course-specific session sign-off forms TASK DESCRIPTION: These forms are essential for tracking performance and must be completed at the end of every AM or PM session where you see a patient. Submitted by the student: Session records and case items Description: Students are required to submit a record of the item codes and clinical notes completed for each patient for the session. If no patient was seen, the Dental Assisting/FTA box must be selected. Submitted by the Clinical Educator: Session performance assessment Description: Clinical Educators assess the student under their supervision for the timetabled clinical session. Note, multiple sessions may occur in one day. Student marking expectations for each semester are calibrated to your year and stage in the DMD program. You are not being marked against the performance of a fully qualified dentist, but rather according to where you should be for your level of clinical training. Clinical educators will adjust their marking expectations accordingly as you progress throughout the program. Session mark: Each section of the rubric will be awarded either: • Expectations met; OR • Expectations NOT met. The rubric consists of the following categories: • Fitness to practice items (MUST PASS) • History taking, examination and clinical information gathering • Critical thinking, diagnosis and treatment planning • Professionalism, communication and response to feedback • Record keeping • Time management • Technical execution of treatment End-of-semester portfolio review and case tallies This task helps to reflect on clinical progress, feedback integration, and future growth. The component includes two parts: 1. Case tallies for the semester AND a de-identified Patient Management System Treatment Report uploaded, and 2. An End-of-semester Reflection and Feedback Form. Minimum performance requirement: There is no minimum number of case requirements. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "The submitted Logbook must be COMPLETE in all the following respects and submitted by the published due date, which will then be assessed as part of this assessment task. Any incomplete or missing information can result in a failing grade in this must-pass assessment task. For further information, please see the Blackboard Task Sheet for this assessment item.\nStudents must ensure that their supervisors complete the Logbook for all clinical, observational, and assisting sessions. The electronic Logbook must be completed with regard to patient information (de-identified) and treatment codes/activities twice daily (AM and PM sessions), and must be signed off by a clinical supervisor. If no feedback (written or verbal) is provided by the supervisor during a session, the student must proactively seek feedback immediately after the session. The student should then record all feedback in the comments section and obtain the supervisor’s sign-off to confirm the discussion. A weekly structured reflection must be written around a specific case undertaken during the week, particularly where the supervisor/s have provided constructive feedback, or a grade of expectations not met was received. Treatment summary sheets (\"tallies\") must be submitted for all treatment items in week 20.\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 2 days. Extensions are given in multiples of 24 hours.\nLate submission\nYou will receive a mark of 0 if this assessment is submitted late .\nYou will receive a mark of 0 if this assessment is submitted late.\nA late or non-submission will result in 100% penalty of the mark and therefore a fail for the assessment task.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "You will receive a mark of 0 if this assessment is submitted late .",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-1",
+      "title": "Case-based Oral Examination",
+      "mode": "In-person",
+      "category": "Presentation",
+      "weight": "60% MUST PASS",
+      "due_date": "15/06/2027",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L01, L03, L04, L05, L06, L07, L08",
+      "task_description": "All students will be provided with the same standardised multidisciplinary case, set by the course coordinator. The case will have elements of care planning/management from at least three distinct dental disciplines, such as Endodontics, Fixed/ Removable Prosthodontics, Oral Medicine, Oral Pathology, Orthodontics and Periodontics. The information from the standardised case should be collated into sections within a PowerPoint template provided on Blackboard. This template walks the student through all required information to be collected and presented, including patient history, any presenting complaint/s, the clinical examination, diagnostic workup, the care plan, including a discussion of rationale and decisions specific to the components and sequencing of the plan and the delivery of care. This PowerPoint will be submitted online to the course coordinator via Blackboard one week prior to the oral presentation date. Students will be assessed by a panel of two examiners, including an external examiner, on four aspects of the case: Clinical Information Gathering Critical thinking, Diagnosis and Management Planning Clinical Treatment and Evaluation Discussion and Reflection Detailed information on task description, the standardised case, PowerPoint template and presentation details will be provided on the course Blackboard site. This Oral Examination will be recorded and retained as per university policy. The recording will be stored in a secure manner and will only be accessed if required for the purposes of moderation of marking, provision of feedback to the student, and/or re-marking following a successful re-mark application. A re-sit opportunity is available for students who do not achieve a passing standard on their first attempt. The maximum overall mark awarded following a re-sit will be capped at 50% of the total assessment mark. A re-sit cannot be deferred. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Students must submit the PowerPoint presentation one week prior to the presentation via the Blackboard site for this course.\nThe PowerPoint will be part of the in-person assessment task.\nDeferral or extension\nYou may be able to defer this exam .",
+      "deferral_or_extension": "You may be able to defer this exam .",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-2",
+      "title": "Objective Structured Clinical Examination",
+      "mode": "In-person",
+      "category": "Performance",
+      "weight": "40% MUST PASS",
+      "due_date": "17/06/2027",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L03, L04, L05, L06, L07, L08",
+      "task_description": "The purpose of this assessment is to assess students' ability to apply clinical knowledge, skills, and decision-making in a structured, time-limited format across multiple stations. This examination evaluates competencies developed through pre-clinic activities, clinical sessions, and case-based discussions that directly apply to Professional competency requirements for the accreditation body for this program - The Australian Dental Council (Professional Competencies of the newly Qualified Dentist). Tasks can include: (but not limited to) Patient interview History taking, including assessing pain experience Reviewing case notes/ investigations to create a care plan Communicating a care plan and obtaining informed consent Communicating with carers, patients and families ethically, effectively and professionally Working in professional clinical teams Being aware at all times of ethical and legal obligations Identifying at-risk situations for specific clinical scenarios Writing a prescription within the scope of practice Using instruments and materials within specific clinical scenarios for restorative, surgical and non-surgical situations, including delivering local anaesthetic and performing mock extractions on manikins. Students must expect all routine clinical tasks to be included and should be up to date with therapeutic guidelines and medical emergency management in the dental situation. Performance will be evaluated across four domains, which may vary by station depending on the task: Professionalism, Communication, and Teamwork Scientific Knowledge and Clinical Information Gathering Critical Thinking, Diagnosis, and Management Planning Clinical Treatment and Evaluation This is a closed-book examination. Students may not access notes, course materials, personal electronic devices or AI tools during the examination. This Examination will be recorded and retained as per university policy. The recording will be stored in a secure manner and will only be accessed if required for the purposes of moderation of marking, provision of feedback to the student, and/or re-marking following a successful re-mark application. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Deferral or extension\nYou may be able to defer this exam .",
+      "deferral_or_extension": "You may be able to defer this exam .",
+      "ai_statement": "The purpose of this assessment is to assess students' ability to apply clinical knowledge, skills, and decision-making in a structured, time-limited format across multiple stations. This examination evaluates competencies developed through pre-clinic activities, clinical sessions, and case-based discussions that directly apply to Professional competency requirements for the accreditation body for this program - The Australian Dental Council (Professional Competencies of the newly Qualified Dentist). Tasks can include: (but not limited to) Patient interview History taking, including assessing pain experience Reviewing case notes/ investigations to create a care plan Communicating a care plan and obtaining informed consent Communicating with carers, patients and families ethically, effectively and professionally Working in professional clinical teams Being aware at all times of ethical and legal obligations Identifying at-risk situations for specific clinical scenarios Writing a prescription within the scope of practice Using instruments and materials within specific clinical scenarios for restorative, surgical and non-surgical situations, including delivering local anaesthetic and performing mock extractions on manikins. Students must expect all routine clinical tasks to be included and should be up to date with therapeutic guidelines and medical emergency management in the dental situation. Performance will be evaluated across four domains, which may vary by station depending on the task: Professionalism, Communication, and Teamwork Scientific Knowledge and Clinical Information Gathering Critical Thinking, Diagnosis, and Management Planning Clinical Treatment and Evaluation This is a closed-book examination. Students may not access notes, course materials, personal electronic devices or AI tools during the examination. This Examination will be recorded and retained as per university policy. The recording will be stored in a secure manner and will only be accessed if required for the purposes of moderation of marking, provision of feedback to the student, and/or re-marking following a successful re-mark application. Read full task description Hide full task description\nThis is a closed-book examination. Students may not access notes, course materials, personal electronic devices or AI tools during the examination.",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    }
+  ],
+  "learning_resources": {
+    "library_resources": "Library resources are available on the UQ Library website ."
+  },
+  "learning_activities": [
+    {
+      "learning_period": "Not scheduled",
+      "activity_type": "Not Timetabled",
+      "topic": "Online case-based discussion and care planning sessions Students will have structured opportunities for online discussions and scaffolded support around analysing and care planning for the standardised case. All sessions will be recorded in case students cannot attend due to placement commitments, and discussion boards will be utilised for further support. Learning outcomes: L01, L02, L03, L04, L05, L06, L07, L08",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05",
+        "L06",
+        "L07",
+        "L08"
+      ]
+    },
+    {
+      "learning_period": "Not scheduled",
+      "activity_type": "Placement",
+      "topic": "Clinical placement and professional development Learning outcomes: L01, L02, L03, L04, L05, L06, L07, L08",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05",
+        "L06",
+        "L07",
+        "L08"
+      ]
+    }
+  ],
+  "policies_and_procedures": "University policies and procedures apply to all aspects of student life. As a UQ student, you must comply with University-wide and program-specific requirements, including the: Student Code of Conduct Policy Student Integrity and Misconduct Policy and Procedure Assessment Procedure Examinations Procedure Reasonable Adjustments for Students Policy and Procedure Recording of Teaching Policy and Procedure Learn more about UQ policies on my.UQ and the Policy and Procedure Library . Use of AI in Teaching: The University is exploring careful and responsible ways to use approved AI tools to support learning and teaching at UQ. The course Blackboard site will have further information about how AI tools might be used in this course. Please be aware that it is possible that student work may be used with approved AI tools. If you have questions about this, please consult the AI Student Hub and your Blackboard site and contact your Course Coordinator if you have any further questions. You'll also need to be aware of the following policies and procedures while completing this course: Working with Children Policy Occupational Health and Safety in the Laboratory Guideline Vaccinations and Immunisation Procedure Work Integrated Learning and Work Experience Policy Incidental Student Fees and Charges Procedure Supporting Students' Fitness to Study Policy School guidelines Your school has additional guidelines you'll need to follow for this course: School of Dentistry Information for Students Learning activities"
+}

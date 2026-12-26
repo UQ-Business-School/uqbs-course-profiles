@@ -1,0 +1,308 @@
+{
+  "url": "https://course-profiles.uq.edu.au/course-profiles/DENT8030-21084-7720",
+  "scraped_at": "2026-12-26T11:06:00.093371+00:00",
+  "course_code": "DENT8030",
+  "class_code": "21084",
+  "semester_code": "7720",
+  "full_course_code": "DENT8030-21084-7720",
+  "course_title": "Advanced Clinical Practice IIA",
+  "study_period": "Semester 1, 2027 (11/01/2027 - 11/06/2027)",
+  "study_level": "Postgraduate Coursework",
+  "location": "Herston",
+  "attendance_mode": "In Person",
+  "units": "4",
+  "administrative_campus": "Herston",
+  "coordinating_unit": "Dentistry School",
+  "course_description": "This course is the third of the discipline-specific clinical courses for DClinDent students. The objectives are to progressively build competence and confidence at second year level in specialty clinical practice and knowledge. The contact hours may vary between disciplines but students should refer to the published hours as a guide.\n\nDENT8030 is the initial opportunity for postgraduate students to operate entirely within the specialist environment and the content of the individual disciplines is directed to this end. It is expected that students will embrace the progressive accumulation of knowledge and clinical skills that separate general from specialist practice.\n\nThe Clinical Log should now be well established and contain the progressive accumulation of experiences within the program.\n\nThe specific course content will vary depending upon the candidate’s clinical discipline. Specific discipline learning objectives, course materials, learning activities and assessments will be provided to students by their respective Discipline Lead, as follows:\n\nEndodontics: Prof Ove Peters\n\nOrthodontics: Dr Hisham Mohammed\n\nPeriodontics: Assoc Prof Ryan Lee\n\nProsthodontics: Dr Bilal El Masoud\n\nSpecial Needs Dentistry: Dr Claudia Lopez Silva\n\nOral Medicine: Dr Maryam Jessri",
+  "requirements": {
+    "prerequisites": [
+      "You'll need to complete the following courses before enrolling in this one:",
+      "DENT7911",
+      "DENT7912",
+      "DENT8010",
+      "DENT8020"
+    ]
+  },
+  "course_contacts": [
+    {
+      "role": "Course coordinator",
+      "name": "Dr Bilal El Masoud",
+      "email": "b.elmasoud@uq.edu.au"
+    },
+    {
+      "role": "Prosthodntic discipline lead",
+      "name": "Dr Bilal El Masoud",
+      "email": "b.elmasoud@uq.edu.au"
+    }
+  ],
+  "course_staff": [
+    {
+      "role": "Lecturer",
+      "name": "Dr Bilal El Masoud",
+      "email": "b.elmasoud@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Emeritus Professor Laurence Walsh",
+      "email": "l.walsh@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Dr Brett Kerr",
+      "email": "brett.kerr@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Dr Claudia Lopez Silva",
+      "email": "c.lopezsilva@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Associate Professor David Thomson",
+      "email": "d.thomson@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Dr Elissa Freer",
+      "email": "e.freer@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Dr David Fu",
+      "email": "d.fu@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Dr Mark Gervais",
+      "email": "m.gervais@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Professor Ove Peters",
+      "email": "o.peters@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Associate Professor Ryan Lee",
+      "email": "r.sblee@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Professor Saso Ivanovski",
+      "email": "s.ivanovski@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Dr Unni Kunjukrishna Pillai",
+      "email": "unni.krishnan@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Dr Hisham Mohammed",
+      "email": "h.mohammed@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Dr Sepanta Hosseinpour",
+      "email": "s.hosseinpour@uq.edu.au"
+    },
+    {
+      "role": "Discipline lead of endodontics",
+      "name": "Dr Sepanta Hosseinpour",
+      "email": "s.hosseinpour@uq.edu.au"
+    }
+  ],
+  "timetable": "The timetable for this course is available on the\nUQ Public Timetable\n.\nAdditional timetable information\nDiscipline specific timetables are available from the DClinDent Community Site on Blackboard.",
+  "course_aims": "By the end of this course, students will be able to demonstrate evidence of specialist clinical practice competency in a supported environment.",
+  "learning_outcomes": [
+    {
+      "number": "LO1.",
+      "description": "With support, demonstrate sound judgement and responsibility in specialist clinical practice."
+    },
+    {
+      "number": "LO2.",
+      "description": "Demonstrate the ability to work collaboratively, professionally, ethically and communicate effectively as part of a team to ensure excellence in the provision of patient care."
+    },
+    {
+      "number": "LO3.",
+      "description": "Interpret and effectively convey discipline-specific knowledge and skills to dental and non-dental audiences."
+    },
+    {
+      "number": "LO4.",
+      "description": "With support, analyse and critically reflect on all theoretical and clinical information relevant to patient care."
+    },
+    {
+      "number": "LO5.",
+      "description": "Demonstrate an understanding of the clinical discipline and its professional practice."
+    },
+    {
+      "number": "LO6.",
+      "description": "With support, apply knowledge and skills in the management of patients within the clinical discipline."
+    },
+    {
+      "number": "LO7.",
+      "description": "Accurately maintain patient records with relevant information and respect for patient privacy."
+    }
+  ],
+  "assessment_summary": [
+    {
+      "category": "Written assessment, Participation",
+      "title": "In Class Activities",
+      "weight": "Pass/Fail MUST PASS",
+      "due_date": "11/01/2027 - 28/05/2027",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Performance, Presentation, Progressive assessment",
+      "title": "Clinical/Practical Assessment",
+      "weight": "Pass/Fail MUST PASS",
+      "due_date": "11/01/2027 - 28/05/2027",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Written assessment, Performance, Presentation",
+      "title": "Theory Assessment",
+      "weight": "Pass/Fail MUST PASS",
+      "due_date": "7/06/2027 - 11/06/2027",
+      "conditions": [
+        "Hurdle"
+      ]
+    }
+  ],
+  "assessment_details": [
+    {
+      "id": "assessment-detail-0",
+      "title": "In Class Activities",
+      "mode": "In-person, Online",
+      "category": "Written assessment, Participation",
+      "weight": "Pass/Fail MUST PASS",
+      "due_date": "11/01/2027 - 28/05/2027",
+      "learning_outcomes_assessed": "L01, L03, L05",
+      "task_description": "Students are expected to participate/present in the following: 1 - Seminars (discipline specific) 2 - Journal clubs (discipline specific) 3 - Multidisciplinary treatment planning discussions (includes all postgraduate students) This is a Must Pass assessment item. Supplementary assessment is NOT available for this item as assessment is based on activities performed over the entire semester. Read full task description Hide full task description",
+      "assessment_security": "Open assessment: In this assessment you can use resources such as your notes, course materials, and other tools, including AI, while completing the task. The focus is not on memorising information, but on understanding, applying judgement, and demonstrating your own thinking.",
+      "submission_guidelines": "Deferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 7 days. Extensions are given in multiples of 24 hours.\nLate submission\nA penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "A penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-1",
+      "title": "Clinical/Practical Assessment",
+      "mode": "In-person",
+      "category": "Performance, Presentation, Progressive assessment",
+      "weight": "Pass/Fail MUST PASS",
+      "due_date": "11/01/2027 - 28/05/2027",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L01, L02, L03, L04, L05, L06, L07",
+      "task_description": "The practical assessment is based on two components: 1- Logbook assessment (all disciplines) - Logbooks will be assessed by the discipline leads for each specialty (specific criteria is available in Blackboard site) 2- Supervisor’s feedback (all disciplines) - Students will be provided feedback by their discipline lead during the course as a formative assessment. The summative assessment will be at the end of the semester. Students Must Pass all these components to meet the practical assessment requirement. No Supplementary assessment is allowed for the logbook assessment and the supervisor feedback as this is based on the full semester’s clinical activities. This item is not considered complete unless students have submitted the following reports by the last day of exams and show that there are no outstanding information: 1) Unsigned Clinical Records Report 2) Missing Treatment Items Report 3) Non-compliant CCC Report Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Deferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 7 days. Extensions are given in multiples of 24 hours.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-2",
+      "title": "Theory Assessment",
+      "mode": "In-person, Online",
+      "category": "Written assessment, Performance, Presentation",
+      "weight": "Pass/Fail MUST PASS",
+      "due_date": "7/06/2027 - 11/06/2027",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L01, L03, L05, L06",
+      "task_description": "This item will assess the student's theoretical knowledge as it applies to their specific clinical discipline. This is a discipline specific assessment item and could be in the form of: 1- Written paper exam and/or 2- Viva Voce exam and/or 3- Practical/case presentation exam/ OSCE The OSCE/Viva Voce exams will be recorded and retained as per University policy. The recordings will be stored in a secure manner and will only be accessed if required for the purposes of moderation of marking; provision of feedback to the student; and/or re-marking following a successful re-mark application. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Deferral or extension\nYou may be able to defer this exam .\nThe application for a deferred exam is to be submitted to the University via mySI-net>My Requests. Note that the decision to grant a deferred exam lies completely with the University, not the course coordinator, the course administrator, or the School of Dentistry. Information regarding deferred examinations and details about the application process can be accessed via My.UQ",
+      "deferral_or_extension": "You may be able to defer this exam .",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    }
+  ],
+  "learning_resources": {
+    "library_resources": "Library resources are available on the UQ Library website ."
+  },
+  "learning_activities": [
+    {
+      "learning_period": "Multiple weeks From Induction week To Week 19 (11 Jan - 30 May)",
+      "activity_type": "Seminar",
+      "topic": "Discipline Seminar Series Each clinical discipline will have an identified seminar series in which candidates will participate actively. The titles and requirements will be available progressively through the semester and all topics and related areas will be assessable in the end of semester examinations. Learning outcomes: L03, L04",
+      "learning_outcomes": [
+        "L03",
+        "L04"
+      ]
+    },
+    {
+      "learning_period": "Multiple weeks From Induction week To Week 19 (11 Jan - 30 May)",
+      "activity_type": "Seminar",
+      "topic": "Multidisciplinary Treatment Planning Sessions Biweekly seminar series that encompass all disciplines and provide for the interaction between disciplines. Learning outcomes: L01, L02, L03, L04, L05, L06",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05",
+        "L06"
+      ]
+    },
+    {
+      "learning_period": "Multiple weeks From Induction week To Week 19 (11 Jan - 30 May)",
+      "activity_type": "Not Timetabled",
+      "topic": "Private Study Discipline specific. Learning outcomes: L04",
+      "learning_outcomes": [
+        "L04"
+      ]
+    },
+    {
+      "learning_period": "Multiple weeks From Induction week To Week 19 (11 Jan - 30 May)",
+      "activity_type": "Practical",
+      "topic": "Preclinical/laboratory This activity is discipline specific and will cover regular formal laboratory sessions and exercises, if required, and the routine laboratory work required in patient management. Learning outcomes: L05",
+      "learning_outcomes": [
+        "L05"
+      ]
+    },
+    {
+      "learning_period": "Multiple weeks From Induction week To Week 19 (11 Jan - 30 May)",
+      "activity_type": "Clinical Teaching",
+      "topic": "Case Presentation Discipline specific Learning outcomes: L01, L03, L04, L06, L07",
+      "learning_outcomes": [
+        "L01",
+        "L03",
+        "L04",
+        "L06",
+        "L07"
+      ]
+    },
+    {
+      "learning_period": "Multiple weeks From Induction week To Week 19 (11 Jan - 30 May)",
+      "activity_type": "Clinical Teaching",
+      "topic": "Clinical Activity Discipline specific clinical practice. Learning outcomes: L01, L02, L03, L04, L05, L06, L07",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05",
+        "L06",
+        "L07"
+      ]
+    },
+    {
+      "learning_period": "Multiple weeks From Induction week To Week 19 (11 Jan - 30 May)",
+      "activity_type": "Seminar",
+      "topic": "Journal Club These case presentations are discipline specific. Learning outcomes: L01, L03",
+      "learning_outcomes": [
+        "L01",
+        "L03"
+      ]
+    }
+  ],
+  "policies_and_procedures": "University policies and procedures apply to all aspects of student life. As a UQ student, you must comply with University-wide and program-specific requirements, including the: Student Code of Conduct Policy Student Integrity and Misconduct Policy and Procedure Assessment Procedure Examinations Procedure Reasonable Adjustments for Students Policy and Procedure Recording of Teaching Policy and Procedure Learn more about UQ policies on my.UQ and the Policy and Procedure Library . Use of AI in Teaching: The University is exploring careful and responsible ways to use approved AI tools to support learning and teaching at UQ. The course Blackboard site will have further information about how AI tools might be used in this course. Please be aware that it is possible that student work may be used with approved AI tools. If you have questions about this, please consult the AI Student Hub and your Blackboard site and contact your Course Coordinator if you have any further questions. You'll also need to be aware of the following policies and procedures while completing this course: Working with Children Policy Occupational Health and Safety in the Laboratory Guideline Vaccinations and Immunisation Procedure Work Integrated Learning and Work Experience Policy Supporting Students' Fitness to Study Policy School guidelines Your school has additional guidelines you'll need to follow for this course: School of Dentistry Information for Students Learning activities"
+}

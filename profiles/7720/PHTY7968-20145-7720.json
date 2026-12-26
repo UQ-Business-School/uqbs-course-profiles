@@ -1,0 +1,188 @@
+{
+  "url": "https://course-profiles.uq.edu.au/course-profiles/PHTY7968-20145-7720",
+  "scraped_at": "2026-12-26T11:06:42.241775+00:00",
+  "course_code": "PHTY7968",
+  "class_code": "20145",
+  "semester_code": "7720",
+  "full_course_code": "PHTY7968-20145-7720",
+  "course_title": "Advanced clinical practicum in sports and exercise physiotherapy",
+  "study_period": "Semester 1, 2027 (15/02/2027 - 19/06/2027)",
+  "study_level": "Postgraduate Coursework",
+  "location": "St Lucia",
+  "attendance_mode": "In Person",
+  "units": "2",
+  "administrative_campus": "St Lucia",
+  "coordinating_unit": "Health & Rehab Sci School",
+  "course_description": "Advances student's clinical reasoning skills and evidence-informed sports and exercise physiotherapy practice.\n\nIn PHTY7968 students will participate in peer-clinical coaching and undertake a mentored sports physiotherapy clinical placement with a Titled or Specialist Sports and Exercise Physiotherapist to improve their clinical reasoning and skills, and further develop their ability to be a reflective practitioner.",
+  "requirements": {
+    "prerequisites": [
+      "You'll need to complete the following courses before enrolling in this one:",
+      "PHTY7952",
+      "PHTY7953"
+    ],
+    "restrictions": [
+      "MPhty students only"
+    ]
+  },
+  "course_contacts": [
+    {
+      "role": "Course coordinator",
+      "name": "Associate Professor Michelle Smith",
+      "email": "m.smith5@uq.edu.au"
+    }
+  ],
+  "course_staff": [
+    {
+      "role": "Clinical tutor",
+      "name": "Associate Professor Michelle Smith",
+      "email": "m.smith5@uq.edu.au"
+    },
+    {
+      "role": "Clinical tutor",
+      "name": "Mrs Chari Stewart",
+      "email": "chari.stewart@uq.edu.au"
+    },
+    {
+      "role": "Clinical tutor",
+      "name": "Ms Zoe Russell",
+      "email": "z.russell@uq.edu.au"
+    },
+    {
+      "role": "Clinical tutor",
+      "name": "Mr Tim Duffy"
+    }
+  ],
+  "timetable": "Additional timetable information\nFull timetable information available on Blackboard Academic Suite.",
+  "course_aims": "To integrate and advance students’ clinical reasoning skills, exercise prescription, clinical skills and evidence-informed sports and exercise physiotherapy practice in a clinical environment.",
+  "learning_outcomes": [
+    {
+      "number": "LO1.",
+      "description": "Demonstrate advanced clinical reasoning, clinical skills and exercise testing and programming in the assessment, differential diagnoses and management of clients with musculoskeletal and sports injuries and conditions."
+    },
+    {
+      "number": "LO2.",
+      "description": "Demonstrate advanced treatment planning and goal setting for immediate and ongoing management to optimise the client's function for work, exercise and sport performance."
+    },
+    {
+      "number": "LO3.",
+      "description": "Demonstrate high-level understanding of client needs, inter-professional practice and indications for referral in the management of clients with musculoskeletal and sports injuries and conditions."
+    },
+    {
+      "number": "LO4.",
+      "description": "Integrate feedback and self-reflect on strengths and weaknesses in clinical skills and reasoning in a sports and exercise physiotherapy clinical environment."
+    }
+  ],
+  "assessment_summary": [
+    {
+      "category": "Performance, Progressive assessment",
+      "title": "Progressive Clinical Assessment",
+      "weight": "30% (MUST PASS)",
+      "due_date": "12/04/2027 - 23/04/2027",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Examination, Performance",
+      "title": "Clinical Consultation VIVAs",
+      "weight": "50% (MUST PASS)",
+      "due_date": "Initial Consultation VIVA 15/04/2027 - 16/04/2027; Follow-up Consultation VIVA 22/04/2027 - 23/04/2027; The Clinical Consultation VIVAs will be due/completed at the end (Thursday or Friday) of the first week (Initial Consultation VIVA) and second (Follow-up Consultation VIVA) week of the clinical placement block.",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Written assessment",
+      "title": "Clinical Reasoning Form",
+      "weight": "20%",
+      "due_date": "14/05/2027 2:00 pm"
+    }
+  ],
+  "assessment_details": [
+    {
+      "id": "assessment-detail-0",
+      "title": "Progressive Clinical Assessment",
+      "mode": "In-person",
+      "category": "Performance, Progressive assessment",
+      "weight": "30% (MUST PASS)",
+      "due_date": "12/04/2027 - 23/04/2027",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L01, L02, L03, L04",
+      "task_description": "Throughout the clinical placement block, students will be assessed on the following: Clinical Performance, Feedback Action Planning and Professional Participation and Contribution. Under no circumstances should identifiable clinical information be uploaded to open or external AI platforms, as it is unethical and irresponsible. Given this assessment is related to a placement with clinical information please see more information on use of AI in student placements under additional assessment information. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Deferral or extension\nYou cannot defer or apply for an extension for this assessment.\nThe Progressive Clinical Assessment is not eligible for extension or deferred assessment.",
+      "deferral_or_extension": "You cannot defer or apply for an extension for this assessment.",
+      "ai_statement": "Throughout the clinical placement block, students will be assessed on the following: Clinical Performance, Feedback Action Planning and Professional Participation and Contribution. Under no circumstances should identifiable clinical information be uploaded to open or external AI platforms, as it is unethical and irresponsible. Given this assessment is related to a placement with clinical information please see more information on use of AI in student placements under additional assessment information. Read full task description Hide full task description\nUnder no circumstances should identifiable clinical information be uploaded to open or external AI platforms, as it is unethical and irresponsible. Given this assessment is related to a placement with clinical information please see more information on use of AI in student placements under additional assessment information.",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-1",
+      "title": "Clinical Consultation VIVAs",
+      "mode": "In-person",
+      "category": "Examination, Performance",
+      "weight": "50% (MUST PASS)",
+      "due_date": "Initial Consultation VIVA 15/04/2027 - 16/04/2027 Follow-up Consultation VIVA 22/04/2027 - 23/04/2027 The Clinical Consultation VIVAs will be due/completed at the end (Thursday or Friday) of the first week (Initial Consultation VIVA) and second (Follow-up Consultation VIVA) week of the clinical placement block.",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L01, L02, L03",
+      "task_description": "Throughout the placement, students will be examined on two clinical consultation VIVAs. Initial Consultation VIVA (25%) Students will be examined on their performance of an initial consultation with a physiotherapy patient (including assessment and treatment). This VIVA has a duration of 60 minutes. Follow-up Consultation VIVA (25%) Students will be examined on their performance of a follow-up treatment session (2nd or 3rd session) with a physiotherapy client. Prior to this assessment, students must prepare a written report about the assessment and treatment of the patient to date in the format outlined on Blackboard. Following the treatment session, the student will be asked questions from the examiner. This VIVA has a duration of 40 minutes. The total mark for the two Clinical Consultation VIVAs must be a passing grade (60% or higher) to pass the course. This assessment task is to be completed in-person. The use of generative Artificial Intelligence (AI) or Machine Translation (MT) tools will not be permitted. Any attempted use of AI or MT may constitute student misconduct under the Student Code of Conduct. In this course the recording of an assessment (oral/practical) performance has been waived, a record of student performance will be taken by other means such as audio recording or detailed written notes that can be referred to if a remark is required at a later date. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "exam_details": "Planning time no planning time minutes Duration 100 minutes Calculator options No calculators permitted Open/closed book Closed book examination - no written materials permitted Materials Clinical notes from initial appointments for Follow-up Clinical Consultation VIVA Exam platform Other Invigilation Invigilated in person",
+      "submission_guidelines": "Deferral or extension\nYou may be able to defer this exam .",
+      "deferral_or_extension": "You may be able to defer this exam .",
+      "ai_statement": "Throughout the placement, students will be examined on two clinical consultation VIVAs. Initial Consultation VIVA (25%) Students will be examined on their performance of an initial consultation with a physiotherapy patient (including assessment and treatment). This VIVA has a duration of 60 minutes. Follow-up Consultation VIVA (25%) Students will be examined on their performance of a follow-up treatment session (2nd or 3rd session) with a physiotherapy client. Prior to this assessment, students must prepare a written report about the assessment and treatment of the patient to date in the format outlined on Blackboard. Following the treatment session, the student will be asked questions from the examiner. This VIVA has a duration of 40 minutes. The total mark for the two Clinical Consultation VIVAs must be a passing grade (60% or higher) to pass the course. This assessment task is to be completed in-person. The use of generative Artificial Intelligence (AI) or Machine Translation (MT) tools will not be permitted. Any attempted use of AI or MT may constitute student misconduct under the Student Code of Conduct. In this course the recording of an assessment (oral/practical) performance has been waived, a record of student performance will be taken by other means such as audio recording or detailed written notes that can be referred to if a remark is required at a later date. Read full task description Hide full task description\nThis assessment task is to be completed in-person. The use of generative Artificial Intelligence (AI) or Machine Translation (MT) tools will not be permitted. Any attempted use of AI or MT may constitute student misconduct under the Student Code of Conduct.",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-2",
+      "title": "Clinical Reasoning Form",
+      "mode": "Online",
+      "category": "Written assessment",
+      "weight": "20%",
+      "due_date": "14/05/2027 2:00 pm",
+      "learning_outcomes_assessed": "L01, L02, L03",
+      "task_description": "Students will complete a Clinical Reasoning Form for a patient they have seen in their clinical caseload (note this is a separate patient to those used in their peer-coaching sessions). Under no circumstances should identifiable clinical information be uploaded to open or external AI platforms, as it is unethical and irresponsible. Given this assessment is related to a placement with clinical information please see more information on use of AI in student placements under additional assessment information. Read full task description Hide full task description",
+      "assessment_security": "Open assessment: In this assessment you can use resources such as your notes, course materials, and other tools, including AI, while completing the task. The focus is not on memorising information, but on understanding, applying judgement, and demonstrating your own thinking.",
+      "submission_guidelines": "Via Blackboard\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 14 days. Extensions are given in multiples of 24 hours.\nLate submission\nA penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "A penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "ai_statement": "Students will complete a Clinical Reasoning Form for a patient they have seen in their clinical caseload (note this is a separate patient to those used in their peer-coaching sessions). Under no circumstances should identifiable clinical information be uploaded to open or external AI platforms, as it is unethical and irresponsible. Given this assessment is related to a placement with clinical information please see more information on use of AI in student placements under additional assessment information. Read full task description Hide full task description\nUnder no circumstances should identifiable clinical information be uploaded to open or external AI platforms, as it is unethical and irresponsible. Given this assessment is related to a placement with clinical information please see more information on use of AI in student placements under additional assessment information."
+    }
+  ],
+  "learning_resources": {
+    "library_resources": "Library resources are available on the UQ Library website ."
+  },
+  "learning_activities": [
+    {
+      "learning_period": "Not scheduled",
+      "activity_type": "Clinical Teaching",
+      "topic": "Clinical Reasoning Peer Coaching Students are required to meet with their assigned peer-coach on two occasions (for approximately 1 hour each) to discuss their clinical reasoning (guided by the Clinical Reasoning Form) and answer reflective questions asked by their peer-coach about patients they are managing in their clinical practice. Students will also be a peer-coach where they will meet with and listen to their peer present their clinical reasoning (guided by the Clinical Reasoning Form) for patients they are managing in their clinical practice, and ask questions to facilitate their peer's reflection on their clinical reasoning. Students will participate in two meetings (approximately one hour each) as a peer coach. Learning outcomes: L01, L02, L03, L04",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04"
+      ]
+    },
+    {
+      "learning_period": "Week 1 (22 Feb - 28 Feb)",
+      "activity_type": "Lecture",
+      "topic": "Clinical coaching preparation"
+    },
+    {
+      "learning_period": "Multiple weeks From Week 7 To Week 8",
+      "activity_type": "Clinical Teaching",
+      "topic": "Clinical Placement You will undertake a 2-week clinical placement in Brisbane with trained clinical educators/mentors who will help to develop your clinical reasoning and skills. The clinical placement contains clinical supervision/mentoring, as well as activities to further develop your clinical and self-reflection. During the clinical placement, you will use Clinical Reasoning Forms and Feedback Action Planning Forms to facilitate your development Learning outcomes: L01, L02, L03, L04",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04"
+      ]
+    }
+  ],
+  "policies_and_procedures": "University policies and procedures apply to all aspects of student life. As a UQ student, you must comply with University-wide and program-specific requirements, including the: Student Code of Conduct Policy Student Integrity and Misconduct Policy and Procedure Assessment Procedure Examinations Procedure Reasonable Adjustments for Students Policy and Procedure Recording of Teaching Policy and Procedure Learn more about UQ policies on my.UQ and the Policy and Procedure Library . Use of AI in Teaching: The University is exploring careful and responsible ways to use approved AI tools to support learning and teaching at UQ. The course Blackboard site will have further information about how AI tools might be used in this course. Please be aware that it is possible that student work may be used with approved AI tools. If you have questions about this, please consult the AI Student Hub and your Blackboard site and contact your Course Coordinator if you have any further questions. School guidelines Your school has additional guidelines you'll need to follow for this course: Resources for Current Students Course guidelines Supporting Students' Fitness to Study Policy Supporting Students' Fitness to Study Procedure Supporting Students' Fitness to Study Guidelines. Physiotherapy inherent requirements Learning activities"
+}

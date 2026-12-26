@@ -1,0 +1,242 @@
+{
+  "url": "https://course-profiles.uq.edu.au/course-profiles/VETS5024-20681-7720",
+  "scraped_at": "2026-12-26T11:06:55.906811+00:00",
+  "course_code": "VETS5024",
+  "class_code": "20681",
+  "semester_code": "7720",
+  "full_course_code": "VETS5024-20681-7720",
+  "course_title": "Rural Veterinary Practice - Livestock Medicine",
+  "study_period": "Semester 1, 2027 (04/01/2027 - 20/11/2027)",
+  "study_level": "Undergraduate",
+  "location": "Gatton",
+  "attendance_mode": "In Person",
+  "units": "2",
+  "administrative_campus": "Gatton",
+  "coordinating_unit": "Veterinary Science School",
+  "course_description": "Students develop their clinical skills in rural veterinary practice, with an emphasis on livestock medicine, through participation in the clinical activities of the School of Veterinary Science clinical facilities. There is a focus on both individual animal and flock/herd health.\n\nVETS5024 Rural Veterinary Practice - Livestock Medicine is a 3 week UQ VETS Gatton Production Animal Service (PAS) - clinical internal rotation.\n\nThis rotation is designed to develop competencies required to provide veterinary services to livestock producers, rural communities and production animal systems. To attain these competencies, this course develops the knowledge, understanding, and clinical skills required to investigate and manage animal health, welfare, and performance problems affecting individual livestock and those affecting management groups, herds or flocks of livestock.\n\nDuring the clinical rotation, students will be given primary responsibility for investigating and managing clinical cases and will be expected to make professional decisions and demonstrate the Day-One competencies expected of a recently graduated veterinarian.\n\nThis rotation incorporates a range of clinical activities and structured learning opportunities to build veterinary skills and knowledge in clinical practice.",
+  "requirements": {
+    "prerequisites": [
+      "You'll need to complete the following courses before enrolling in this one:",
+      "VETS4010",
+      "VETS4022",
+      "VETS4035",
+      "VETS4034",
+      "VETS4040"
+    ],
+    "restrictions": [
+      "Enrolment restricted to Bachelor of Veterinary Science (Honours) students."
+    ]
+  },
+  "course_contacts": [
+    {
+      "role": "Course coordinator",
+      "name": "Dr Joseph Olm",
+      "email": "j.olm@uq.edu.au",
+      "phone": "+61 7 5351 5104"
+    }
+  ],
+  "course_staff": [
+    {
+      "role": "Lecturer",
+      "name": "Dr Gabor Kalotay",
+      "email": "g.kalotay@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Dr Shahab Ranjbar Nezhad Isfahani",
+      "email": "s.ranjbar@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Dr Sarah Rodwell",
+      "email": "s.rodwell@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Dr Maaike Caron",
+      "email": "m.caron@uq.edu.au"
+    }
+  ],
+  "timetable": "The timetable for this course is available on the\nUQ Public Timetable\n.\nAdditional timetable information\nClinical Work Integrated Learning (WIL) Placement Schedule\nPrior to enrolment in the final year of the Bachelor of Veterinary Science (Honours) program, you will be allocated a schedule of Clinical Work Integrated Learning (WIL) placements in UQ’s placement management system,\nInPlace\n. A condition of your enrolment in courses with a Clinical WIL placement requirement is the completion of all scheduled WIL placements, including internal and external WIL placements,\nas per your allocated InPlace schedule\n.\nOnce published, variations to your InPlace schedule can only be approved by the School of Veterinary Science Chief Examiner via the submission of an official ‘Extension to Assessment Due Date’ request (incl. acceptable supporting documentation).\nVariation requests will\nONLY\nbe considered in line with the\nacceptable reasons for an extension\npublished on myUQ.\nSee\nLearning Activities > Additional Learning Activity Information\nfor more information about Attendance and Absence.\nPlease note that unexpected changes to the Timetable may occur throughout the Semester. Therefore, it is crucial to regularly check the course Blackboard site. Any updates to the timetable will be communicated to students via Blackboard Announcements.",
+  "course_aims": "The Rural Veterinary Practice - Livestock Medicine 'UQ VETS Gatton Production Animal Service (PAS) - Clinical Internal Rotation' will provide undergraduate veterinary students with a sound understanding of the role of veterinarians in production animal practice. Students will gain the necessary skills and understandingﾠto deliver veterinary services required by livestock producers and rural communities. A major aim of the course is to provide students with a practical understanding of the approach to investigating and managing production animal medicine problems, not only as individual cases but also at a herd/flock level. The rotation will focus on developing students' abilities to make practical evidence-based decisions about the diagnosis and management of clinical cases.",
+  "learning_outcomes": [
+    {
+      "number": "LO1.",
+      "description": "Perform systematic clinical examinations, create problem lists, develop logical diagnostic plans, execute appropriate diagnostic sampling, interpret clinical findings and diagnostic test results, and construct defensible therapeutic and management plans relevant to diseases and disorders involving the health, welfare and productivity of both individual animals and groups/herds/flocks."
+    },
+    {
+      "number": "LO2.",
+      "description": "Identify risk factors that contribute to disease outbreaks in groups/herds/flocks."
+    },
+    {
+      "number": "LO3.",
+      "description": "Create and critique group/herd/flock health programs designed to maximise productivity, animal welfare and disease prevention and control."
+    },
+    {
+      "number": "LO4.",
+      "description": "Self-evaluate your personal and professional development through proactive engagement in the feedback process to identify strengths, gaps, and challenges with respect to Day-One readiness and enact learning plans to build on strengths, fill gaps, and overcome challenges."
+    }
+  ],
+  "assessment_summary": [
+    {
+      "category": "Work integrated learning assessment",
+      "title": "UQ VETS Gatton Production Animal Service (PAS) - Clinical Internal Rotation",
+      "weight": "40%",
+      "due_date": "Students must complete and submit the following via; MyKnowledge Map:; A minimum of TWO (2) feedback forms per week of the rotation (SIX in total). Forms will not be accepted if insufficient data is included.; Self‑evaluation of performance using the rubric, with justification for scores provided in writing.; All forms must be submitted by 5 pm on the final day of your rotation.",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Examination, Work integrated learning assessment",
+      "title": "Case Management Scenarios Exam",
+      "weight": "25%",
+      "due_date": "Students will attend this exam during their time on PAS rotation."
+    },
+    {
+      "category": "Presentation",
+      "title": "Case Presentation",
+      "weight": "15%",
+      "due_date": "Presented during the 3 week, VETS5024 clinical rotation."
+    },
+    {
+      "category": "Quiz",
+      "title": "Veterinary Regulatory Medicine Quiz",
+      "weight": "Pass/Fail",
+      "due_date": "This assessment must be completed by the end of the 3-week VETS5024 clinical rotation.",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Quiz",
+      "title": "Animal Health Australia Exotic Animal Disease Foundation Course",
+      "weight": "Pass/Fail",
+      "due_date": "This assessment must be completed by the end of the 3-week VETS5024 clinical rotation.",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Examination",
+      "title": "End of Semester Examination: Capstone",
+      "weight": "20%",
+      "due_date": "Second End of Semester Exam Period; 6/11/2027 - 20/11/2027"
+    }
+  ],
+  "assessment_details": [
+    {
+      "id": "assessment-detail-0",
+      "title": "UQ VETS Gatton Production Animal Service (PAS) - Clinical Internal Rotation",
+      "mode": "In-person",
+      "category": "Work integrated learning assessment",
+      "weight": "40%",
+      "due_date": "Students must complete and submit the following via MyKnowledge Map: A minimum of TWO (2) feedback forms per week of the rotation (SIX in total). Forms will not be accepted if insufficient data is included. Self‑evaluation of performance using the rubric, with justification for scores provided in writing. All forms must be submitted by 5 pm on the final day of your rotation.",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L01, L02, L03, L04",
+      "task_description": "This assessment is a 3-week clinical internal rotation where the student will attend the UQ Gatton Production Animal Service (PAS). This rotation incorporates a range of clinical activities to build skills and knowledge in production animal practice (focusing on ruminants, camelids and pigs). During this rotation, students will attend a combination of PAS Clinic, structured learning activities, and after-hours shifts . Details of the rotation roster and activities can be found on the VETS5024 Blackboard site. In this task, you are required to self-evaluate your performance, evaluating what went well and where you can improve. When self-evaluating, use the rubric (available on Blackboard) with descriptors of the expected behaviours, skills and characteristics required to achieve that level. You must provide a sentence or two to justify your scores by describing how your involvement in activities demonstrates the indicated level of achievement within each criterion. During this rotation, students will submit a minimum of TWO (2) feedback forms per week of the rotation. Forms will not be accepted if there is insufficient data included in the submission. Assessments are to be submitted to a range of veterinary mentors over the 3-week rotation. These evaluations may then be reviewed by the attending clinicians to agree with the assessment or disagree and adjust the self-evaluation as needed. Feedback form(s) may be generated by the attending clinician(s) after consultation with the course coordinator. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Students must complete and submit the following via MyKnowledge Map :\nA minimum of TWO (2) feedback forms per week of the rotation (SIX (6) in total). Forms will not be accepted if insufficient data is included. Self‑evaluation of performance using the rubric, with justification for scores provided in writing. Submissions must be signed off by the assessor or emailed for later approval Forms are to be submitted to more than one veterinary mentor over the 3-week placement.\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 28 days. Extensions are given in multiples of 24 hours.\nIf all required days of the PAS Clinical Internal Rotation cannot be completed in the scheduled time due to unforeseen circumstances, the student must request an extension via my.UQ My Requests to arrange for the placement to be rescheduled by the Placements Team. Note that it may not be possible to reschedule the placement prior to the end of year results release, in which case completion of the BVSc(Hons) program will be delayed.\nExtension\nStudents who are unable to meet an assessment deadline due to medical, compassionate, or other exceptional circumstances may be eligible to apply for an extension. Extension applications must be submitted before the assessment due date and time . For eligibility information and how to apply, visit my.UQ Applying for an Extension.\nLate submission\nA penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.\nStudents are expected to submit all assessment items by the stated due date and time.\nIf an assessment is submitted late, a penalty of 10% of the total available marks will be applied for each calendar day (or part day) that the submission is overdue.\nExamples:\nSubmitted 1 hour late = 10% penalty\nSubmitted 24.5 hours late = 20% penalty (one full day plus part of a second day)\nLate penalties continue to accrue at 10% per day for up to 7 calendar days. After this period, the assessment will receive a mark of zero (0) unless an approved extension has been granted.\nTo avoid penalties, submit your work before the deadline or apply for an extension as early as possible if unforeseen circumstances arise.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "A penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-1",
+      "title": "Case Management Scenarios Exam",
+      "mode": "In-person",
+      "category": "Examination, Work integrated learning assessment",
+      "weight": "25%",
+      "due_date": "Students will attend this exam during their time on PAS rotation.",
+      "other_conditions": "Bring your own device, Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L01, L02, L03",
+      "task_description": "The 1 hour Case Management Scenarios Exam will consist of questions built around production animal cases. Assessable material will include learning content delivered during the final year clinical rotation, placements and content delivered in pre-requisite courses. Students will have 4 case scenarios to work through in 1 hour . The exam will cover individual and herd/flock medicine, surgery, reproduction and obstetrics in cattle, small ruminants, pigs, poultry and camelids. For each scenario, students will be provided with a high-quality image(s) or video(s) and a brief case history typical of what they would receive in practice. Exam dates, times and venues will be communicated via the course coordinator. Alternative Exam Arrangements To have your adjustments applied to any in-semester, school-based weekday assessment (theory or practical), you need to apply online 14 days before the exam date . For deferred in-semester exams, apply at the time of submitting your deferred exam request. For all other exams, refer to Alternative exam arrangements on my.UQ. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "exam_details": "Planning time no planning time minutes Duration 60 minutes Calculator options (In person) Casio FX82 series only or UQ approved and labelled calculator Open/closed book Closed book examination - no written materials permitted Exam platform Inspera Invigilation Invigilated in person",
+      "submission_guidelines": "Inspera Assessment\nThis demonstration highlights the most frequently utilised questions and features and is designed to help you navigate your assessment in Inspera. You may undertake the demonstration as many times as you wish. Your attempts are not tracked, and no responses will be saved or go towards your final grade. Please note, it is the student’s responsibility to ensure your exam browser is up to date prior to exams. Contact the campus library AskUs team for further assistance.\nDeferral or extension\nYou may be able to defer this exam .\nStudents are expected to attend their exam at the scheduled date, time, and location. If you are unable to attend due to exceptional circumstances, you may be eligible to apply for a deferred exam with supporting documentation. For eligibility and application information, visit my.UQ Deferring an Exam . Please note that deferred exams cannot be deferred again, so you must be available to sit your deferred exam at the allocated time.",
+      "deferral_or_extension": "You may be able to defer this exam ."
+    },
+    {
+      "id": "assessment-detail-2",
+      "title": "Case Presentation",
+      "mode": "In-person",
+      "category": "Presentation",
+      "weight": "15%",
+      "due_date": "Presented during the 3 week, VETS5024 clinical rotation.",
+      "other_conditions": "Bring your own device, Interactive assessment, Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L01, L02, L03, L04",
+      "task_description": "During the 3-week VETS5024 course, students will attend the UQ VETS Production Animals Service. As part of this placement, students will attend production animal cases and participate in a range of clinical activities that build veterinary skills and knowledge in clinical practice. Students will prepare a presentation of a production animal case that they have attended during their VETS5024 course. Mandatory content includes – date the case was attended, the veterinary clinic and attending veterinary mentor, case history, signalment, presenting complaint, clinical exam data and diagnostics, problem list, differential list, diagnostics, most likely differential, treatment and management plan. The presentation must also demonstrate reflection on the case approach and treatment outcomes. This includes a review of case relevant literature, appropriate references, and noting how the case approach may be honed when attending future cases. Owner and attending veterinary consent must be attained before any photos or video content is taken of private property or animals. Confidentiality of clients and animals must be maintained at all times. To complete this task, you will: Attend your VETS5024 placement. Present your Case Presentation during your placement. You will have 10 minutes for this presentation. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Deferral or extension\nYou may be able to defer this exam .\nStudents are expected to attend their exam at the scheduled date, time, and location. If you are unable to attend due to exceptional circumstances, you may be eligible to apply for a deferred exam with supporting documentation. For eligibility and application information, visit my.UQ Deferring an Exam . Please note that deferred exams cannot be deferred again, so you must be available to sit your deferred exam at the allocated time.",
+      "deferral_or_extension": "You may be able to defer this exam ."
+    },
+    {
+      "id": "assessment-detail-3",
+      "title": "Veterinary Regulatory Medicine Quiz",
+      "mode": "Online",
+      "category": "Quiz",
+      "weight": "Pass/Fail",
+      "due_date": "This assessment must be completed by the end of the 3-week VETS5024 clinical rotation.",
+      "learning_outcomes_assessed": "L02, L03",
+      "task_description": "The Regulatory Medicine Module requires students to work through a series of self-directed activities. This module aims to consolidate and contextualise the legal framework in which registered veterinarians must practice, such that students understand and can practise in compliance with legal requirements. On completion of this module, students will be able to: Identify the key veterinary roles that involve legislative governance. Nominate and briefly describe the function of the Acts and other statutes associated with these roles. Based on various scenarios faced, describe specific features of how they should practise to ensure compliance with legislative requirements. Advise clients, staff and other relevant people as to how they can comply with legislative requirements. At the end of the module, students will complete an online quiz designed to assess their understanding of the material and confirm their competency for graduation. The quiz will be administered through Blackboard and graded on a Pass/Fail basis. To achieve a passing result, students must obtain a minimum score of 80% . This assessment must be completed by the end of the 3-week VETS5024 clinical rotation. Read full task description Hide full task description",
+      "assessment_security": "Open assessment: In this assessment you can use resources such as your notes, course materials, and other tools, including AI, while completing the task. The focus is not on memorising information, but on understanding, applying judgement, and demonstrating your own thinking.",
+      "submission_guidelines": "Students will complete the quiz through the VETS5024 Blackboard site.\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 28 days. Extensions are given in multiples of 24 hours.\nStudents who are unable to meet an assessment deadline due to medical, compassionate, or other exceptional circumstances may be eligible to apply for an extension. Extension applications must be submitted before the assessment due date and time . For eligibility information and how to apply, visit my.UQ Applying for an Extension.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-4",
+      "title": "Animal Health Australia Exotic Animal Disease Foundation Course",
+      "mode": "Online",
+      "category": "Quiz",
+      "weight": "Pass/Fail",
+      "due_date": "This assessment must be completed by the end of the 3-week VETS5024 clinical rotation.",
+      "learning_outcomes_assessed": "L02, L03",
+      "task_description": "The Animal Health Australia Exotic Animal Disease Module is embedded in the Regulatory Medicine Module and requires students to work through a series of self-directed activities. To ensure that all UQ BVSc (Hons) graduates have the required Emergency Animal Disease (EAD) competencies, Animal Health Australia has allowed access for students to complete the EAD Foundation online training module by following this link http://aha.canopihr.com.au . All students are required to complete both Parts 1 and 2 of these modules. Students must visit all pages and achieve 80% on the final assessment to pass the course. Multiple attempts of the final quiz (and the progressive quizzes) are permitted. On successful completion of this training, students will receive a Certificate of Completion, which must be uploaded via the VETS5024 Blackboard submission portal . Create the file as a PDF file with your name included in the file name. This assessment must be completed by the end of the 3-week VETS5024 clinical rotation. Read full task description Hide full task description",
+      "assessment_security": "Open assessment: In this assessment you can use resources such as your notes, course materials, and other tools, including AI, while completing the task. The focus is not on memorising information, but on understanding, applying judgement, and demonstrating your own thinking.",
+      "submission_guidelines": "Upload your Certificate of Completion through the submission point in Blackboard Ultra.\nBefore submitting your assessment item, please name your file in the following way:\nSMITH Bob_54329876_VETS5024_ Certificate of Completion\nStudents must download the digital receipt from the Assignment Inbox as confirmation of submission. It is the student’s responsibility to review the assignment preview and ensure the submission is successful. In the event of a Blackboard outage, students are required to notify the Course Coordinator immediately and verify the outage with ITS.\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 28 days. Extensions are given in multiples of 24 hours.\nStudents with acceptable reasons (medical or compassionate reasons or as a result of exceptional circumstances) may apply for an extension of the deadline. Information on applying for an extension can be found here: my.UQ Applying for an extension .\nExtension applications must be received by the assessment due date and time.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-5",
+      "title": "End of Semester Examination: Capstone",
+      "mode": "In-person",
+      "category": "Examination",
+      "weight": "20%",
+      "due_date": "Second End of Semester Exam Period 6/11/2027 - 20/11/2027",
+      "other_conditions": "Bring your own device, Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L01, L02, L03",
+      "task_description": "The Capstone Examination will provide a comprehensive evaluation of students’ clinical problem-solving skills, regardless of species or discipline. The exam assesses core knowledge, clinical reasoning, and the ability to diagnose and manage conditions commonly encountered during the first year of practice. The exam will include contributions from the following courses: VETS5015, VETS5020, VETS5024, VETS5028, VETS5029, and VETS5030 . Exam Structure Two parts, each containing 84 multiple-choice (MCQ) questions Each part will take approximately TWO (2) hours Questions from each course will be weighted according to the course’s unit value For sample questions, exam duration details, and the distribution of questions per section, please refer to your course Blackboard site. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "exam_details": "Planning time 10 minutes Duration 120 minutes Calculator options (In person) Casio FX82 series only or UQ approved and labelled calculator Open/closed book Closed book examination - no written materials permitted Exam platform Inspera Invigilation Invigilated in person",
+      "submission_guidelines": "Inspera Assessment\nThis demonstration highlights the most frequently utilised questions and features and is designed to help you navigate your assessment in Inspera. You may undertake the demonstration as many times as you wish. Your attempts are not tracked, and no responses will be saved or go towards your final grade. Please note, it is the student’s responsibility to ensure your exam browser is up to date prior to exams. Contact the campus library AskUs team for further assistance.\nDeferral or extension\nYou may be able to defer this exam .\nStudents are expected to attend their exam at the scheduled date, time, and location. If you are unable to attend due to exceptional circumstances, you may be eligible to apply for a deferred exam with supporting documentation. For eligibility and application information, visit my.UQ Deferring an Exam . Please note that deferred exams cannot be deferred again, so you must be available to sit your deferred exam at the allocated time.",
+      "deferral_or_extension": "You may be able to defer this exam ."
+    }
+  ],
+  "learning_resources": {
+    "library_resources": "Library resources are available on the UQ Library website .",
+    "other_course_materials": "If we've listed something under further requirement, you'll need to provide your own. Required Item Description Further Requirement Overalls x 3 To maintain biosecurity protocols between farms and for personal protection. own item needed Sun protection / heat mitigation Hat, sunscreen, large water bottle own item needed Footwear Gumboots and leather work boots own item needed Clinical Exam materials Stethoscope, small notebook and pen own item needed Laptop (appropriate to run UQ programs) Used for the Case Management Scenarios Exam and Capstone Exam own item needed",
+    "required": "Item Description Further Requirement Overalls x 3 To maintain biosecurity protocols between farms and for personal protection. own item needed Sun protection / heat mitigation Hat, sunscreen, large water bottle own item needed Footwear Gumboots and leather work boots own item needed Clinical Exam materials Stethoscope, small notebook and pen own item needed Laptop (appropriate to run UQ programs) Used for the Case Management Scenarios Exam and Capstone Exam own item needed"
+  },
+  "learning_activities": [
+    {
+      "learning_period": "Not scheduled",
+      "activity_type": "Placement",
+      "topic": "UQ VETS Gatton Production Animal Service - Clinical Internal Rotation Three weeks of structured learning and clinical placement at Production Animal Service (PAS) UQ Gatton. Investigate and manage production animal clinical cases at the UQ Gatton Campus and surrounding farms. Sub-activity: During this rotation, you will be attending in-hours and after-hours consultation at the UQ veterinary clinic and on farm. There will also be an element of structured and self-directed learning activates. Learning outcomes: L01, L02, L03, L04",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04"
+      ]
+    }
+  ],
+  "policies_and_procedures": "University policies and procedures apply to all aspects of student life. As a UQ student, you must comply with University-wide and program-specific requirements, including the: Student Code of Conduct Policy Student Integrity and Misconduct Policy and Procedure Assessment Procedure Examinations Procedure Reasonable Adjustments for Students Policy and Procedure Recording of Teaching Policy and Procedure Learn more about UQ policies on my.UQ and the Policy and Procedure Library . Use of AI in Teaching: The University is exploring careful and responsible ways to use approved AI tools to support learning and teaching at UQ. The course Blackboard site will have further information about how AI tools might be used in this course. Please be aware that it is possible that student work may be used with approved AI tools. If you have questions about this, please consult the AI Student Hub and your Blackboard site and contact your Course Coordinator if you have any further questions. You'll also need to be aware of the following policies and procedures while completing this course: Vaccinations and Immunisation Procedure Work Integrated Learning and Work Experience Policy Supporting Students' Fitness to Study Policy Learning activities"
+}

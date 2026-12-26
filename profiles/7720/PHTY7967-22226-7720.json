@@ -1,0 +1,192 @@
+{
+  "url": "https://course-profiles.uq.edu.au/course-profiles/PHTY7967-22226-7720",
+  "scraped_at": "2026-12-26T11:06:40.919358+00:00",
+  "course_code": "PHTY7967",
+  "class_code": "22226",
+  "semester_code": "7720",
+  "full_course_code": "PHTY7967-22226-7720",
+  "course_title": "Advanced clinical reasoning, injury surveillance and prevention in sport and performance",
+  "study_period": "Semester 1, 2027 (22/02/2027 - 19/06/2027)",
+  "study_level": "Postgraduate Coursework",
+  "location": "St Lucia",
+  "attendance_mode": "Online",
+  "units": "2",
+  "administrative_campus": "St Lucia",
+  "coordinating_unit": "Health & Rehab Sci School",
+  "course_description": "Advances students’ clinical reasoning and understanding of injury surveillance, injury prevention and performance optimisation in sport",
+  "requirements": {
+    "restrictions": [
+      "MPhty students only"
+    ]
+  },
+  "course_contacts": [
+    {
+      "role": "Course coordinator",
+      "name": "Associate Professor Michelle Smith",
+      "email": "m.smith5@uq.edu.au",
+      "phone": "+61 7 3365 4660"
+    }
+  ],
+  "course_staff": [
+    {
+      "role": "Guest lecturer",
+      "name": "Dr Manuela Besomi Molina",
+      "email": "m.besomimolina@uq.edu.au"
+    },
+    {
+      "role": "Guest lecturer",
+      "name": "Dr Ben Clarsen"
+    },
+    {
+      "role": "Guest lecturer",
+      "name": "Dr Shona Halson"
+    },
+    {
+      "role": "Guest lecturer",
+      "name": "Dr Carly McKay"
+    },
+    {
+      "role": "Guest lecturer",
+      "name": "Dr Andrea Mosler"
+    },
+    {
+      "role": "Guest lecturer",
+      "name": "Mr Lindsay Bull"
+    },
+    {
+      "role": "Course lecturer",
+      "name": "Associate Professor Michelle Smith",
+      "email": "m.smith5@uq.edu.au"
+    }
+  ],
+  "course_aims": "To advance students’ clinical reasoning and understanding of injury surveillance, injury prevention, injury management, and sport performance in a clinical sports and exercise physiotherapy environment.",
+  "learning_outcomes": [
+    {
+      "number": "LO1.",
+      "description": "Understand the roles and contributions of multi-disciplinary health and sport professionals in maintaining well-being, preventing and managing injuries and optimising performance in sports teams and athletes."
+    },
+    {
+      "number": "LO2.",
+      "description": "Develop accurate and comprehensive recording skills and monitoring systems to ensure safe and effective implementation of sports physiotherapy."
+    },
+    {
+      "number": "LO3.",
+      "description": "Critically analyse, reflect on and communicate injury surveillance data and injury risk management recommendations in relation to literature and requirements of sport."
+    },
+    {
+      "number": "LO4.",
+      "description": "Critically reflect on injury data, risk factors and management in relation to risk reduction and athlete performance and wellbeing in sport."
+    }
+  ],
+  "assessment_summary": [
+    {
+      "category": "Written assessment",
+      "title": "Sports Physiotherapy Coverage Injury Surveillance and Risk Management Report",
+      "weight": "50%",
+      "due_date": "7/06/2027 2:00 pm"
+    },
+    {
+      "category": "Examination",
+      "title": "Injury Surveillance and Risk Management VIVA Exam",
+      "weight": "40% Must pass",
+      "due_date": "16/06/2027 8:00 am",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Written assessment, Project",
+      "title": "Elite/Sub-elite Sports Physiotherapy Statement and Reflection",
+      "weight": "10%",
+      "due_date": "18/06/2027 2:00 pm"
+    }
+  ],
+  "assessment_details": [
+    {
+      "id": "assessment-detail-0",
+      "title": "Sports Physiotherapy Coverage Injury Surveillance and Risk Management Report",
+      "mode": "Online",
+      "category": "Written assessment",
+      "weight": "50%",
+      "due_date": "7/06/2027 2:00 pm",
+      "learning_outcomes_assessed": "L01, L02, L03, L04",
+      "task_description": "This assessment has a two parts: Injury Surveillance (Part 1) and Injury Risk Management (Part 2). Throughout the Sports Physiotherapy Coverage, students will keep written case notes (log) of athletes assessed and treated. Based on the case notes of injuries seen during the clinical Sports Physiotherapy Coverage, students will prepare an injury surveillance and risk management report. Students will use the literature/evidence to discuss their injury surveillance data and develop injury risk management strategies/recommendations for the sport they worked with. Students are required to submit a verification statement and the injury surveillance data log for their Sports Physiotherapy Coverage as Appendices to this report. The verification statement must be from the individual responsible for their role at the sports club/organisation (e.g., coach, head physiotherapist, club president, or sports performance manager). It must indicate the number of hours of contact with the sport and the nature/scope of that contact. An example of a Sports Physiotherapy Coverage Verification Statement is provided on Blackboard. The injury surveillance data log should contain a summary of the written case notes (log) of the athletes assessed and treated throughout the student's Sports Physiotherapy Coverage. An example of how you may want to consider tracking this is provided on Blackboard. Each part of this assessment has a 1500-word limit (3000 words in total for both parts). One table of injury surveillance observations within Part 1, the reference list at the end of the report, and the Appendices of the verification statement and injury surveillance data log are not included in the word count. In-text references are included in the word limit. Under no circumstances should identifiable clinical information be uploaded to open or external AI platforms, as it is unethical and irresponsible. Given this assessment is related to a placement with clinical information please see more information on use of AI in student placements under additional assessment information. Read full task description Hide full task description",
+      "assessment_security": "Open assessment: In this assessment you can use resources such as your notes, course materials, and other tools, including AI, while completing the task. The focus is not on memorising information, but on understanding, applying judgement, and demonstrating your own thinking.",
+      "submission_guidelines": "This assessment is submitted via Blackboard.\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 14 days. Extensions are given in multiples of 24 hours.\nLate submission\nA penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "A penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "ai_statement": "This assessment has a two parts: Injury Surveillance (Part 1) and Injury Risk Management (Part 2). Throughout the Sports Physiotherapy Coverage, students will keep written case notes (log) of athletes assessed and treated. Based on the case notes of injuries seen during the clinical Sports Physiotherapy Coverage, students will prepare an injury surveillance and risk management report. Students will use the literature/evidence to discuss their injury surveillance data and develop injury risk management strategies/recommendations for the sport they worked with. Students are required to submit a verification statement and the injury surveillance data log for their Sports Physiotherapy Coverage as Appendices to this report. The verification statement must be from the individual responsible for their role at the sports club/organisation (e.g., coach, head physiotherapist, club president, or sports performance manager). It must indicate the number of hours of contact with the sport and the nature/scope of that contact. An example of a Sports Physiotherapy Coverage Verification Statement is provided on Blackboard. The injury surveillance data log should contain a summary of the written case notes (log) of the athletes assessed and treated throughout the student's Sports Physiotherapy Coverage. An example of how you may want to consider tracking this is provided on Blackboard. Each part of this assessment has a 1500-word limit (3000 words in total for both parts). One table of injury surveillance observations within Part 1, the reference list at the end of the report, and the Appendices of the verification statement and injury surveillance data log are not included in the word count. In-text references are included in the word limit. Under no circumstances should identifiable clinical information be uploaded to open or external AI platforms, as it is unethical and irresponsible. Given this assessment is related to a placement with clinical information please see more information on use of AI in student placements under additional assessment information. Read full task description Hide full task description\nUnder no circumstances should identifiable clinical information be uploaded to open or external AI platforms, as it is unethical and irresponsible. Given this assessment is related to a placement with clinical information please see more information on use of AI in student placements under additional assessment information."
+    },
+    {
+      "id": "assessment-detail-1",
+      "title": "Injury Surveillance and Risk Management VIVA Exam",
+      "mode": "Online",
+      "category": "Examination",
+      "weight": "40% Must pass",
+      "due_date": "16/06/2027 8:00 am",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L01, L02, L03, L04",
+      "task_description": "The student will deliver a 5-minute PowerPoint presentation that summarises their data-based injury surveillance findings and risk management recommendations associated with their Sports Physiotherapy Coverage. The presentation should be delivered with the club stakeholders as the target audience. The presentation will be followed by 5 minutes of questions from an examiner. The mark for the Injury Surveillance and Risk Management VIVA Exam must be a passing grade (60% or higher) to pass the course. When a student is required to complete an oral or practical assessment item worth 20% or more, the performance will be recorded and retained per Appendix 1. ( Assessment Procedure (95) ) This assessment task is to be completed in-person. The use of generative Artificial Intelligence (AI) or Machine Translation (MT) tools will not be permitted. Any attempted use of AI or MT may constitute student misconduct under the Student Code of Conduct. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "exam_details": "Planning time no planning time minutes Duration 15 minutes Calculator options Any calculator permitted Open/closed book Closed book examination - no written materials permitted Exam platform Other Invigilation Not invigilated",
+      "submission_guidelines": "Deferral or extension\nYou may be able to defer this exam .",
+      "deferral_or_extension": "You may be able to defer this exam .",
+      "ai_statement": "The student will deliver a 5-minute PowerPoint presentation that summarises their data-based injury surveillance findings and risk management recommendations associated with their Sports Physiotherapy Coverage. The presentation should be delivered with the club stakeholders as the target audience. The presentation will be followed by 5 minutes of questions from an examiner. The mark for the Injury Surveillance and Risk Management VIVA Exam must be a passing grade (60% or higher) to pass the course. When a student is required to complete an oral or practical assessment item worth 20% or more, the performance will be recorded and retained per Appendix 1. ( Assessment Procedure (95) ) This assessment task is to be completed in-person. The use of generative Artificial Intelligence (AI) or Machine Translation (MT) tools will not be permitted. Any attempted use of AI or MT may constitute student misconduct under the Student Code of Conduct. Read full task description Hide full task description\nThis assessment task is to be completed in-person. The use of generative Artificial Intelligence (AI) or Machine Translation (MT) tools will not be permitted. Any attempted use of AI or MT may constitute student misconduct under the Student Code of Conduct.",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-2",
+      "title": "Elite/Sub-elite Sports Physiotherapy Statement and Reflection",
+      "mode": "Online",
+      "category": "Written assessment, Project",
+      "weight": "10%",
+      "due_date": "18/06/2027 2:00 pm",
+      "learning_outcomes_assessed": "L01, L04",
+      "task_description": "Part 1: Sports Physiotherapy Clinical Placement statement Students are required to write a Sports Physiotherapy Clinical Placement statement outlining the hours completed during their elite/sub-elite sports physiotherapy clinical placement and what the experience involved. The statement should not exceed 200 words . Part 2: Self-reflection Students will write a self-reflection on their experience and learnings undertaking the elite/sub-elite Sports Physiotherapy Clinical Placement. The self-reflection has a 500-word limit. Under no circumstances should identifiable clinical information be uploaded to open or external AI platforms, as it is unethical and irresponsible. Given this assessment is related to a placement with clinical information please see more information on use of AI in student placements under additional assessment information Read full task description Hide full task description",
+      "assessment_security": "Open assessment: In this assessment you can use resources such as your notes, course materials, and other tools, including AI, while completing the task. The focus is not on memorising information, but on understanding, applying judgement, and demonstrating your own thinking.",
+      "submission_guidelines": "This assessment is submitted via Blackboard.\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 14 days. Extensions are given in multiples of 24 hours.\nLate submission\nA penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "A penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "ai_statement": "Part 1: Sports Physiotherapy Clinical Placement statement Students are required to write a Sports Physiotherapy Clinical Placement statement outlining the hours completed during their elite/sub-elite sports physiotherapy clinical placement and what the experience involved. The statement should not exceed 200 words . Part 2: Self-reflection Students will write a self-reflection on their experience and learnings undertaking the elite/sub-elite Sports Physiotherapy Clinical Placement. The self-reflection has a 500-word limit. Under no circumstances should identifiable clinical information be uploaded to open or external AI platforms, as it is unethical and irresponsible. Given this assessment is related to a placement with clinical information please see more information on use of AI in student placements under additional assessment information Read full task description Hide full task description\nUnder no circumstances should identifiable clinical information be uploaded to open or external AI platforms, as it is unethical and irresponsible. Given this assessment is related to a placement with clinical information please see more information on use of AI in student placements under additional assessment information"
+    }
+  ],
+  "learning_resources": {
+    "library_resources": "Library resources are available on the UQ Library website ."
+  },
+  "learning_activities": [
+    {
+      "learning_period": "Not scheduled",
+      "activity_type": "Fieldwork",
+      "topic": "Sports Physiotherapy Coverage Students provide clinical Sports Physiotherapy Coverage for a sports team/club of their choice through a season, part of a season, or series of events to accumulate 50 hours of Sports Physiotherapy Coverage. Learning outcomes: L01, L02, L03, L04",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04"
+      ]
+    },
+    {
+      "learning_period": "Multiple weeks From Week 1 To Week 13 (22 Feb - 30 May)",
+      "activity_type": "Placement",
+      "topic": "Elite/Sub-elite Sports Physiotherapy Clinical Placement Students work with/observe a Sports and Exercise Physiotherapist who is providing sports physiotherapy services to an elite/sub-elite sporting club/team or elite/sub-elite athletes to accumulate 25 hours. Learning outcomes: L01, L04",
+      "learning_outcomes": [
+        "L01",
+        "L04"
+      ]
+    },
+    {
+      "learning_period": "Multiple weeks From Week 3 To Week 12 (08 Mar - 23 May)",
+      "activity_type": "Lecture",
+      "topic": "Online lecture series Students will watch a series of online lectures on topics in sports and exercise physiotherapy including injury surveillance, injury prevention, screening, workload monitoring, return to sport and recovery. Learning outcomes: L01, L02, L03, L04",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04"
+      ]
+    }
+  ],
+  "policies_and_procedures": "University policies and procedures apply to all aspects of student life. As a UQ student, you must comply with University-wide and program-specific requirements, including the: Student Code of Conduct Policy Student Integrity and Misconduct Policy and Procedure Assessment Procedure Examinations Procedure Reasonable Adjustments for Students Policy and Procedure Recording of Teaching Policy and Procedure Learn more about UQ policies on my.UQ and the Policy and Procedure Library . Use of AI in Teaching: The University is exploring careful and responsible ways to use approved AI tools to support learning and teaching at UQ. The course Blackboard site will have further information about how AI tools might be used in this course. Please be aware that it is possible that student work may be used with approved AI tools. If you have questions about this, please consult the AI Student Hub and your Blackboard site and contact your Course Coordinator if you have any further questions. School guidelines Your school has additional guidelines you'll need to follow for this course: Resources for Current Students Course guidelines Supporting Students' Fitness to Study Policy Supporting Students' Fitness to Study Procedure Supporting Students' Fitness to Study Guidelines. Physiotherapy inherent requirements Learning activities"
+}

@@ -1,0 +1,245 @@
+{
+  "url": "https://course-profiles.uq.edu.au/course-profiles/DENT7316-20011-7720",
+  "scraped_at": "2026-12-26T11:05:51.613202+00:00",
+  "course_code": "DENT7316",
+  "class_code": "20011",
+  "semester_code": "7720",
+  "full_course_code": "DENT7316-20011-7720",
+  "course_title": "Clinical Dentistry IIB",
+  "study_period": "Semester 1, 2027 (11/01/2027 - 19/06/2027)",
+  "study_level": "Postgraduate Coursework",
+  "location": "Herston",
+  "attendance_mode": "In Person",
+  "units": "2",
+  "administrative_campus": "Herston",
+  "coordinating_unit": "Dentistry School",
+  "course_description": "This course develops skills in the provision of comprehensive oral care for adult patients with increasingly complex needs. While maintaining competencies previously achieved students will acquire and consolidate new skills in assessment, recognition and diagnosis of a broad range of dental and oral conditions, comprehensive oral care planning including referrals, preventive oral health care, periodontal care, intra-coronal restorations, oral surgery and dental analgesia for patients with moderately complex general dental needs.",
+  "requirements": {
+    "restrictions": [
+      "Restricted to students enrolled in the DDM program only."
+    ]
+  },
+  "course_contacts": [
+    {
+      "role": "Course coordinator",
+      "name": "Dr Hisham Mohammed",
+      "email": "h.mohammed@uq.edu.au"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Dr Hisham Mohammed",
+      "email": "h.mohammed@uq.edu.au"
+    }
+  ],
+  "course_staff": [
+    {
+      "role": "Lecturer",
+      "name": "Dr Terence Alexander"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Dr Amiel Cassidy"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Dr Maryam Jessri"
+    },
+    {
+      "role": "Lecturer",
+      "name": "Dr Sadaf Rizwan"
+    }
+  ],
+  "timetable": "The timetable for this course is available on the\nUQ Public Timetable\n.",
+  "course_aims": "This course aims to build on the knowledge, skills and understanding gained through the program to provide comprehensive oral care for adult patients with moderately complex general dental needs. Students will acquire and consolidate new skills in assessment, recognition and diagnosis of a broad range of dental and oral conditions (including Dento-maxillofacial Radiology).",
+  "learning_outcomes": [
+    {
+      "number": "LO1.",
+      "description": "Efficiently conduct patient histories, comprehensive oral examinations and accurately recognise and diagnose a broad range of conditions of the oral cavity and proximate structures."
+    },
+    {
+      "number": "LO2.",
+      "description": "Implement clinical reasoning and judgement skills to facilitate comprehensive oral care planning, considering individual patient's expectations and needs."
+    },
+    {
+      "number": "LO3.",
+      "description": "Apply scientific evidence to justify the design of comprehensive oral care plans (including referrals) to manage individuals diagnosed with conditions of the oral cavity and proximate structures."
+    },
+    {
+      "number": "LO4.",
+      "description": "Critically appraise preventive care programs to improve and maintain oral health and to minimise risk of future disease in individuals diagnosed with dental caries, non-carious tooth surface loss and/or periodontal disease."
+    },
+    {
+      "number": "LO5.",
+      "description": "Evaluate principles of minimum intervention to cavity preparations for intra-coronal restorations and the management of carious and non-carious disease of dental hard tissue."
+    },
+    {
+      "number": "LO6.",
+      "description": "Demonstrate clinical skills to debride teeth efficiently and effectively for patients with varying degrees of periodontal disease (PSR ≥ 4)."
+    },
+    {
+      "number": "LO7.",
+      "description": "Implement strategies for mitigating potential challenges of differences in cultural values and behaviours from diverse social and cultural backgrounds in mainstream clinical dental practice."
+    },
+    {
+      "number": "LO8.",
+      "description": "Employ critical reflection to experiential learning in the clinical environment, recognising advances in personal knowledge, understanding and clinical ability."
+    },
+    {
+      "number": "LO9.",
+      "description": "Demonstrate exemplary verbal communication with patients, carers, clinical staff and peers, and create accurate written communication."
+    }
+  ],
+  "assessment_summary": [
+    {
+      "category": "Quiz",
+      "title": "Mid-semester Quiz",
+      "weight": "15%",
+      "due_date": "22/02/2027; Further details regarding the mid-semester quiz, including the due time, will be announced on Blackboard."
+    },
+    {
+      "category": "Presentation",
+      "title": "Periodontal Case Presentation",
+      "weight": "35% Must Pass",
+      "due_date": "10/05/2027 - 20/05/2027",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Examination",
+      "title": "End of Semester Examination",
+      "weight": "50% Must Pass",
+      "due_date": "End of Semester Exam Period; 5/06/2027 - 19/06/2027",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Progressive assessment",
+      "title": "Clinical Practice Performance Portfolio",
+      "weight": "Pass/Fail Must Pass",
+      "due_date": "11/01/2027 - 28/05/2027",
+      "conditions": [
+        "Hurdle"
+      ]
+    }
+  ],
+  "assessment_details": [
+    {
+      "id": "assessment-detail-0",
+      "title": "Mid-semester Quiz",
+      "mode": "In-person",
+      "category": "Quiz",
+      "weight": "15%",
+      "due_date": "22/02/2027 Further details regarding the mid-semester quiz, including the due time, will be announced on Blackboard.",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L02, L03, L04, L05",
+      "task_description": "The mid-semester quiz is designed to assess students’ understanding and application of the knowledge acquired throughout the course. The assessment may include a combination of multiple-choice questions and short-answer questions, covering key concepts, principles, and clinical applications discussed during lectures and other learning activities. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Deferral or extension\nYou may be able to defer this exam .",
+      "deferral_or_extension": "You may be able to defer this exam ."
+    },
+    {
+      "id": "assessment-detail-1",
+      "title": "Periodontal Case Presentation",
+      "mode": "In-person, Online",
+      "category": "Presentation",
+      "weight": "35% Must Pass",
+      "due_date": "10/05/2027 - 20/05/2027",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L01, L02, L03, L04, L08",
+      "task_description": "This assessment evaluates students' ability to assess, diagnose, treat, and review a periodontal case using evidence-based clinical reasoning. Students will present a comprehensive case that includes completed treatment and critical reflection. This is a MUST PASS assessment item. The pass mark is 50%. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "For further information, including instructions for the periodontal case selection and specific due dates, please see the Blackboard Task Sheet for this assessment item.\nDeferral or extension\nYou may be able to defer this exam .\nLate submission\nA penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "deferral_or_extension": "You may be able to defer this exam .",
+      "late_submission": "A penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-2",
+      "title": "End of Semester Examination",
+      "mode": "In-person",
+      "category": "Examination",
+      "weight": "50% Must Pass",
+      "due_date": "End of Semester Exam Period 5/06/2027 - 19/06/2027",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L02, L03, L04, L05, L07",
+      "task_description": "The end of semester examination is a MUST PASS examination during the examination period. The examination may be structured to include multiple choice, short-answer questions, case scenarios and long-answer questions on specialised dental subjects. The examination assesses knowledge and understanding across all course materials, including lecture content, textbook material, research articles, and relevant clinical material. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "exam_details": "Planning time 10 minutes Duration 60 minutes Calculator options No calculators permitted Open/closed book Closed book examination - no written materials permitted Exam platform Inspera Invigilation Invigilated in person",
+      "submission_guidelines": "Deferral or extension\nYou may be able to defer this exam .",
+      "deferral_or_extension": "You may be able to defer this exam .",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-3",
+      "title": "Clinical Practice Performance Portfolio",
+      "mode": "In-person",
+      "category": "Progressive assessment",
+      "weight": "Pass/Fail Must Pass",
+      "due_date": "11/01/2027 - 28/05/2027",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L01, L02, L03, L04, L05, L06, L07, L08, L09",
+      "task_description": "For further information, including instructions for each part and specific due dates, please see the Blackboard Task Sheet for this assessment item. In this task, students are required to complete and submit a Clinical Practice Portfolio over the course of the semester, in order to document clinical performance within the patient clinic. Students must complete the portfolio for ALL clinical, dental assisting, fail to attend, and observational sessions. It consists of multiple ‘parts’ that all contribute to an overall ‘Pass’ or ‘Fail’ for the assessment at the end of the semester. This is a hurdle requirement and must be passed to progress throughout the Doctor of Dental Medicine. SUPPLEMENTARY ASSESSMENT : In accordance with PPL Assessment Procedure Section 3 Part J, supplementary assessment will NOT be available for clinical practice performance (portfolio) as professional competencies are developed through practicums delivered over an extended number of weeks throughout the Semester. There is NO resubmission or resit option available for this assessment. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Deferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 7 days. Extensions are given in multiples of 24 hours.\nLate submission\nYou will receive a mark of 0 if this assessment is submitted late .\nA late or non-submission will result in 100% penalty of the mark and therefore a fail for the assessment task.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "You will receive a mark of 0 if this assessment is submitted late .",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    }
+  ],
+  "learning_resources": {
+    "library_resources": "Library resources are available on the UQ Library website ."
+  },
+  "learning_activities": [
+    {
+      "learning_period": "Multiple weeks From Week 1 To Week 19 (11 Jan - 30 May)",
+      "activity_type": "Placement",
+      "topic": "Clinical learning, peer clinics and observation Learning outcomes: L01, L02, L03, L04, L05, L06, L07, L08, L09",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05",
+        "L06",
+        "L07",
+        "L08",
+        "L09"
+      ]
+    },
+    {
+      "learning_period": "Multiple weeks From Week 1 To Week 19 (11 Jan - 30 May)",
+      "activity_type": "Not Timetabled",
+      "topic": "Self Directed Learning Learning outcomes: L02, L03, L04, L05, L07, L08",
+      "learning_outcomes": [
+        "L02",
+        "L03",
+        "L04",
+        "L05",
+        "L07",
+        "L08"
+      ]
+    },
+    {
+      "learning_period": "Multiple weeks From Week 1 To Week 19 (11 Jan - 30 May)",
+      "activity_type": "Lecture",
+      "topic": "Lectures Learning outcomes: L02, L03, L04, L05, L07, L08",
+      "learning_outcomes": [
+        "L02",
+        "L03",
+        "L04",
+        "L05",
+        "L07",
+        "L08"
+      ]
+    }
+  ],
+  "policies_and_procedures": "University policies and procedures apply to all aspects of student life. As a UQ student, you must comply with University-wide and program-specific requirements, including the: Student Code of Conduct Policy Student Integrity and Misconduct Policy and Procedure Assessment Procedure Examinations Procedure Reasonable Adjustments for Students Policy and Procedure Recording of Teaching Policy and Procedure Learn more about UQ policies on my.UQ and the Policy and Procedure Library . Use of AI in Teaching: The University is exploring careful and responsible ways to use approved AI tools to support learning and teaching at UQ. The course Blackboard site will have further information about how AI tools might be used in this course. Please be aware that it is possible that student work may be used with approved AI tools. If you have questions about this, please consult the AI Student Hub and your Blackboard site and contact your Course Coordinator if you have any further questions. You'll also need to be aware of the following policies and procedures while completing this course: Working with Children Policy Occupational Health and Safety in the Laboratory Guideline Vaccinations and Immunisation Procedure Work Integrated Learning and Work Experience Policy Incidental Student Fees and Charges Procedure Supporting Students' Fitness to Study Policy School guidelines Your school has additional guidelines you'll need to follow for this course: School of Dentistry Information for Students Learning activities"
+}
