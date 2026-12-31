@@ -1,7 +1,7 @@
 {
   "_metadata": {
     "description": "UQBS Assurance of Learning status overlay, mirrored from the AoL register",
-    "last_updated": "2026-11-12 19:02",
+    "last_updated": "2026-12-31 19:01",
     "generated_from": "taxonomy/aol-template.csv",
     "status_order": [
       "na",
@@ -552,12 +552,6 @@
           "status": "active"
         },
         {
-          "course_code": "ACCT2113",
-          "ga": "GA2",
-          "assessment_title": "",
-          "status": "identified"
-        },
-        {
           "course_code": "ACCT3101",
           "ga": "GA6",
           "assessment_title": "Group Assignment",
@@ -586,58 +580,10 @@
           "rubric_url": "https://uq.sharepoint.com/teams/bs3u7kls/Shared%20Documents/Curriculum%20Uplift%20and%20New%20Course%20Development/01.%20Assurance%20of%20Learning%20(AoL)/4.%20AoL%20(Sean)/ACCT3106/Stage2%20ACCT3106%20A2%20-%20AoLRubricDRAFT.docx"
         },
         {
-          "course_code": "ACCT7102",
-          "ga": "GA5",
-          "assessment_title": "A2 Individual Case Study Assignment",
-          "status": "built_awaiting_coordinator"
-        },
-        {
-          "course_code": "ACCT7103",
-          "ga": "GA6",
-          "assessment_title": "A2 Case Study: Audit Planning and testing",
-          "status": "approved_not_installed"
-        },
-        {
-          "course_code": "ACCT7104",
-          "ga": "GA2",
-          "assessment_title": "A1, A2, A3 Case Study",
-          "status": "identified"
-        },
-        {
-          "course_code": "ACCT7106",
-          "ga": "GA2",
-          "assessment_title": "A1, A2 Financial Statement Analysis Project - Part 1",
-          "status": "identified"
-        },
-        {
           "course_code": "ACCT7107",
           "ga": "GA1",
           "assessment_title": "A2 Case Study",
           "status": "approved_not_installed"
-        },
-        {
-          "course_code": "ADVT7506",
-          "ga": "GA2",
-          "assessment_title": "A1: Consumer Insight Analysis Report",
-          "status": "identified"
-        },
-        {
-          "course_code": "ADVT7506",
-          "ga": "GA5",
-          "assessment_title": "A2: Advertising Campaign Pitch Project (Group)",
-          "status": "rubric_in_dev"
-        },
-        {
-          "course_code": "ADVT7512",
-          "ga": "GA3",
-          "assessment_title": "A3 (A): AI-Assisted Omnichannel Media Plan (Group)",
-          "status": "identified"
-        },
-        {
-          "course_code": "ADVT7513",
-          "ga": "GA6",
-          "assessment_title": "A2, A3",
-          "status": "identified"
         },
         {
           "course_code": "BISM1201",
@@ -645,18 +591,6 @@
           "assessment_title": "A1 IS Analysis Report (individual)",
           "status": "approved_not_installed",
           "rubric_url": "https://uq.sharepoint.com/teams/bs3u7kls/Shared%20Documents/Curriculum%20Uplift%20and%20New%20Course%20Development/01.%20Assurance%20of%20Learning%20(AoL)/4.%20AoL%20(Sean)/BISM1201/BISM1201_A1_Rubric_GA2_v2.docx"
-        },
-        {
-          "course_code": "BISM1210",
-          "ga": "",
-          "assessment_title": "",
-          "status": "tbd"
-        },
-        {
-          "course_code": "BISM1220",
-          "ga": "",
-          "assessment_title": "",
-          "status": "tbd"
         },
         {
           "course_code": "BISM2202",
@@ -690,18 +624,6 @@
           "status": "active"
         },
         {
-          "course_code": "BISM3206",
-          "ga": "GA1",
-          "assessment_title": "",
-          "status": "identified"
-        },
-        {
-          "course_code": "BISM3222",
-          "ga": "GA6",
-          "assessment_title": "",
-          "status": "approved_not_installed"
-        },
-        {
           "course_code": "BISM7206",
           "ga": "GA3",
           "assessment_title": "A2 Database Design",
@@ -728,22 +650,10 @@
           "status": "active"
         },
         {
-          "course_code": "BISM7217",
-          "ga": "GA1",
-          "assessment_title": "A1, A2, A3 ML Mastery Quizzes",
-          "status": "identified"
-        },
-        {
           "course_code": "BISM7233",
           "ga": "GA2",
           "assessment_title": "A2 Business Analytics Case",
           "status": "approved_not_installed"
-        },
-        {
-          "course_code": "BISM7255",
-          "ga": "GA4",
-          "assessment_title": "",
-          "status": "tbd"
         },
         {
           "course_code": "BSAN2201",
@@ -759,28 +669,10 @@
           "status": "active"
         },
         {
-          "course_code": "BSAN3210",
-          "ga": "GA5",
-          "assessment_title": "",
-          "status": "identified"
-        },
-        {
           "course_code": "BSAN3212",
           "ga": "GA6",
           "assessment_title": "A1",
           "status": "active"
-        },
-        {
-          "course_code": "BSAN4201",
-          "ga": "GA3",
-          "assessment_title": "",
-          "status": "identified"
-        },
-        {
-          "course_code": "BSAN4204",
-          "ga": "GA5",
-          "assessment_title": "",
-          "status": "identified"
         },
         {
           "course_code": "BSAN7206",
@@ -809,48 +701,6 @@
           "assessment_title": "A3 Reflective Report (20%)",
           "status": "awaiting_ld_check",
           "rubric_url": "https://uq.sharepoint.com/teams/bs3u7kls/Shared%20Documents/Curriculum%20Uplift%20and%20New%20Course%20Development/01.%20Assurance%20of%20Learning%20(AoL)/4.%20AoL%20(Sean)/BSAN7209/BSAN7209_A3_Rubric.pdf"
-        },
-        {
-          "course_code": "BSAN7211",
-          "ga": "GA1",
-          "assessment_title": "",
-          "status": "identified"
-        },
-        {
-          "course_code": "BSAN7212",
-          "ga": "GA1",
-          "assessment_title": "",
-          "status": "identified"
-        },
-        {
-          "course_code": "BSAN7213",
-          "ga": "GA2",
-          "assessment_title": "",
-          "status": "identified"
-        },
-        {
-          "course_code": "BSAN7215",
-          "ga": "GA2",
-          "assessment_title": "",
-          "status": "identified"
-        },
-        {
-          "course_code": "DECO1100",
-          "ga": "",
-          "assessment_title": "",
-          "status": "na"
-        },
-        {
-          "course_code": "ECON1011",
-          "ga": "",
-          "assessment_title": "",
-          "status": "na"
-        },
-        {
-          "course_code": "ECON2060",
-          "ga": "",
-          "assessment_title": "",
-          "status": "na"
         },
         {
           "course_code": "EIBS7302",
@@ -935,59 +785,11 @@
           "rubric_url": "https://uq.sharepoint.com/teams/bs3u7kls/Shared%20Documents/Curriculum%20Uplift%20and%20New%20Course%20Development/01.%20Assurance%20of%20Learning%20(AoL)/4.%20AoL%20(Sean)/FINM2415/FINM2415-Group%20Assignment-Marking%20Rubric.pdf"
         },
         {
-          "course_code": "FINM2416",
-          "ga": "GA2",
-          "assessment_title": "A2 Equity Valuation and Portfolio Simulation",
-          "status": "identified"
-        },
-        {
-          "course_code": "FINM3403",
-          "ga": "GA3",
-          "assessment_title": "A2 Case Study - Assignment",
-          "status": "identified"
-        },
-        {
-          "course_code": "FINM3404",
-          "ga": "GA5",
-          "assessment_title": "A1 In-Semester Exam",
-          "status": "identified"
-        },
-        {
           "course_code": "FINM3405",
           "ga": "GA2",
           "assessment_title": "A2 Case Study, groupwork (30%)",
           "status": "approved_not_installed",
           "rubric_url": "https://uq.sharepoint.com/teams/bs3u7kls/Shared%20Documents/Curriculum%20Uplift%20and%20New%20Course%20Development/01.%20Assurance%20of%20Learning%20(AoL)/4.%20AoL%20(Sean)/FINM3405/Group%20Assignment%20Marking%20Rubric.pdf"
-        },
-        {
-          "course_code": "FINM3406",
-          "ga": "GA6",
-          "assessment_title": "A2 Group Report - Evaluation of Real Estate Project",
-          "status": "identified"
-        },
-        {
-          "course_code": "FINM3407",
-          "ga": "GA1",
-          "assessment_title": "A1, A3 In-Semester Exam (TBC - waiting for School Approval for Saturday Exam. More details will be shared)",
-          "status": "built_awaiting_coordinator"
-        },
-        {
-          "course_code": "FINM3414",
-          "ga": "GA2",
-          "assessment_title": "",
-          "status": "identified"
-        },
-        {
-          "course_code": "FINM7105",
-          "ga": "GA2",
-          "assessment_title": "A1 A1: Report and Trading Game Simulation",
-          "status": "rubric_in_dev"
-        },
-        {
-          "course_code": "FINM7105",
-          "ga": "GA3",
-          "assessment_title": "",
-          "status": "approved_not_installed"
         },
         {
           "course_code": "FINM7106",
@@ -1002,24 +804,6 @@
           "assessment_title": "A3 Case Study Assignment",
           "status": "approved_not_installed",
           "rubric_url": "https://uq.sharepoint.com/teams/bs3u7kls/Shared%20Documents/Curriculum%20Uplift%20and%20New%20Course%20Development/01.%20Assurance%20of%20Learning%20(AoL)/4.%20AoL%20(Sean)/FINM7402/2%20FINM7402%20Marking%20Rubric.pdf"
-        },
-        {
-          "course_code": "FINM7403",
-          "ga": "GA3",
-          "assessment_title": "A2 Group Presentations and Reflection",
-          "status": "identified"
-        },
-        {
-          "course_code": "FINM7405",
-          "ga": "GA3",
-          "assessment_title": "A2 Trading Game",
-          "status": "identified"
-        },
-        {
-          "course_code": "FINM7406",
-          "ga": "GA5",
-          "assessment_title": "A2 Individual Project",
-          "status": "identified"
         },
         {
           "course_code": "FINM7407",
@@ -1069,12 +853,6 @@
           "assessment_title": "A2: Leadership Analysis and Self-Evaluation (40%)",
           "status": "active",
           "rubric_url": "https://uq.sharepoint.com/teams/bs3u7kls/Shared%20Documents/Curriculum%20Uplift%20and%20New%20Course%20Development/01.%20Assurance%20of%20Learning%20(AoL)/4.%20AoL%20(Sean)/HOSP7053/HOSP7053_A2_Rubric_GA6.docx"
-        },
-        {
-          "course_code": "IBUS2301",
-          "ga": "GA1",
-          "assessment_title": "A3 Case Study",
-          "status": "approved_not_installed"
         },
         {
           "course_code": "IBUS2301",
@@ -1129,18 +907,6 @@
           "status": "active"
         },
         {
-          "course_code": "IBUS7306",
-          "ga": "GA2",
-          "assessment_title": "A2 Innovation in Global Business Systems using Teaming and Design Thinking",
-          "status": "identified"
-        },
-        {
-          "course_code": "IBUS7306",
-          "ga": "GA5",
-          "assessment_title": "A1, A2 Wicked Debates",
-          "status": "identified"
-        },
-        {
           "course_code": "IBUS7312",
           "ga": "GA1",
           "assessment_title": "A2 Reflective Essay",
@@ -1166,18 +932,6 @@
           "status": "active"
         },
         {
-          "course_code": "IBUS7322",
-          "ga": "GA3",
-          "assessment_title": "A2 International Service Operations Team Oral Presentation",
-          "status": "identified"
-        },
-        {
-          "course_code": "LAWS1100",
-          "ga": "",
-          "assessment_title": "",
-          "status": "na"
-        },
-        {
           "course_code": "MGTS1301",
           "ga": "GA4",
           "assessment_title": "Final Exam",
@@ -1199,12 +953,6 @@
           "rubric_url": "https://uq.sharepoint.com/teams/bs3u7kls/Shared%20Documents/Curriculum%20Uplift%20and%20New%20Course%20Development/01.%20Assurance%20of%20Learning%20(AoL)/4.%20AoL%20(Sean)/MGTS1601/MGTS1601_A2_Rubric_GA5.docx"
         },
         {
-          "course_code": "MGTS2301",
-          "ga": "GA1",
-          "assessment_title": "A1 Assessment 1: In-Semester Examination",
-          "status": "identified"
-        },
-        {
           "course_code": "MGTS2604",
           "ga": "GA1",
           "assessment_title": "A1: Research Essay",
@@ -1220,34 +968,10 @@
         },
         {
           "course_code": "MGTS2607",
-          "ga": "",
-          "assessment_title": "",
-          "status": "tbd"
-        },
-        {
-          "course_code": "MGTS2607",
           "ga": "GA4",
           "assessment_title": "A2: Indigenous Reflection (10%), in-class and secure",
           "status": "active",
           "rubric_url": "https://uq.sharepoint.com/teams/bs3u7kls/Shared%20Documents/Curriculum%20Uplift%20and%20New%20Course%20Development/01.%20Assurance%20of%20Learning%20(AoL)/4.%20AoL%20(Sean)/MGTS2607/MGTS2607_A2_Rubric_GA4.docx"
-        },
-        {
-          "course_code": "MGTS2609",
-          "ga": "GA1",
-          "assessment_title": "A2",
-          "status": "identified"
-        },
-        {
-          "course_code": "MGTS2609",
-          "ga": "GA2",
-          "assessment_title": "A1",
-          "status": "identified"
-        },
-        {
-          "course_code": "MGTS3301",
-          "ga": "GA6",
-          "assessment_title": "A3 Self as Strategist",
-          "status": "approved_not_installed"
         },
         {
           "course_code": "MGTS3602",
@@ -1263,24 +987,6 @@
           "status": "identified"
         },
         {
-          "course_code": "MGTS3603",
-          "ga": "",
-          "assessment_title": "",
-          "status": "tbd"
-        },
-        {
-          "course_code": "MGTS3605",
-          "ga": "",
-          "assessment_title": "",
-          "status": "tbd"
-        },
-        {
-          "course_code": "MGTS3606",
-          "ga": "GA4",
-          "assessment_title": "A4 Cultural Agility Development Portfolio",
-          "status": "rubric_in_dev"
-        },
-        {
           "course_code": "MGTS3606",
           "ga": "GA5",
           "assessment_title": "A3 Global Mobility Pitch",
@@ -1294,35 +1000,11 @@
           "rubric_url": "https://uq.sharepoint.com/teams/bs3u7kls/Shared%20Documents/Curriculum%20Uplift%20and%20New%20Course%20Development/01.%20Assurance%20of%20Learning%20(AoL)/4.%20AoL%20(Sean)/MGTS3609/MGTS3609%20A2%20Groupwork%20RUBRIC.docx"
         },
         {
-          "course_code": "MGTS3610",
-          "ga": "",
-          "assessment_title": "",
-          "status": "tbd"
-        },
-        {
           "course_code": "MGTS4602",
           "ga": "GA6",
           "assessment_title": "A2: Four Frames Individual Report",
           "status": "active",
           "rubric_url": "https://uq.sharepoint.com/teams/bs3u7kls/Shared%20Documents/Curriculum%20Uplift%20and%20New%20Course%20Development/01.%20Assurance%20of%20Learning%20(AoL)/4.%20AoL%20(Sean)/MGTS4602/MGTS4602_A2_Rubric_GA6%20(1).docx"
-        },
-        {
-          "course_code": "MGTS7303",
-          "ga": "GA1",
-          "assessment_title": "A3 Reflection",
-          "status": "identified"
-        },
-        {
-          "course_code": "MGTS7303",
-          "ga": "GA3",
-          "assessment_title": "A2 Business Simulation of Strategic Choice",
-          "status": "identified"
-        },
-        {
-          "course_code": "MGTS7309",
-          "ga": "GA3",
-          "assessment_title": "A1 Case Studies",
-          "status": "identified"
         },
         {
           "course_code": "MGTS7329",
@@ -1352,12 +1034,6 @@
         },
         {
           "course_code": "MGTS7527",
-          "ga": "GA4",
-          "assessment_title": "A3 Stakeholder Presentation",
-          "status": "rubric_in_dev"
-        },
-        {
-          "course_code": "MGTS7527",
           "ga": "GA6",
           "assessment_title": "A4 Reflection Report",
           "status": "active"
@@ -1378,13 +1054,6 @@
         },
         {
           "course_code": "MGTS7603",
-          "ga": "GA1",
-          "assessment_title": "A1: In-Seminar Case Study (15%)",
-          "status": "built_awaiting_coordinator",
-          "rubric_url": "https://uq.sharepoint.com/teams/bs3u7kls/Shared%20Documents/Curriculum%20Uplift%20and%20New%20Course%20Development/01.%20Assurance%20of%20Learning%20(AoL)/4.%20AoL%20(Sean)/MGTS7603/MGTS7603_A1_Rubric_GA1.docx"
-        },
-        {
-          "course_code": "MGTS7603",
           "ga": "GA3",
           "assessment_title": "A2: Current Issues in SHRM in Organisations",
           "status": "partial_mapping"
@@ -1395,30 +1064,6 @@
           "assessment_title": "A3 International Assignment Advisory Pitch",
           "status": "active",
           "rubric_url": "https://uq.sharepoint.com/teams/bs3u7kls/Shared%20Documents/Curriculum%20Uplift%20and%20New%20Course%20Development/01.%20Assurance%20of%20Learning%20(AoL)/4.%20AoL%20(Sean)/MGTS7604/MGTS7604%20A3%20Pitch.pdf"
-        },
-        {
-          "course_code": "MGTS7609",
-          "ga": "GA4",
-          "assessment_title": "Research essay (50%)",
-          "status": "identified"
-        },
-        {
-          "course_code": "MGTS7611",
-          "ga": "",
-          "assessment_title": "",
-          "status": "tbd"
-        },
-        {
-          "course_code": "MGTS7612",
-          "ga": "GA2",
-          "assessment_title": "A2",
-          "status": "active"
-        },
-        {
-          "course_code": "MGTS7612",
-          "ga": "GA4",
-          "assessment_title": "A3",
-          "status": "identified"
         },
         {
           "course_code": "MGTS7620",
@@ -1434,29 +1079,11 @@
           "rubric_url": "https://uq.sharepoint.com/teams/bs3u7kls/Shared%20Documents/Curriculum%20Uplift%20and%20New%20Course%20Development/01.%20Assurance%20of%20Learning%20(AoL)/4.%20AoL%20(Sean)/MKTG1501/MKTG1501_A2_Part2_Rubric_GA2_v3.docx"
         },
         {
-          "course_code": "MKTG7502",
-          "ga": "GA5",
-          "assessment_title": "A2: Brand Strategy Audit",
-          "status": "built_awaiting_coordinator"
-        },
-        {
           "course_code": "MKTG7505",
           "ga": "GA5",
           "assessment_title": "A1 New Product Concept Pitch",
           "status": "partial_mapping",
           "rubric_url": "https://uq.sharepoint.com/teams/bs3u7kls/Shared%20Documents/Curriculum%20Uplift%20and%20New%20Course%20Development/01.%20Assurance%20of%20Learning%20(AoL)/4.%20AoL%20(Sean)/MKTG7505/MKTG7505_A1_Rubric_GA5.docx"
-        },
-        {
-          "course_code": "PSYC3052",
-          "ga": "",
-          "assessment_title": "",
-          "status": "na"
-        },
-        {
-          "course_code": "RBUS3900",
-          "ga": "GA2",
-          "assessment_title": "",
-          "status": "identified"
         },
         {
           "course_code": "TIMS1301",
@@ -1476,12 +1103,6 @@
           "ga": "GA2",
           "assessment_title": "A2 Case Analysis",
           "status": "active"
-        },
-        {
-          "course_code": "TIMS3304",
-          "ga": "GA1",
-          "assessment_title": "A2, A4 Test the Problem: Peer Feedback",
-          "status": "identified"
         },
         {
           "course_code": "TIMS3309",
@@ -1509,12 +1130,6 @@
           "status": "active"
         },
         {
-          "course_code": "TIMS3311",
-          "ga": "GA5",
-          "assessment_title": "A1 Proposal Presentation",
-          "status": "approved_not_installed"
-        },
-        {
           "course_code": "TIMS7328",
           "ga": "GA2",
           "assessment_title": "A2 Team Scenario Planning Video",
@@ -1531,12 +1146,6 @@
           "ga": "GA5",
           "assessment_title": "A2 Team Scenario Planning Video",
           "status": "active"
-        },
-        {
-          "course_code": "TIMS7329",
-          "ga": "GA5",
-          "assessment_title": "A1, A2, A3 Test the Problem & Solution Review",
-          "status": "identified"
         },
         {
           "course_code": "TIMS7334",
@@ -1579,12 +1188,6 @@
           "rubric_url": "https://uq.sharepoint.com/teams/bs3u7kls/Shared%20Documents/Curriculum%20Uplift%20and%20New%20Course%20Development/01.%20Assurance%20of%20Learning%20(AoL)/4.%20AoL%20(Sean)/TOUR1004/TOUR1004_Assessment_3_Marking_Criteria_S2_2026.pdf"
         },
         {
-          "course_code": "TOUR3008",
-          "ga": "GA2",
-          "assessment_title": "A2 Service Experience Report (?)",
-          "status": "identified"
-        },
-        {
           "course_code": "TOUR7050",
           "ga": "GA1",
           "assessment_title": "A2: Special Interest Tourism Market Analysis, including the tour reflection (30%)",
@@ -1605,6 +1208,426 @@
           "status": "active"
         },
         {
+          "course_code": "TRVT2003",
+          "ga": "GA5",
+          "assessment_title": "",
+          "status": "active"
+        }
+      ]
+    },
+    "7700": {
+      "label": "Semester 1, 2027",
+      "entries": [
+        {
+          "course_code": "ACCT2113",
+          "ga": "GA2",
+          "assessment_title": "",
+          "status": "identified"
+        },
+        {
+          "course_code": "ACCT7102",
+          "ga": "GA5",
+          "assessment_title": "A2 Individual Case Study Assignment",
+          "status": "built_awaiting_coordinator"
+        },
+        {
+          "course_code": "ACCT7103",
+          "ga": "GA6",
+          "assessment_title": "A2 Case Study: Audit Planning and testing",
+          "status": "approved_not_installed"
+        },
+        {
+          "course_code": "ACCT7104",
+          "ga": "GA2",
+          "assessment_title": "A1, A2, A3 Case Study",
+          "status": "identified"
+        },
+        {
+          "course_code": "ACCT7106",
+          "ga": "GA2",
+          "assessment_title": "A1, A2 Financial Statement Analysis Project - Part 1",
+          "status": "identified"
+        },
+        {
+          "course_code": "ADVT7506",
+          "ga": "GA2",
+          "assessment_title": "A1: Consumer Insight Analysis Report",
+          "status": "identified"
+        },
+        {
+          "course_code": "ADVT7506",
+          "ga": "GA5",
+          "assessment_title": "A2: Advertising Campaign Pitch Project (Group)",
+          "status": "rubric_in_dev"
+        },
+        {
+          "course_code": "ADVT7512",
+          "ga": "GA3",
+          "assessment_title": "A3 (A): AI-Assisted Omnichannel Media Plan (Group)",
+          "status": "identified"
+        },
+        {
+          "course_code": "ADVT7513",
+          "ga": "GA6",
+          "assessment_title": "A2, A3",
+          "status": "identified"
+        },
+        {
+          "course_code": "BISM1210",
+          "ga": "",
+          "assessment_title": "",
+          "status": "tbd"
+        },
+        {
+          "course_code": "BISM1220",
+          "ga": "",
+          "assessment_title": "",
+          "status": "tbd"
+        },
+        {
+          "course_code": "BISM3206",
+          "ga": "GA1",
+          "assessment_title": "",
+          "status": "identified"
+        },
+        {
+          "course_code": "BISM3222",
+          "ga": "GA6",
+          "assessment_title": "",
+          "status": "approved_not_installed"
+        },
+        {
+          "course_code": "BISM7217",
+          "ga": "GA1",
+          "assessment_title": "A1, A2, A3 ML Mastery Quizzes",
+          "status": "identified"
+        },
+        {
+          "course_code": "BISM7255",
+          "ga": "GA4",
+          "assessment_title": "",
+          "status": "tbd"
+        },
+        {
+          "course_code": "BSAN3210",
+          "ga": "GA5",
+          "assessment_title": "",
+          "status": "identified"
+        },
+        {
+          "course_code": "BSAN4201",
+          "ga": "GA3",
+          "assessment_title": "",
+          "status": "identified"
+        },
+        {
+          "course_code": "BSAN4204",
+          "ga": "GA5",
+          "assessment_title": "",
+          "status": "identified"
+        },
+        {
+          "course_code": "BSAN7211",
+          "ga": "GA1",
+          "assessment_title": "",
+          "status": "identified"
+        },
+        {
+          "course_code": "BSAN7212",
+          "ga": "GA1",
+          "assessment_title": "",
+          "status": "identified"
+        },
+        {
+          "course_code": "BSAN7213",
+          "ga": "GA2",
+          "assessment_title": "",
+          "status": "identified"
+        },
+        {
+          "course_code": "BSAN7215",
+          "ga": "GA2",
+          "assessment_title": "",
+          "status": "identified"
+        },
+        {
+          "course_code": "DECO1100",
+          "ga": "",
+          "assessment_title": "",
+          "status": "na"
+        },
+        {
+          "course_code": "ECON1011",
+          "ga": "",
+          "assessment_title": "",
+          "status": "na"
+        },
+        {
+          "course_code": "ECON2060",
+          "ga": "",
+          "assessment_title": "",
+          "status": "na"
+        },
+        {
+          "course_code": "FINM2416",
+          "ga": "GA2",
+          "assessment_title": "A2 Equity Valuation and Portfolio Simulation",
+          "status": "identified"
+        },
+        {
+          "course_code": "FINM3403",
+          "ga": "GA3",
+          "assessment_title": "A2 Case Study - Assignment",
+          "status": "identified"
+        },
+        {
+          "course_code": "FINM3404",
+          "ga": "GA5",
+          "assessment_title": "A1 In-Semester Exam",
+          "status": "identified"
+        },
+        {
+          "course_code": "FINM3406",
+          "ga": "GA6",
+          "assessment_title": "A2 Group Report - Evaluation of Real Estate Project",
+          "status": "identified"
+        },
+        {
+          "course_code": "FINM3407",
+          "ga": "GA1",
+          "assessment_title": "A1, A3 In-Semester Exam (TBC - waiting for School Approval for Saturday Exam. More details will be shared)",
+          "status": "built_awaiting_coordinator"
+        },
+        {
+          "course_code": "FINM3414",
+          "ga": "GA2",
+          "assessment_title": "",
+          "status": "identified"
+        },
+        {
+          "course_code": "FINM7105",
+          "ga": "GA2",
+          "assessment_title": "A1 A1: Report and Trading Game Simulation",
+          "status": "rubric_in_dev"
+        },
+        {
+          "course_code": "FINM7105",
+          "ga": "GA3",
+          "assessment_title": "",
+          "status": "approved_not_installed"
+        },
+        {
+          "course_code": "FINM7403",
+          "ga": "GA3",
+          "assessment_title": "A2 Group Presentations and Reflection",
+          "status": "identified"
+        },
+        {
+          "course_code": "FINM7405",
+          "ga": "GA3",
+          "assessment_title": "A2 Trading Game",
+          "status": "identified"
+        },
+        {
+          "course_code": "FINM7406",
+          "ga": "GA5",
+          "assessment_title": "A2 Individual Project",
+          "status": "identified"
+        },
+        {
+          "course_code": "IBUS2301",
+          "ga": "GA1",
+          "assessment_title": "A3 Case Study",
+          "status": "approved_not_installed"
+        },
+        {
+          "course_code": "IBUS7306",
+          "ga": "GA2",
+          "assessment_title": "A2 Innovation in Global Business Systems using Teaming and Design Thinking",
+          "status": "identified"
+        },
+        {
+          "course_code": "IBUS7306",
+          "ga": "GA5",
+          "assessment_title": "A1, A2 Wicked Debates",
+          "status": "identified"
+        },
+        {
+          "course_code": "IBUS7322",
+          "ga": "GA3",
+          "assessment_title": "A2 International Service Operations Team Oral Presentation",
+          "status": "identified"
+        },
+        {
+          "course_code": "LAWS1100",
+          "ga": "",
+          "assessment_title": "",
+          "status": "na"
+        },
+        {
+          "course_code": "MGTS2301",
+          "ga": "GA1",
+          "assessment_title": "A1 Assessment 1: In-Semester Examination",
+          "status": "identified"
+        },
+        {
+          "course_code": "MGTS2603",
+          "ga": "GA1",
+          "assessment_title": "A2",
+          "status": "identified"
+        },
+        {
+          "course_code": "MGTS2607",
+          "ga": "",
+          "assessment_title": "",
+          "status": "tbd"
+        },
+        {
+          "course_code": "MGTS2609",
+          "ga": "GA1",
+          "assessment_title": "A2",
+          "status": "identified"
+        },
+        {
+          "course_code": "MGTS2609",
+          "ga": "GA2",
+          "assessment_title": "A1",
+          "status": "identified"
+        },
+        {
+          "course_code": "MGTS3301",
+          "ga": "GA6",
+          "assessment_title": "A3 Self as Strategist",
+          "status": "approved_not_installed"
+        },
+        {
+          "course_code": "MGTS3603",
+          "ga": "",
+          "assessment_title": "",
+          "status": "tbd"
+        },
+        {
+          "course_code": "MGTS3605",
+          "ga": "",
+          "assessment_title": "",
+          "status": "tbd"
+        },
+        {
+          "course_code": "MGTS3606",
+          "ga": "GA4",
+          "assessment_title": "A4 Cultural Agility Development Portfolio",
+          "status": "rubric_in_dev"
+        },
+        {
+          "course_code": "MGTS3610",
+          "ga": "",
+          "assessment_title": "",
+          "status": "tbd"
+        },
+        {
+          "course_code": "MGTS7303",
+          "ga": "GA1",
+          "assessment_title": "A3 Reflection",
+          "status": "identified"
+        },
+        {
+          "course_code": "MGTS7303",
+          "ga": "GA3",
+          "assessment_title": "A2 Business Simulation of Strategic Choice",
+          "status": "identified"
+        },
+        {
+          "course_code": "MGTS7309",
+          "ga": "GA3",
+          "assessment_title": "A1 Case Studies",
+          "status": "identified"
+        },
+        {
+          "course_code": "MGTS7527",
+          "ga": "GA4",
+          "assessment_title": "A3 Stakeholder Presentation",
+          "status": "rubric_in_dev"
+        },
+        {
+          "course_code": "MGTS7603",
+          "ga": "GA1",
+          "assessment_title": "A1: In-Seminar Case Study (15%)",
+          "status": "built_awaiting_coordinator",
+          "rubric_url": "https://uq.sharepoint.com/teams/bs3u7kls/Shared%20Documents/Curriculum%20Uplift%20and%20New%20Course%20Development/01.%20Assurance%20of%20Learning%20(AoL)/4.%20AoL%20(Sean)/MGTS7603/MGTS7603_A1_Rubric_GA1.docx"
+        },
+        {
+          "course_code": "MGTS7609",
+          "ga": "GA4",
+          "assessment_title": "Research essay (50%)",
+          "status": "identified"
+        },
+        {
+          "course_code": "MGTS7611",
+          "ga": "",
+          "assessment_title": "",
+          "status": "tbd"
+        },
+        {
+          "course_code": "MGTS7612",
+          "ga": "GA2",
+          "assessment_title": "A2",
+          "status": "active"
+        },
+        {
+          "course_code": "MGTS7612",
+          "ga": "GA4",
+          "assessment_title": "A3",
+          "status": "identified"
+        },
+        {
+          "course_code": "MKTG2501",
+          "ga": "GA5",
+          "assessment_title": "A2 Case study research (45%)",
+          "status": "identified"
+        },
+        {
+          "course_code": "MKTG7502",
+          "ga": "GA5",
+          "assessment_title": "A2: Brand Strategy Audit",
+          "status": "built_awaiting_coordinator"
+        },
+        {
+          "course_code": "PSYC3052",
+          "ga": "",
+          "assessment_title": "",
+          "status": "na"
+        },
+        {
+          "course_code": "RBUS3900",
+          "ga": "GA2",
+          "assessment_title": "",
+          "status": "identified"
+        },
+        {
+          "course_code": "TIMS3304",
+          "ga": "GA1",
+          "assessment_title": "A2, A4 Test the Problem: Peer Feedback",
+          "status": "identified"
+        },
+        {
+          "course_code": "TIMS3311",
+          "ga": "GA5",
+          "assessment_title": "A1 Proposal Presentation",
+          "status": "approved_not_installed"
+        },
+        {
+          "course_code": "TIMS7329",
+          "ga": "GA5",
+          "assessment_title": "A1, A2, A3 Test the Problem & Solution Review",
+          "status": "identified"
+        },
+        {
+          "course_code": "TOUR3008",
+          "ga": "GA2",
+          "assessment_title": "A2 Service Experience Report (?)",
+          "status": "identified"
+        },
+        {
           "course_code": "TRVT2001",
           "ga": "GA5",
           "assessment_title": "",
@@ -1621,12 +1644,6 @@
           "ga": "GA5",
           "assessment_title": "",
           "status": "tbd"
-        },
-        {
-          "course_code": "TRVT2003",
-          "ga": "GA5",
-          "assessment_title": "",
-          "status": "active"
         },
         {
           "course_code": "TRVT3001",
@@ -1657,23 +1674,6 @@
           "ga": "GA5",
           "assessment_title": "",
           "status": "tbd"
-        }
-      ]
-    },
-    "7700": {
-      "label": "Semester 1, 2027",
-      "entries": [
-        {
-          "course_code": "MGTS2603",
-          "ga": "GA1",
-          "assessment_title": "A2",
-          "status": "identified"
-        },
-        {
-          "course_code": "MKTG2501",
-          "ga": "GA5",
-          "assessment_title": "A2 Case study research (45%)",
-          "status": "identified"
         }
       ]
     }
