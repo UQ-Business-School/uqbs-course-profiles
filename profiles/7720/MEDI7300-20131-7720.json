@@ -1,0 +1,512 @@
+{
+  "url": "https://course-profiles.uq.edu.au/course-profiles/MEDI7300-20131-7720",
+  "scraped_at": "2027-01-02T11:06:09.668840+00:00",
+  "course_code": "MEDI7300",
+  "class_code": "20131",
+  "semester_code": "7720",
+  "full_course_code": "MEDI7300-20131-7720",
+  "course_title": "Clinical Immersion",
+  "study_period": "Semester 1, 2027 (04/01/2027 - 21/11/2027)",
+  "study_level": "Postgraduate Coursework",
+  "location": "Rockhampton",
+  "attendance_mode": "In Person",
+  "units": "16",
+  "administrative_campus": "Herston",
+  "coordinating_unit": "UQ Medical School",
+  "course_description": "MEDI7300 Clinical Immersion is a comprehensive 16-unit course spanning the third year of the UQMD program. The course builds upon previous years' foundations while maintaining a learner-centred approach aligned with Australian Medical Council requirements and the program's Graduate Outcomes. The curriculum integrates the six vertical themes of the MD program, structured around five 8-week clinical immersions in: Child and Adolescent Health and Wellbeing, Medicine, Mental Health/Rural Health, Obstetrics and Gynaecology and Surgery. These immersions are primarily delivered through the Learning Communities. Students undertaking the Rural Health pathway experience Mental Health learning and content integrated throughout the year rather than as a discrete block. The course is enhanced by two additional year-long components: a cohort-wide integrated tutorial program and a collaborative scholarly project completed in teams.\n\nMEDI7300 Clinical Immersion is the third 16-unit, year-long course in the new UQMD program. From this year onwards, you will be fully immersed in a variety of clinical environments, embracing a variety of opportunities to put into practice much of the knowledge and theory you have learnt over the last two years. The course focusses on developing your clinical reasoning skills and cultural capability to enable your development into effective, compassionate, and kind clinicians. The MEDI7300 integrated course aims to deepen your understanding of the practice of clinical medicine, through:\n\nAs in previous years, this course adopts a learner-centred approach enabling you to progress towards achieving the graduate outcomes of the program and the Australian Medical Council Graduate Attributes. The MEDI7300 Learning Outcomes continue to address the six themes of the MD program:\n\nA variety of learning experiences in Immersions will support your development in clinical environments. Learning will be centred on experiences with real patients, and occur through engagement with a structured teaching and tutorial programme for each clinical immersion and immersion in a variety of clinical settings. At times, learning environments may offer simulated teaching opportunities to support some learning outcomes. You will have formal and informal teaching opportunities in each Immersion, including allocated time in wards, clinics, admission units, delivery suites and operating theatres, as specified in Immersion outlines. Learning in clinical environments will be supported by core teaching in each Immersion, which may include online and synchronous tutorial sessions, case presentations and Learning Community structured tutorial sessions focused on specified topics.\n\nIn addition to timetabled learning experiences, you are expected to be self-directed in:\n\nA detailed description is found in the MEDI7300 Course Guide .",
+  "requirements": {
+    "prerequisites": [
+      "You'll need to complete the following courses before enrolling in this one:",
+      "MEDI7200"
+    ],
+    "restrictions": [
+      "Restricted to MD and MD(Ochsner) enrolled students"
+    ]
+  },
+  "course_contacts": [
+    {
+      "role": "Course coordinator",
+      "name": "Dr Sara Burton"
+    },
+    {
+      "role": "Course enquiries",
+      "name": "Course Coordinator",
+      "email": "med.yr3coursecoord@uq.edu.au"
+    },
+    {
+      "role": "School enquiries",
+      "name": "Medical School, MD Curriculum and Assessment Student and Academic Administration Team",
+      "email": "med.studentenquiries@uq.edu.au"
+    },
+    {
+      "role": "Learning community",
+      "name": "Contact details",
+      "email": "med.southlcstudents@uq.edu.au",
+      "notes": "South: med.southlcstudents@uq.edu.au Central: med.centrallcstudents@uq.edu.au West: med.westlcstudents@uq.edu.au North: med.northlcstudents@uq.edu.au Central Queensland: med.rcs.rockhamptonstudents@uq.edu.au Wide Bay - Bundaberg: med.rcs.bundabergstudents@uq.edu.au Wide Bay - Hervey Bay: med.rcs.herveybaystudents@uq.edu.au Darling Downs - Southwest: med.rcs.toowoombastudents@uq.edu.au Ochsner Clinical School: med.ocsStudentAdmin@uq.edu.au"
+    }
+  ],
+  "timetable": "Additional timetable information\nA copy of the approved\nAcademic Calendar for 2027\nis available online.\nMEDI7300 Compliance and Training Week: Orientation Activities commences the week beginning 4 January 2027\nwith a Course Overview for all students and induction activities that are specific to each Learning Community. You will be advised of further details regarding Compliance and Training Week by your Learning Community, as activities and requirements may vary between Learning Communities and Health Services. An\nIntroduction to MEDI7300\nInformation Session will be held via Zoom on\nTuesday 5 January, 2027,\nand all students are advised to prioritise attendance\n.\nYou will rotate through five Clinical Immersions of 8 weeks each, spanning 40 weeks in total. You will also engage in a weekly Integrated Concept Tutorial curriculum and other learning as a full cohort, complete a small group Scholarly Project, and continue to evidence development in Professionalism and Leadership during Year 3. All students will commence on one of five Clinical Immersions and progress through the sequence of Immersions.\nMEDI7300 is a 16-unit course, and the expectation is that you will spend 40 hours per week engaged in learning and assessment activities, in addition to personal study time.\nYour timetable will vary on immersion and placement location. The experiential learning activities you will undertake in Learning Communities during each Immersion comprise a large part of course time this year. The expectation is that students spend approximately 30 hours per week immersed in the clinical environment in order to have both time and opportunity to achieve the required learning and experiences in each area. The learning week will approximate the following:\nWhole Cohort Learning - 3hrs/week\nLongitudinal Integrated Concept Tutorials live session + preparatory and post-activities\nProfessional Development and Scholarship - 3hrs/week\nScholarly Project Self- and team-directed group work - 2hrs/week\nProfessional Development Portfolio Self-directed - 1hr/week\nClinical Immersion in Learning Community - 34hrs/week\nCore tutorial time (Varies across immersions) - 3.5-4hrs/week\nImmersion learning & clinical skills development, and self-directed learning (Workplace experiential learning) - 30hrs/week",
+  "course_aims": "The course themes are based on six roles of the well-rounded doctor. These themes form the overarching aims of the program and have learning outcomes staged across the year courses. In summary, the program aims to develop you to be:",
+  "learning_outcomes": [
+    {
+      "number": "LO1.",
+      "description": "Identifies the socio-economic, political, cultural and physical environmental factors that contribute to health outcomes for individuals and communities. (AHI01)"
+    },
+    {
+      "number": "LO2.",
+      "description": "Cares for individuals from diverse populations and is committed to achieving equity in healthcare outcomes. (AHI02)"
+    },
+    {
+      "number": "LO3.",
+      "description": "Explains, identifies, and applies public health methods including health screening and prevention approaches and incorporates prevention and early detection equitably into clinical practice. (AHI03)"
+    },
+    {
+      "number": "LO4.",
+      "description": "Demonstrates commitment to healthcare sustainability and advocacy for climate change mitigation and adaptation. (AHI04)"
+    },
+    {
+      "number": "LO5.",
+      "description": "Describes the factors that contribute to the health and wellbeing of specific populations including Indigenous Australians and other culturally and linguistically diverse groups and approaches to helping to address these factors. (AHI05)"
+    },
+    {
+      "number": "LO6.",
+      "description": "Demonstrates ability to be a steward for the healthcare system through the efficient and equitable allocation of healthcare resources to meet individual community and national health needs, while enhancing quality and safety. (AHI06)"
+    },
+    {
+      "number": "LO7.",
+      "description": "Describes global health issues and their relevance to healthcare delivery. (AHI07)"
+    },
+    {
+      "number": "LO8.",
+      "description": "Explains and demonstrates how health informatics and health technology can be used in clinical practice to improve patient outcomes and experiences. (AHI08)"
+    },
+    {
+      "number": "LO9.",
+      "description": "Describes the challenges and opportunities in health and healthcare in rural and remote areas. (AHI09)"
+    },
+    {
+      "number": "LO10.",
+      "description": "Applies biological, clinical, social, and behavioural sciences in healthcare. (CTSS01)"
+    },
+    {
+      "number": "LO11.",
+      "description": "Accesses, critically appraises and applies health data and evidence from medical and scientific literature. (CTSS02)"
+    },
+    {
+      "number": "LO12.",
+      "description": "Applies scientific methods to generate and translate knowledge that improves the quality and safety of healthcare. (CTSS03)"
+    },
+    {
+      "number": "LO13.",
+      "description": "Describes Aboriginal and Torres Strait Islander knowledges of wellbeing and models of health care, including community and sociocultural strengths, as well as best practice approaches that lead to positive health and wellbeing outcomes for Aboriginal and Torres Strait Islander communities. (CTSS04)"
+    },
+    {
+      "number": "LO14.",
+      "description": "Demonstrates professional and ethical scholarship, considering alternative perspectives and respectfully challenging beliefs and assumptions. (CTSS05)"
+    },
+    {
+      "number": "LO15.",
+      "description": "Demonstrates agility, adaptability and openness to change. (DLE01)"
+    },
+    {
+      "number": "LO16.",
+      "description": "Supports and contributes to the learning of others. (DLE02)"
+    },
+    {
+      "number": "LO17.",
+      "description": "Is a self-regulated learner that reflects on their own professional practice seeks input from others and implements actions as part of continuous learning. (DLE03)"
+    },
+    {
+      "number": "LO18.",
+      "description": "Manages time and prioritises workload. (DLE04)"
+    },
+    {
+      "number": "LO19.",
+      "description": "Communicates with clarity and sensitivity in all interactions. (KCP01)"
+    },
+    {
+      "number": "LO20.",
+      "description": "Demonstrates kindness and compassion to others (KCP02)"
+    },
+    {
+      "number": "LO21.",
+      "description": "Takes a whole of person, compassionate approach to clinical care across the life course and in a range of settings. (KCP03)"
+    },
+    {
+      "number": "LO22.",
+      "description": "Recognises and safeguards vulnerable patients. (KCP04)"
+    },
+    {
+      "number": "LO23.",
+      "description": "Acts in accordance with the fundamental ethical and legal requirements of health professionals. (KCP05)"
+    },
+    {
+      "number": "LO24.",
+      "description": "Demonstrates professionalism and leadership in healthcare (KCP06)"
+    },
+    {
+      "number": "LO25.",
+      "description": "Empowers patients to manage their own health and wellbeing according to individual preferences and capabilities. (KCP07)"
+    },
+    {
+      "number": "LO26.",
+      "description": "Collaborates effectively as a member of the health care team in the provision of whole person care, health-related education and research. (PTP01)"
+    },
+    {
+      "number": "LO27.",
+      "description": "Works effectively as a member of learning, scholarly and research groups, and healthcare teams. (PTP02)"
+    },
+    {
+      "number": "LO28.",
+      "description": "Partners effectively with a diverse range of people to achieve a healthcare system which accomplishes whole person care. (PTP03)"
+    },
+    {
+      "number": "LO29.",
+      "description": "Relates respectfully to patients, colleagues, healthcare team members and others, is mindful of sociocultural diversity and open to different views and perspectives. (PTP04)"
+    },
+    {
+      "number": "LO30.",
+      "description": "Maintains appropriate student, academic, professional and therapeutic relationships. (PTP05)"
+    },
+    {
+      "number": "LO31.",
+      "description": "Contributes to a positive, supportive and collegiate workplace and team culture. (PTP06)"
+    },
+    {
+      "number": "LO32.",
+      "description": "Communicates effectively and with cultural safety. (SEC01)"
+    },
+    {
+      "number": "LO33.",
+      "description": "Integrates information from multiple sources, including a patient history, clinical examination, and the results of appropriately selected investigations. (SEC02)"
+    },
+    {
+      "number": "LO34.",
+      "description": "Demonstrates safe and effective clinical judgement based on the available evidence and recognises one’s own limitations of practice and seek support. (SEC03)"
+    },
+    {
+      "number": "LO35.",
+      "description": "Performs a range of procedural skills appropriate to the level of a graduating doctor. (SEC04)"
+    },
+    {
+      "number": "LO36.",
+      "description": "Demonstrates ability to prescribe medications and administer other therapeutic agents safely effectively and economically using up to date evidence. (SEC05)"
+    },
+    {
+      "number": "LO37.",
+      "description": "Devises a management plan in collaboration with the patient and their family/carers that prioritises the patient’s goals of care. (SEC06)"
+    },
+    {
+      "number": "LO38.",
+      "description": "Recognises and assesses deteriorating and critically unwell patients who require immediate care. Implements immediate emergency and life supporting care. (SEC07)"
+    },
+    {
+      "number": "LO39.",
+      "description": "Effectively manages patients with multiple comorbidities. (SEC08)"
+    },
+    {
+      "number": "LO40.",
+      "description": "Demonstrates understanding of the principles of care for patients preparing for their future care or at the end of their lives with consideration of physical comfort, psychosocial support for the patient and their family/carers including when not to intervene. (SEC09)"
+    },
+    {
+      "number": "LO41.",
+      "description": "Contributes to clinical care across patients’ life course. (SEC10)"
+    },
+    {
+      "number": "LO42.",
+      "description": "Is clear, accurate and appropriate with respect to written and / or electronic documentation. (SEC11)"
+    },
+    {
+      "number": "LO43.",
+      "description": "Actively monitors and addresses personal wellbeing, fatigue, health and safety to support self-care and patient care. (SEC12)"
+    }
+  ],
+  "assessment_summary": [
+    {
+      "category": "Examination",
+      "title": "Cumulative Achievement Tests (CATs) Sequence",
+      "weight": "KNOWLEDGE",
+      "due_date": "CAT 9:; Week commencing April 26th (including weekend); CAT 10:; Week commencing August 30th (including weekend); CAT 11:; End of Year Examination Week",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Written assessment, Participation, Performance, Presentation, Work integrated learning assessment, Project",
+      "title": "Scholarly Project",
+      "weight": "KNOWLEDGE & PROFESSIONALISM AND LEADERSHIP :",
+      "due_date": "Milestone 1:; 1pm, Thursday 28/01/2027 (AEST); Milestone 2:; 1pm, Thursday 8/04/2027 (AEST); Milestone 3:; 1pm, Thursday 15/07/2027 (AEST); Milestone 4:; Slide due 1pm, Thursday 7/10/2027 (AEST) , Poster presentation Mid-October; Milestone 5:; 1pm Thursday 28/10/2027 (AEST)",
+      "conditions": [
+        "Hurdle",
+        "Team or group-based"
+      ]
+    },
+    {
+      "category": "Performance, Presentation",
+      "title": "Mini-CEX",
+      "weight": "KNOWLEDGE & CLINICAL SKILLS & PROFESSIONALISM AND LEADERSHIP :",
+      "due_date": "5pm (Local Time), Friday: End of Week 8 of each clinical immersion",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Examination, Performance, Presentation",
+      "title": "Patient Focused Assessment (PFA)",
+      "weight": "KNOWLEDGE & CLINICAL SKILLS COMPONENTS",
+      "due_date": "Medicine; : Week 7 or 8 of Immersion; Mental Health; : Week 8 of their Mental Health Immersion for GBCS and OCS students. Week 8 of Term 3, 4 or 5 for RCS students.; Child and Adolescent Health and Wellbeing:; Week 8 of Immersion; Surgery:; Week 6 or 8 of Immersion - depending on scheduling of Orthopaedic weeks (Scheduled in final week of General Surgery); Obstetrics and Gynaecology; : Week 8 of Immersion",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Participation, Performance, Presentation",
+      "title": "Clinical Skills Passport",
+      "weight": "CLINICAL SKILLS:",
+      "due_date": "Minimum 50 procedures to have been completed (inclusive of minimum 35 DOPS that meet standard) by Friday 5pm (Local Time) End of Week 8 Term 5.",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Participation, Performance, Presentation, Project",
+      "title": "Clinical Supervisor Reports",
+      "weight": "KNOWLEDGE & CLINICAL SKILLS & PROFESSIONALISM AND LEADERSHIP :",
+      "due_date": "5pm Friday (Local Time): Week 8 of each clinical immersion",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Participation, Performance, Progressive assessment, Project",
+      "title": "Professional Development Portfolio",
+      "weight": "PROFESSIONALISM AND LEADERSHIP :",
+      "due_date": "Ongoing - multiple submission dates (Immersion-specific).; Learning Plans - 1 to be submitted following discussion with Supervisor by end of week 1 of each Immersion, due by 5pm (Local Time) Friday end of week 1; Clinical Insights - 1 to be submitted by end of week 8 of each Immersion, due by 5pm (Local Time) Friday of week 8; PCEP Part A and B - to be submitted by end of week 8 of Child and Adolescent Health and Wellbeing Immersion, due by 5pm (Local Time) Friday end of week 8; N.B. For Rural Clinical School students, 2x Case-Based Discussions are to be submitted in lieu of 1x Clinical Insight in Rural Immersion, due by 5pm (Local Time) Friday end of week 8",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Examination, Performance, Simulation",
+      "title": "Objective Structured Clinical Examination (OSCE)",
+      "weight": "OSCE Component",
+      "due_date": "End of the year (exact date to be confirmed). The OSCE may be held on a Saturday.",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Participation",
+      "title": "Weaving Framework Fishing Net Yarning Module",
+      "weight": "Professionlism and leadership",
+      "due_date": "To be completed by 5pm Monday 1 February, 2027 (AEST)",
+      "conditions": [
+        "Hurdle"
+      ]
+    },
+    {
+      "category": "Participation",
+      "title": "Clinical Pharmacology Learning Modules",
+      "weight": "Knowledge",
+      "due_date": "To be completed by Friday 5pm (AEST) End of Week 8, Term 2",
+      "conditions": [
+        "Hurdle"
+      ]
+    }
+  ],
+  "assessment_details": [
+    {
+      "id": "assessment-detail-0",
+      "title": "Cumulative Achievement Tests (CATs) Sequence",
+      "mode": "In-person",
+      "category": "Examination",
+      "weight": "KNOWLEDGE",
+      "due_date": "CAT 9: Week commencing April 26th (including weekend) CAT 10: Week commencing August 30th (including weekend) CAT 11: End of Year Examination Week",
+      "other_conditions": "Secure. See the conditions definitions",
+      "task_description": "CATs are progressive knowledge-based assessments that consist of multiple-choice questions (MCQs). Each CAT will assess course material up to and including the final day of teaching immediately preceding the assessment, including content covered earlier in this course and in the preceding years of the program. At the end of ImmersionsTerms 2, 4 and 5, you will complete CATs 9, 10 and 11. As in previous years, these are invigilated, computer delivered MCQ tests. These tests will occur simultaneously across the learning communities. The content of each test will correspond to your immersion sequence to ensure the assessment of knowledge aligns with your learning experiences. CAT 9 (90 mins): 60 MCQ items (65-75% MCQ related to Immersion; 15-20% MCQ related to Integrated Concept Tutorials, 10-15% MCQ related to prior learning. CAT 9 will comprise questions specifically relating to Immersions 1 and 2 learning, and common questions related to Integrated Concept Tutorial (ICT) Terms 1 and 2 learning, and Prior Learning. CAT 10 (90 mins): 60 MCQ items (65-75% MCQ related to Immersion; 15-20% MCQ related to Integrated Concept Tutorials, 10-15% MCQ related to prior learning. CAT 10 will comprise questions specifically relating to Immersions 3 and 4 Learning, and common questions related to ICT Terms 3 and 4 learning, and Prior Learning. CAT 11 (120 mins): 80 MCQ items (65-75% MCQ related to Immersion; 15-20% MCQ related to Integrated Concept Tutorials, 10-15% MCQ related to prior learning. CAT 11 will comprise questions specifically relating to Immersion 5 learning, and common questions related to ICT Term 5 learning, Immersions 1-5 learning, ICT Terms 1-5 learning, and Prior Learning. All immersion-related assessments and requirements must be completed (or approved deferrals and/or extensions be in place) prior to the date of the main CAT11. After each CAT assessment, you will receive feedback that includes: Your overall score and number of questions correct compared to the minimum competence standard Performance analysis by immersion disciplines, ICT, prior learning Performance by question descriptor (where available) This structured feedback is designed to help you identify areas of strength and those needing further development as you progress through your clinical rotations. Criteria & Marking: Your scores will accumulate across the THREE (3) CATs. The percentage contribution of each CAT to the sequence cumulative total score is as follows: CAT 9 contributes to 30% of the total CAT score, CAT 10 contributes 30% of the total CAT score, and CAT 11 contributes 40% of the total CAT score. The score boundaries defining ‘Indeterminate’ (and therefore clearly satisfactory and clearly not satisfactory) will be established using an appropriate standard-setting methodology. The upper boundary for indeterminate range is defined as derived standard score + 1 x standard error of measurement (SEM, calculated from assessment data). The lower boundary of the indeterminate range is defined as derived standard score - 1 x SEM. Further information on the CAT passing standard and its contribution to the progression decision at the end of the year is found in the MEDI7300 Course Guide on Learn.UQ (Blackboard). Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "exam_details": "Planning time no planning time minutes Calculator options (In person) Casio FX82 series only or UQ approved and labelled calculator Open/closed book Closed book examination - no written materials permitted Materials Personal Device Exam platform ExamSoft Invigilation Invigilated in person",
+      "submission_guidelines": "May be held on a Saturday or in an evening.\nDeferral or extension\nYou may be able to defer this exam .\nDeferred CATs are usually scheduled within 2 weeks of the main exam.",
+      "deferral_or_extension": "You may be able to defer this exam .",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-1",
+      "title": "Scholarly Project",
+      "mode": "In-person, Online",
+      "category": "Written assessment, Participation, Performance, Presentation, Work integrated learning assessment, Project",
+      "weight": "KNOWLEDGE & PROFESSIONALISM AND LEADERSHIP :",
+      "due_date": "Milestone 1: 1pm, Thursday 28/01/2027 (AEST) Milestone 2: 1pm, Thursday 8/04/2027 (AEST) Milestone 3: 1pm, Thursday 15/07/2027 (AEST) Milestone 4: Slide due 1pm, Thursday 7/10/2027 (AEST) , Poster presentation Mid-October Milestone 5: 1pm Thursday 28/10/2027 (AEST)",
+      "other_conditions": "Peer assessed. See the conditions definitions",
+      "learning_outcomes_assessed": "L11, L12, L14, L16, L17, L27",
+      "task_description": "You will have the opportunity to work with a group of 4-5 of your peers on a scholarly project, for 2 hours each week across the 35 weeks of Year 3. The project will be undertaken alongside your clinical immersions throughout the year. This project provides an opportunity to work collaboratively on a group initiative while developing and applying the scholarly inquiry skills essential to medical practice. The scholarly project outcomes build on the learning experiences in Year 1 and 2, particularly research and teamwork skills, including: understanding of the fundamentals of the research process through the Introduction to Research for Clinicians self-directed module, and completion of the longitudinal teaching program, applying biomedical research to understand issues in healthcare and clinical practice, understanding the principles of evidence-informed medicine and critical appraisal of literature, understanding and demonstrating the steps involved in performing a systematic literature review, developing and enhancing skills in teamwork and self-directed learning skills, and further developing the ability to give and receive peer feedback and engage with self-reflection The Scholarly Project is structured around five milestone assessments that guide your progress throughout the year. These milestones provide a scaffolded approach to project development, ensuring regular engagement with your group and supervisor(s). Each milestone focuses on a key stage of the research process - beginning with a formal project agreement, followed by the development of a project proposal, a mid-year review, and culminating in two major scholarly outputs : an individual poster presentation and a group formal written report. Supervisor and peer feedback are integrated to support continuous improvement and successful completion of your project. Criteria and Marking: Milestone 1 - Student and Supervisor Project Agreement : Group Submission: confirmation of project title, group members and supervisor, and Group Agreement. Completion of the Student and Supervisor Project Agreement is a criterion for progression for Professionalism and Leadership Component. Submission via MS Forms. Milestone 2 – Project Proposal: Group Submission of Project Proposal, graded against a rubric by the project supervisor. If the submission is not at standard, a further attempt is possible after feedback. Completion of the Project Proposal at standard is a criterion for progression for the Knowledge Component. Submission by Group Leader via Turnitin on Learn.UQ (Blackboard). Milestone 3 – Mid-Project Review: Individual Submission of a Supervisor Report, Peer Review and Self-Review documents. Completion of the Peer Review and Self Review are criteria for progression for the Professionalism and Leadership Component. Performance data from the Supervisor Report informs progression decisions for the Professionalism and Leadership Component. Submission of individual supervisor Mid-project report via ePad and Mid-project self + peer review reports via BuddyCheck in Learn.UQ (Blackboard). Milestone 4 – Poster Presentation: Group digital poster creation, followed by individual oral poster presentation at required Meets Standard or Well Above Standard. If the presentation is not at standard a further presentation, after feedback, will be arranged. Completion of the Poster Presentation (required to be Meets or Well Above Standard) is a criterion for progression for the Knowledge component. Individual submission of poster via Turnitin on Learn.UQ (Blackboard). Milestone 5 – Project Report and End-of-Project Review: Group submission of written Project Report which is graded against a rubric by a project supervisor, and individual submission of Supervisor Report, peer review and self-review documents. If the written report is not at standard, further submission(s) will be possible after feedback. Completion of written Project Report informs the Knowledge component. Completion of the written report at Meets Standard or Well Above Standard is a criterion for progression for the Knowledge Component. Completion of the Peer Review and Self Review are criteria for progression for the Professionalism and Leadership Component. Performance data from the Supervisor Report informs progression decisions for the Professionalism and Leadership Component. Submission has 2 components: 1. Submission of a group written report by group leader via Turnitin on Learn.UQ (Blackboard), and 2. Submission of an individual supervisor End-project report via ePad and End-project self + peer review reports via BuddyCheck in Learn.UQ (Blackboard). Further information can be found in the MEDI7300 Course Guide on Learn.UQ (Blackboard). Read full task description Hide full task description",
+      "assessment_security": "Open assessment: In this assessment you can use resources such as your notes, course materials, and other tools, including AI, while completing the task. The focus is not on memorising information, but on understanding, applying judgement, and demonstrating your own thinking.",
+      "submission_guidelines": "Refer to Task Description and additional information on Learn.UQ (MEDI7300 Blackboard).\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 7 days. Extensions are given in multiples of 24 hours.\nLate submission\nAs timeliness and reliability relate to ‘Professional Responsibilities and Personal Accountability’, irrespective of the component that an items informs, a lapse (lateness, non-completion and/or non-submission) will also be considered within the Professionalism and Leadership progression component. This may require satisfactory completion of alternative and/or additional tasks. See 'Additional Information' below.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "As timeliness and reliability relate to ‘Professional Responsibilities and Personal Accountability’, irrespective of the component that an items informs, a lapse (lateness, non-completion and/or non-submission) will also be considered within the Professionalism and Leadership progression component. This may require satisfactory completion of alternative and/or additional tasks. See 'Additional Information' below.",
+      "special_indicators": [
+        "Hurdle",
+        "Team or group-based"
+      ]
+    },
+    {
+      "id": "assessment-detail-2",
+      "title": "Mini-CEX",
+      "mode": "In-person",
+      "category": "Performance, Presentation",
+      "weight": "KNOWLEDGE & CLINICAL SKILLS & PROFESSIONALISM AND LEADERSHIP :",
+      "due_date": "5pm (Local Time), Friday: End of Week 8 of each clinical immersion",
+      "other_conditions": "Secure. See the conditions definitions",
+      "task_description": "During each immersion, you will undertake several Mini Clinical Evaluation Excercises (Min-CEX) based on observed patient encounters and workplace-based activities. Some Mini-CEXs may occur in simulated environments (e.g. during immersion tutorials), as indicated in Course Guide and each immersion outline on Learn.UQ (Blackboard). The Mini-CEX allows you to demonstrate a clinical skill while being observed by your clinician and engage in a feedback conversation to support your learning. These are generally short observed clinical activities, in real or simulated settings. They are often 10–20 minutes, or 30–60 minutes for combined types. They assess skills such as history-taking, examination, clinical reasoning, patient management, investigations, prescribing, patient education and handover. Each Mini-CEX includes a feedback conversation. Undertaking a variety of types of Mini-CEX and variety of clinical discipline contexts is important. Across all Mini-CEX assessments, you are expected to engage actively with feedback and use observations and feedback conversations to support reflection and ongoing development. You will complete a minimum of 25 Mini-CEX assessments in MEDI7300. You must complete the required number and composition of Mini-CEX in each Clinical Immersion, as outlined in MEDI7300 Course Guide, MEDI7300 Blackboard. Mini-CEX must be completed within the scheduled immersion. Rural Clinical School students please note Mini-CEX completion type considerations as outlined in Course Guide (Mini-CEX Assessment Requirements). The Mini-CEX types include: Mini-CEX (history) Mini-CEX (examination) Mini-CEX (patient education/explanation) Mini-CEX (history and examination) Mini-CEX (prescribing and therapeutic reasoning) Mini-CEX (Clinical reasoning and investigations) Mini-CEX (clinical handover and documentation) Mini-CEX (recognising the acutely unwell or deteriorating patient). Within an immersion, Mini-CEXs must be completed by two or more different assessors, to broaden the perspectives on your performance. Each Mini-CEX must relate to a different patient, so that an appropriate range and scope of patients is seen across the year. Mini-CEX forms record patient demographics and diagnosis, to support a broad case mix. Your Mini-CEX performance is collated with other assessment data to inform progression decisions in the Knowledge, Clinical Skills, and Professionalism and Leadership components. The domains assessed depend on the Mini-CEX type. Each Mini-CEX will assess one or more domains, relevant to the task/s required. Completion of all required Mini-CEX assessments is a progression requirement. You must complete the required number and composition of Mini-CEX in each immersion. Further information can be found in the MEDI7300 Course Guide on Learn.UQ (Blackboard). Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Submitted electronically using the UQ MyProgress ePad platform.\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 21 days. Extensions are given in multiples of 24 hours.\nIf you are unable to attend one of these (e.g. through illness) and cannot complete it during the current immersion, you should submit an absence notification and if required complete an application for an extension.\nLate submission\nFailure to follow the absence notification process and/or seek input from the learning community, when a Mini-CEX remains incomplete at the end of the immersion (or an approved extension date) will result in a rating of Well Below Standard for all domains on that Mini-CEX.\nAs timeliness and reliability relate to ‘Professional Responsibilities and Personal Accountability’, irrespective of the component that an item informs, a lapse (lateness, non-completion and/or non-submission) will also be considered within the Professionalism and Leadership progression component. This may require satisfactory completion of alternative and/or additional tasks. See 'Additional Information' below.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "Failure to follow the absence notification process and/or seek input from the learning community, when a Mini-CEX remains incomplete at the end of the immersion (or an approved extension date) will result in a rating of Well Below Standard for all domains on that Mini-CEX.",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-3",
+      "title": "Patient Focused Assessment (PFA)",
+      "mode": "In-person, Online",
+      "category": "Examination, Performance, Presentation",
+      "weight": "KNOWLEDGE & CLINICAL SKILLS COMPONENTS",
+      "due_date": "Medicine : Week 7 or 8 of Immersion Mental Health : Week 8 of their Mental Health Immersion for GBCS and OCS students. Week 8 of Term 3, 4 or 5 for RCS students. Child and Adolescent Health and Wellbeing: Week 8 of Immersion Surgery: Week 6 or 8 of Immersion - depending on scheduling of Orthopaedic weeks (Scheduled in final week of General Surgery) Obstetrics and Gynaecology : Week 8 of Immersion",
+      "other_conditions": "Secure. See the conditions definitions",
+      "task_description": "In each immersion, except for the rural immersion, you will have a Patient Focused Assessment (PFA). The PFAs are based on patient(s) seen by you, or a clinical scenario provided to you (with or without a standardised patient). You will engage in an in-depth discussion with an assessor(s). You may present and/or discuss the patient with the assessor, responding to structured questions from the assessor concerning diagnostic, investigative and therapeutic reasoning, patient management and/or whole person approach to care. So The Mental Health Immersion PFA will require a written response to discuss these aspects of patient care, whilst all other immersions are verbal response format. Your PFA performance will be collated with other assessment data to inform progression decisions in the Knowledge and Clinical Skill components. Medicine : Long Case and Standardised Clinical Scenario Mental Health : Written task based on patient case Child and Adolescent Health and Wellbeing: Case discussion Surgery: Clinical Case Presentation Obstetrics and Gynaecology : Structured Clinical Assessment Specific information about the delivery format and logistics for each immersion PFA can be found on Learn.UQ (Blackboard). Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "exam_details": "Planning time no planning time minutes Calculator options (In person) Casio FX82 series only or UQ approved and labelled calculator Open/closed book Closed book examination - no written materials permitted Materials For the surgery PFA, the student will have time to assess the patient (take a history and examine the patient and review any relevant investigations, progress notes or correspondence) and prepare their notes for presentation. During this time, they may do any form of reading or literature review they feel appropriate. Students are welcome to discuss the patient and relevant aspects with other members of the patient’s health care team, if time and opportunity permits, however this is not a requirement. Exam platform Other Invigilation Invigilated in person",
+      "submission_guidelines": "Refer to individual clinical immersion folder and Assessment Folder in Learn.UQ (Blackboard) for further submission instructions.\nDeferral or extension\nYou may be able to defer this exam .\nIf you are unable to attend one of these (e.g. through illness) and cannot complete it during the current immersion, you should complete an application for a deferred examination. You can find information on Deferring an exam on my.UQ website.",
+      "deferral_or_extension": "You may be able to defer this exam .",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-4",
+      "title": "Clinical Skills Passport",
+      "mode": "In-person",
+      "category": "Participation, Performance, Presentation",
+      "weight": "CLINICAL SKILLS:",
+      "due_date": "Minimum 50 procedures to have been completed (inclusive of minimum 35 DOPS that meet standard) by Friday 5pm (Local Time) End of Week 8 Term 5.",
+      "other_conditions": "Secure. See the conditions definitions",
+      "learning_outcomes_assessed": "L35",
+      "task_description": "Procedures in Clinical Skills Passport are inclusive of COPS (Compulsory Observed Procedures) and DOPS (Direct Observations of Procedural Skills). DOPS completion must meet the standard in order for inclusion in Clinical Skills Passport completion numbers. Additional COPS/ DOPS beyond minimum requirements may be undertaken however will not add to completion requirements. Please note that completion of four specific skills (perineal suturing, colposcopy, IUCD insertion and vaginal delivery) is highly recommended during MEDI7300 Obstetrics and Gynaecology immersion as these skills may be difficult to obtain in other immersions. For a full list of Clinical Skills Passport activities, please refer to Learn.UQ (Blackboard) and MEDI7300 Course Guide Appendix. This assessment contributes to Waypoints, Review Panel and Progression Decision. Student attainment of Clinical and Procedural skills across years 3 and 4 : Minimum 8 procedures (with DOPS that meet standard) to be completed by Waypoint 1 Year 3 Minimum 15 procedures (with DOPS that meet standard) to be completed by Review Panel Year 3 Minimum 33 procedures (with DOPS that meet standard) to be completed by Waypoint 2 Year 3 Minimum 50 procedures (inclusive of minimum 35 Meet Standard DOPS) to be completed by Progress Decision Committee (end of Term 5/End of Year 3) Completion of remaining procedures for the Clinical Skills Passport to 100% of total (minimum 76 procedures with DOPS that meet standard) is required by completion of the fourth term in Year 4. Further information on the Clinical skills passport and the progression decision at end of year can be found in the MEDI7300 Course Guide on Learn.UQ (Blackboard). Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "The Clinical Skills Passport is submitted electronically using the UQ MyProgress Platform\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 7 days. Extensions are given in multiples of 24 hours.\nLate submission\nAs timeliness and reliability relate to ‘Professional Responsibilities and Personal Accountability’, irrespective of the component that an items informs, a lapse (lateness, non-completion and/or non-submission) will also be considered within the Professionalism and Leadership progression component. This may require satisfactory completion of alternative and/or additional tasks. See 'Additional Information' below.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "As timeliness and reliability relate to ‘Professional Responsibilities and Personal Accountability’, irrespective of the component that an items informs, a lapse (lateness, non-completion and/or non-submission) will also be considered within the Professionalism and Leadership progression component. This may require satisfactory completion of alternative and/or additional tasks. See 'Additional Information' below.",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-5",
+      "title": "Clinical Supervisor Reports",
+      "mode": "In-person",
+      "category": "Participation, Performance, Presentation, Project",
+      "weight": "KNOWLEDGE & CLINICAL SKILLS & PROFESSIONALISM AND LEADERSHIP :",
+      "due_date": "5pm Friday (Local Time): Week 8 of each clinical immersion",
+      "other_conditions": "Secure. See the conditions definitions",
+      "task_description": "You will have 5 Immersion Clinical Supervisor Reports completed thorugh the MEDI7300 year , one for each of your 8-week immersions. The purpose of the supervisor reports is to assess your longitudinal development of functioning within a healthcare or scholarly environment. The Immersion Clinical Supervisor Report is completed by a designated supervisor in week 8 of each immersion. The supervisor will have observed you during your immersion time, and/or will gather input as appropriate from other supervising clinicians and members of the unit, ward, clinic, practice or team. The focus is on aspects of patient care, collaborative practice and professionalism, and completion of clinical immersion-specific clinical requirements (e.g. attendance at specific clinics and in various learning environments as detailed in the core learning experiences for each immersion). The designated supervisor may not be the person who has supervised you most, however the report is based on collective information. Each completion of Clinical Supervisor Report will include a discussion to allow you to seek feedback on aspects of your performance. There will be a brief written summary provided by the designated supervisor. The week 1 discussion of your clinical immersion learning plan will be confirmed. The Clinical Supervisor Report will contribute to three assessment components for MEDI7300 (Knowledge, Clinical Skills & Professionalism and Leadership ). Designated supervisors completing these forms are consultant/specialist level doctors; some may be senior registrars, advanced trainees or Fellows involved in your education. Please discuss with your learning community and Supervisory team if you are unsure who is the designated Supervisor to complete your Clinical Supervisor Report. Further information can be found in the MEDI7300 Course Guide on Learn.UQ (Blackboard). Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Submitted electronically using the UQ MyProgress platform.\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 7 days. Extensions are given in multiples of 24 hours.\nLate submission\nAs timeliness and reliability relate to ‘Professional Responsibilities and Personal Accountability’, irrespective of the component that an items informs, a lapse (lateness, non-completion and/or non-submission) will also be considered within the Professionalism and Leadership progression component. This may require satisfactory completion of alternative and/or additional tasks. See 'Additional Information' below.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "As timeliness and reliability relate to ‘Professional Responsibilities and Personal Accountability’, irrespective of the component that an items informs, a lapse (lateness, non-completion and/or non-submission) will also be considered within the Professionalism and Leadership progression component. This may require satisfactory completion of alternative and/or additional tasks. See 'Additional Information' below.",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-6",
+      "title": "Professional Development Portfolio",
+      "mode": "In-person",
+      "category": "Participation, Performance, Progressive assessment, Project",
+      "weight": "PROFESSIONALISM AND LEADERSHIP :",
+      "due_date": "Ongoing - multiple submission dates (Immersion-specific). Learning Plans - 1 to be submitted following discussion with Supervisor by end of week 1 of each Immersion, due by 5pm (Local Time) Friday end of week 1 Clinical Insights - 1 to be submitted by end of week 8 of each Immersion, due by 5pm (Local Time) Friday of week 8 PCEP Part A and B - to be submitted by end of week 8 of Child and Adolescent Health and Wellbeing Immersion, due by 5pm (Local Time) Friday end of week 8 N.B. For Rural Clinical School students, 2x Case-Based Discussions are to be submitted in lieu of 1x Clinical Insight in Rural Immersion, due by 5pm (Local Time) Friday end of week 8",
+      "task_description": "The suite of tasks forming the Professional Development Portfolio are derived from learning activities completed across the academic year to demonstrate your engagement in education, professional development, quality improvement and assurance activities for personal and peer benefit, as well as your dedication to professional standards as a developing medical practitioner. Digital records will provide evidence of your longitudinal participation and engagement in learning experiences and highlight your professional growth, contributions to your learning community, and your active role in feedback processes with tutors, clinical supervisors, and peers. The required tasks contributing to the digital records associated with this assessment are outlined below: 5 Clinical Immersion learning plans , one uploaded at the commencement of each immersion (end of week 1) 5 Clinical insights from patient care , one completed per immersion Evidence of engagement with PCEP assessment in the Child and Adolescents Health and Wellbeing Immersion Evidence of engagement with 2 x Case-Based discussions for students who undertake the Rural Immersion (in lieu of Rural immersion Clinical Insight) Clinical Immersion Learning plans are to form the basis of a discussion between student and supervisor. They are required to be completed and discussed in Week 1 of each Clinical Immersion to support student learning. The template for your Learning Plan is housed within, and is to be completed directly in, MyProgress ePad. A Clinical Insight from Patient Care will be completed in each Immersion. During each immersion, students will encounter a range of patient and healthcare interactions that provide valuable learning opportunities. As part of this experience, students are required to select and reflect on specific moments that stood out. By connecting these insights to growing clinical knowledge, students will strengthen their ability to learn from experience and prepare for the responsibilities of patient-centred care. These insights may relate to areas such as patient care, the healthcare system, impact of culture on health, a time when feedback was used to further develop clinical knowledge, skills, attitudes or behaviour; a time when actions were identified for continuing learning and development; new insights related to MD Program theme or another topic of a student’s choosing. Students are encouraged to discuss their reflections contained in the Clinical Insights with their Supervisory Team as appropriate. Over 5 insights across 5 Immersions, students are expected to cover several of areas of insight and reflection. The quality of your learning plans and insights are critical to the development of your portfolio, as these evidence your growth in line with the 6 MD program themes. Peer feedback – Clinical Examination in Paediatrics (PCEP) assessment is completed in the Child and Adolescent Health and Wellbeing Immersion. This is a task in 2 parts that you will arrange with a peer to be observed performing a history and/or examination of a patient and receive feedback on your performance. In turn, you must also observe a peer and provide them with feedback. Record of both parts of the task – as a candidate and an observer – must be completed on MyProgress ePad by the end of Week 8 of your Child and Adolescent Health and Wellbeing Immersion. See details of this specific assessment task in the Child and Adolescent Health and Wellbeing Immersion-Specific information in this guide, and also on MEDI7300 Blackboard requirements above. Completion will be monitored at Waypoints and Review Panel. N.B. Rural Clinical School students on their Rural immersion will submit 2 Case-Based Discussions as their Rural Immersion clinical insight. During the rural immersion, students will each select two patient cases to study in detail and discuss with their supervisor. Further information regarding this task can be found in Welcome to Rural Immersion in MEDI7300 Learn.UQ (Blackboard). Criteria & Marking: Your compliance with development and completion in MyProgress ePad of the minimum requirements of the Professional Development Portfolio will be used to inform Professionalism and Leadership progression decisions. Further information can be found in the MEDI7300 Course Guide on Learn.UQ (Blackboard). Read full task description Hide full task description",
+      "assessment_security": "Open assessment: In this assessment you can use resources such as your notes, course materials, and other tools, including AI, while completing the task. The focus is not on memorising information, but on understanding, applying judgement, and demonstrating your own thinking.",
+      "submission_guidelines": "Components within this assessment are submitted electronically using the UQ MyProgress platform.\nRefer to individual clinical immersion folder in Learn.UQ (Blackboard) for further submission instructions.\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 7 days. Extensions are given in multiples of 24 hours.\nLate submission\nAs timeliness and reliability relate to ‘Professional Responsibilities and Personal Accountability’, irrespective of the component that an items informs, a lapse (lateness, non-completion and/or non-submission) will also be considered within the Professionalism and Leadership progression component. This may require satisfactory completion of alternative and/or additional tasks. See 'Additional Information' below.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "As timeliness and reliability relate to ‘Professional Responsibilities and Personal Accountability’, irrespective of the component that an items informs, a lapse (lateness, non-completion and/or non-submission) will also be considered within the Professionalism and Leadership progression component. This may require satisfactory completion of alternative and/or additional tasks. See 'Additional Information' below.",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-7",
+      "title": "Objective Structured Clinical Examination (OSCE)",
+      "mode": "In-person, Online",
+      "category": "Examination, Performance, Simulation",
+      "weight": "OSCE Component",
+      "due_date": "End of the year (exact date to be confirmed). The OSCE may be held on a Saturday.",
+      "other_conditions": "Secure. See the conditions definitions",
+      "task_description": "The OSCE is a performance-based assessment of consultation and communication skills, incorporating elements of professionalism, conducted across a series of structured stations. In MEDI7300, the OSCE consists of ten stations. You will be observed performing focused clinical tasks within a simulated clinical environment with: Two to four stations predominantly focused on history taking; Two to four stations predominantly focused on clinical examination; Two to three stations predominantly focused on explanation/education; One to three stations focused on combination of tasks. In addition to the primary tasks, each station may assess other OSCE domains such as : Clinical reasoning, diagnosis and synthesis Cultural capability and safety. Investigations (Selection, Interpretation and Explanation) Management Planning Approach to healthcare professional Interprofessional Relationships / Teamwork Across all stations, communication and professionalism are assessed as integral components of these clinical skills. Stations are designed to reflect the diversity of everyday clinical practice, and may vary by body system, body region, patient demographic and focus of care. Feedback will be provided after the OSCE. This will include examiner feedback and performance relative to readiness to progress on individual stations. Criteria & Marking: The OSCE is a stand-alone hurdle requirement. To meet the progression requirements for the OSCE you must: Achieve an overall score (sum of station scores) equal to or above the overall pass standard score (sum of station pass standard scores) AND Achieve a station score equal to or above station pass standard score for 7 or more stations For each station the score equivalent to standard to progress to year 4 (standard score) will be determined using appropriate standard setting methodology. Further information can be found in the MEDI7300 Course Guide on Learn.UQ (Blackboard). Further details about the OSCE and a range of resources to support preparation for OSCE examination, are available on Learn.UQ (Blackboard). Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "exam_details": "Planning time no planning time minutes Duration 100 minutes Calculator options No calculators permitted Open/closed book Closed book examination - no written materials permitted Exam platform Other Invigilation Invigilated in person",
+      "submission_guidelines": "Deferral or extension\nYou may be able to defer this exam .\nDeferred OSCE will usually be held approximately 2 weeks after the main sitting.",
+      "deferral_or_extension": "You may be able to defer this exam .",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-8",
+      "title": "Weaving Framework Fishing Net Yarning Module",
+      "mode": "Online",
+      "category": "Participation",
+      "weight": "Professionlism and leadership",
+      "due_date": "To be completed by 5pm Monday 1 February, 2027 (AEST)",
+      "learning_outcomes_assessed": "L01, L02, L05, L13, L21",
+      "task_description": "The Weaving Framework modules are designed to introduce you to the concepts of cultural humility and culturally safe practice practiced throughout the MD program. The Weaving Framework is grounded in Aboriginal and Torres Strait Islander knowledges and promotes learning through relationships, reflection and shared understanding. In Year 3, the Fishing Net Yarning Module connects with the learning from the Year 1 the Coolamon module and the Year 2 Boomerang module. The Fishing Net Yarning module embeds understanding of cultural awareness and safety in the lived experiences you will encounter in clinical and community settings. The Fishing Net Yarning Module must be completed on MEDI7300 Blackboard (Learn.UQ) by the end of Term 2 and completion will be monitored at Review Panel and Waypoint 2. Completion of Fishing Net Yarning module is a criterion for progression within Professionalism and Leadership Component. Read full task description Hide full task description",
+      "assessment_security": "Open assessment: In this assessment you can use resources such as your notes, course materials, and other tools, including AI, while completing the task. The focus is not on memorising information, but on understanding, applying judgement, and demonstrating your own thinking.",
+      "submission_guidelines": "The Fishing Net Yarning Module must be completed on MEDI7300 Learn.UQ (Blackboard).\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 7 days. Extensions are given in multiples of 24 hours.\nLate submission\nAs timeliness and reliability relate to ‘Professional Responsibilities and Personal Accountability’, irrespective of the component that an items informs, a lapse (lateness, non-completion and/or non-submission) will also be considered within the Professionalism and Leadership progression component. This may require satisfactory completion of alternative and/or additional tasks. See 'Additional Information' below.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "As timeliness and reliability relate to ‘Professional Responsibilities and Personal Accountability’, irrespective of the component that an items informs, a lapse (lateness, non-completion and/or non-submission) will also be considered within the Professionalism and Leadership progression component. This may require satisfactory completion of alternative and/or additional tasks. See 'Additional Information' below.",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    },
+    {
+      "id": "assessment-detail-9",
+      "title": "Clinical Pharmacology Learning Modules",
+      "mode": "Online",
+      "category": "Participation",
+      "weight": "Knowledge",
+      "due_date": "To be completed by Friday 5pm (AEST) End of Week 8, Term 2",
+      "learning_outcomes_assessed": "L33, L34, L36, L39",
+      "task_description": "In Year 3, you will learn core Pharmacology and Prescribing concepts through a set of BPS (British Pharmacological Society) Clinical Pharmacology Modules and four UQ Clinical Pharmacology Modules: (1) Principles of Pharmacology – Pharmacokinetics & Pharmacodynamics, (2) Adverse Drug Reactions and Monitoring, (3) Special Populations, and (4) Polypharmacy, Rational Prescribing and Medication Safety. These Pharmacology resources and teaching are aimed to support your understanding of key pharmacology and safe prescribing principles, which you will build on as you progress through clinical Immersions across years 3 and 4. Students are required to complete all required modules by end of Term 2 of MEDI7300. Completion of BPS and UQ clinical pharmacology modules is a criterion within the Knowledge component for progression to Year 4. Further information regarding module access and module completion processes can be found on MEDI7300 Learn.UQ (Blackboard). Read full task description Hide full task description",
+      "assessment_security": "Open assessment: In this assessment you can use resources such as your notes, course materials, and other tools, including AI, while completing the task. The focus is not on memorising information, but on understanding, applying judgement, and demonstrating your own thinking.",
+      "submission_guidelines": "Information regarding completion and submission of BPS and UQ Modules can be found on MEDI7300 Learn.UQ (Blackboard) in the Clinical Pharmacology folder.\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 7 days. Extensions are given in multiples of 24 hours.\nLate submission\nAs timeliness and reliability relate to ‘Professional Responsibilities and Personal Accountability’, irrespective of the component that an items informs, a lapse (lateness, non-completion and/or non-submission) will also be considered within the Professionalism and Leadership progression component. This may require satisfactory completion of alternative and/or additional tasks. See 'Additional Information' below.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "As timeliness and reliability relate to ‘Professional Responsibilities and Personal Accountability’, irrespective of the component that an items informs, a lapse (lateness, non-completion and/or non-submission) will also be considered within the Professionalism and Leadership progression component. This may require satisfactory completion of alternative and/or additional tasks. See 'Additional Information' below.",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    }
+  ],
+  "learning_resources": {
+    "library_resources": "Library resources are available on the UQ Library website ."
+  },
+  "learning_activities": [
+    {
+      "learning_period": "Multiple weeks",
+      "activity_type": "Tutorial",
+      "topic": "Integrated Concept Tutorial Series (ICTs) The ICTs are a series of weekly, whole-cohort online synchronous tutorials with associated preparatory and post- learning resources and activities. The ICT series integrates learning across specialties and disciplines and highlights the importance of the multidisciplinary team in patient care. This teaching and tutorial series also reinforces the six core curriculum themes throughout the year. Each week's learning is guided by defined learning outcomes and follows a flipped classroom model inclusive of preparatory learning, live session and post--session activities. Students are advised to allocate approximately 3 hours per week for each tutorial and associated learning. As an important core aspect of the MEDI7300 course, it is an expectation that all students attend the integrated concept tutorial synchronous session each week and engage with pre and post learning materials. If a student is unable to attend an ICT session, as with other aspects of the MEDI7300 course they are required to follow usual procedures regarding absence notification. The ICT series utilises Ed Attendance to support student engagement and participation. Use of Ed Attendance is the responsibility of each student and requires students to scan a QR code at the commencement of sessions. All ICT content is examinable in the CAT sequence. This is the case for all students across all immersions and all Clinical Schools. Days and times of live sessions : Greater Brisbane Clinical School and Rural Clinical School : Thursdays 12:30pm-1:30pm Ochsner Clinical School : Mondays 3pm The full Integrated Concept Tutorial timetable can be found on Learn.UQ (Blackboard)."
+    },
+    {
+      "learning_period": "Multiple weeks",
+      "activity_type": "Placement",
+      "topic": "Professional Development Portfolio As in MEDI7100 and MEDI7200, you will curate evidence of your progression towards the MEDI7300 learning outcomes and MD Program Themes. Clinical Immersion learning plans Clinical insights from patient care PCEP assessment (Child and Adolescents Health and Wellbeing immersion) Case-Based discussions (Rural immersion) Clinical Immersion Learning Plans form the basis of a discussion between student and supervisor in Week 1 of each immersion. These are intended to support and guide your learning throughout each immersion. A Clinical Insight from Patient Care will be completed in each Immersion by the end of Week 8. These are an opportunity to reflect on a patient encounter and what you learnt from the experience. Clinical Insights can focus on any aspect of patient care. You are encouraged to discuss your reflections contained in the Clinical Insights with your Supervisory Teams as appropriate. Some Immersions require you to evidence completion of specific tasks for your Professional Development Portfolio, such as completing the Peer feedback – Clinical Examination in Paediatrics (PCEP) assessment in Child and Adolescent Health and Wellbeing Immersion. NB: Rural Clinical School students on their Rural Immersion will undertake 2 Case-Based discussions as their Rural Immersion Clinical Insight. During Rural Immersion, students will each select two patient cases to study in detail and discuss with their supervisor. Further information regarding this task can be found in Welcome to Rural Immersion in MEDI7300 Learn.UQ (Blackboard)."
+    },
+    {
+      "learning_period": "Multiple weeks",
+      "activity_type": "Tutorial",
+      "topic": "Clinical Immersion Core Teaching Tutorial Scheduled core teaching tutorials and learning opportunities (3.5-4 hours/week)."
+    }
+  ],
+  "policies_and_procedures": "University policies and procedures apply to all aspects of student life. As a UQ student, you must comply with University-wide and program-specific requirements, including the: Student Code of Conduct Policy Student Integrity and Misconduct Policy and Procedure Assessment Procedure Examinations Procedure Reasonable Adjustments for Students Policy and Procedure Recording of Teaching Policy and Procedure Learn more about UQ policies on my.UQ and the Policy and Procedure Library . Use of AI in Teaching: The University is exploring careful and responsible ways to use approved AI tools to support learning and teaching at UQ. The course Blackboard site will have further information about how AI tools might be used in this course. Please be aware that it is possible that student work may be used with approved AI tools. If you have questions about this, please consult the AI Student Hub and your Blackboard site and contact your Course Coordinator if you have any further questions. School guidelines Your school has additional guidelines you'll need to follow for this course: MD General Assessment Guidelines Medical Program Participation Guidelines Learning activities"
+}

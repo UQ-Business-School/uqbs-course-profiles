@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T11:29:11.747978+00:00",
-  "total_profiles": 9911,
+  "generated_at": "2027-01-02T11:07:08.115806+00:00",
+  "total_profiles": 9917,
   "semesters": {
     "7460": [
       {
@@ -177422,7 +177422,7 @@
         "units": "2",
         "coordinating_unit": "Architecture, Design and Planning School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/ADPS1000-22271-7720",
-        "scraped_at": "2026-12-26T11:05:41.014057+00:00",
+        "scraped_at": "2027-01-02T11:05:26.626030+00:00",
         "assessment_count": 3,
         "lo_count": 6,
         "file": "profiles/7720/ADPS1000-22271-7720.json"
@@ -177440,7 +177440,7 @@
         "units": "2",
         "coordinating_unit": "Architecture, Design and Planning School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/ADPS7300-22196-7720",
-        "scraped_at": "2026-12-26T11:05:42.650220+00:00",
+        "scraped_at": "2027-01-02T11:05:28.301077+00:00",
         "assessment_count": 3,
         "lo_count": 6,
         "file": "profiles/7720/ADPS7300-22196-7720.json"
@@ -177458,7 +177458,7 @@
         "units": "2",
         "coordinating_unit": "The Environment School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/CONS7025-20688-7720",
-        "scraped_at": "2026-12-26T11:05:44.312756+00:00",
+        "scraped_at": "2027-01-02T11:05:29.634991+00:00",
         "assessment_count": 3,
         "lo_count": 6,
         "file": "profiles/7720/CONS7025-20688-7720.json"
@@ -177476,7 +177476,7 @@
         "units": "2",
         "coordinating_unit": "Dentistry School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/DENT4060-21080-7720",
-        "scraped_at": "2026-12-26T11:05:45.610990+00:00",
+        "scraped_at": "2027-01-02T11:05:31.592028+00:00",
         "assessment_count": 5,
         "lo_count": 12,
         "file": "profiles/7720/DENT4060-21080-7720.json"
@@ -177494,7 +177494,7 @@
         "units": "4",
         "coordinating_unit": "Dentistry School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/DENT4070-21081-7720",
-        "scraped_at": "2026-12-26T11:05:46.945133+00:00",
+        "scraped_at": "2027-01-02T11:05:33.627139+00:00",
         "assessment_count": 7,
         "lo_count": 13,
         "file": "profiles/7720/DENT4070-21081-7720.json"
@@ -177512,7 +177512,7 @@
         "units": "7",
         "coordinating_unit": "Dentistry School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/DENT5100-21872-7720",
-        "scraped_at": "2026-12-26T11:05:48.242459+00:00",
+        "scraped_at": "2027-01-02T11:05:34.921880+00:00",
         "assessment_count": 4,
         "lo_count": 4,
         "file": "profiles/7720/DENT5100-21872-7720.json"
@@ -177530,7 +177530,7 @@
         "units": "7",
         "coordinating_unit": "Dentistry School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/DENT5200-22278-7720",
-        "scraped_at": "2026-12-26T11:05:49.918556+00:00",
+        "scraped_at": "2027-01-02T11:05:36.266948+00:00",
         "assessment_count": 3,
         "lo_count": 4,
         "file": "profiles/7720/DENT5200-22278-7720.json"
@@ -177548,7 +177548,7 @@
         "units": "2",
         "coordinating_unit": "Dentistry School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/DENT7316-20011-7720",
-        "scraped_at": "2026-12-26T11:05:51.613202+00:00",
+        "scraped_at": "2027-01-02T11:05:38.244174+00:00",
         "assessment_count": 4,
         "lo_count": 9,
         "file": "profiles/7720/DENT7316-20011-7720.json"
@@ -177566,7 +177566,7 @@
         "units": "4",
         "coordinating_unit": "Dentistry School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/DENT7317-20012-7720",
-        "scraped_at": "2026-12-26T11:05:53.296537+00:00",
+        "scraped_at": "2027-01-02T11:05:39.829923+00:00",
         "assessment_count": 6,
         "lo_count": 10,
         "file": "profiles/7720/DENT7317-20012-7720.json"
@@ -177584,7 +177584,7 @@
         "units": "6",
         "coordinating_unit": "Dentistry School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/DENT7411-20003-7720",
-        "scraped_at": "2026-12-26T11:05:54.948928+00:00",
+        "scraped_at": "2027-01-02T11:05:41.781941+00:00",
         "assessment_count": 3,
         "lo_count": 8,
         "file": "profiles/7720/DENT7411-20003-7720.json"
@@ -177602,7 +177602,7 @@
         "units": "4",
         "coordinating_unit": "Dentistry School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/DENT7911-21082-7720",
-        "scraped_at": "2026-12-26T11:05:56.605131+00:00",
+        "scraped_at": "2027-01-02T11:05:43.396689+00:00",
         "assessment_count": 3,
         "lo_count": 5,
         "file": "profiles/7720/DENT7911-21082-7720.json"
@@ -177620,7 +177620,7 @@
         "units": "4",
         "coordinating_unit": "Dentistry School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/DENT8010-21083-7720",
-        "scraped_at": "2026-12-26T11:05:58.368474+00:00",
+        "scraped_at": "2027-01-02T11:05:45.046508+00:00",
         "assessment_count": 3,
         "lo_count": 6,
         "file": "profiles/7720/DENT8010-21083-7720.json"
@@ -177638,7 +177638,7 @@
         "units": "4",
         "coordinating_unit": "Dentistry School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/DENT8030-21084-7720",
-        "scraped_at": "2026-12-26T11:06:00.093371+00:00",
+        "scraped_at": "2027-01-02T11:05:46.698927+00:00",
         "assessment_count": 3,
         "lo_count": 7,
         "file": "profiles/7720/DENT8030-21084-7720.json"
@@ -177656,7 +177656,7 @@
         "units": "4",
         "coordinating_unit": "Dentistry School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/DENT8050-21873-7720",
-        "scraped_at": "2026-12-26T11:06:01.806383+00:00",
+        "scraped_at": "2027-01-02T11:05:48.349093+00:00",
         "assessment_count": 3,
         "lo_count": 6,
         "file": "profiles/7720/DENT8050-21873-7720.json"
@@ -177674,7 +177674,7 @@
         "units": "8",
         "coordinating_unit": "Dentistry School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/DENT8071-21102-7720",
-        "scraped_at": "2026-12-26T11:06:03.416257+00:00",
+        "scraped_at": "2027-01-02T11:05:50.275449+00:00",
         "assessment_count": 3,
         "lo_count": 6,
         "file": "profiles/7720/DENT8071-21102-7720.json"
@@ -177692,7 +177692,7 @@
         "units": "8",
         "coordinating_unit": "Dentistry School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/DENT8072-21103-7720",
-        "scraped_at": "2026-12-26T11:06:05.037832+00:00",
+        "scraped_at": "2027-01-02T11:05:51.908281+00:00",
         "assessment_count": 3,
         "lo_count": 4,
         "file": "profiles/7720/DENT8072-21103-7720.json"
@@ -177710,7 +177710,7 @@
         "units": "2",
         "coordinating_unit": "Economics School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/ECON7012-22362-7720",
-        "scraped_at": "2026-12-27T11:11:13.836453+00:00",
+        "scraped_at": "2027-01-02T11:05:53.519677+00:00",
         "assessment_count": 3,
         "lo_count": 5,
         "file": "profiles/7720/ECON7012-22362-7720.json"
@@ -177728,7 +177728,7 @@
         "units": "2",
         "coordinating_unit": "Education School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/EDUC7002-20907-7720",
-        "scraped_at": "2026-12-26T11:06:08.395507+00:00",
+        "scraped_at": "2027-01-02T11:05:55.287281+00:00",
         "assessment_count": 4,
         "lo_count": 7,
         "file": "profiles/7720/EDUC7002-20907-7720.json"
@@ -177746,7 +177746,7 @@
         "units": "2",
         "coordinating_unit": "Education School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/EDUC7002-20968-7720",
-        "scraped_at": "2026-12-26T11:06:09.741975+00:00",
+        "scraped_at": "2027-01-02T11:05:56.637072+00:00",
         "assessment_count": 4,
         "lo_count": 7,
         "file": "profiles/7720/EDUC7002-20968-7720.json"
@@ -177764,7 +177764,7 @@
         "units": "2",
         "coordinating_unit": "Education School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/EDUC7008-20903-7720",
-        "scraped_at": "2026-12-26T11:06:11.045529+00:00",
+        "scraped_at": "2027-01-02T11:05:58.413077+00:00",
         "assessment_count": 3,
         "lo_count": 7,
         "file": "profiles/7720/EDUC7008-20903-7720.json"
@@ -177782,7 +177782,7 @@
         "units": "2",
         "coordinating_unit": "Education School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/EDUC7008-20969-7720",
-        "scraped_at": "2026-12-26T11:06:12.802205+00:00",
+        "scraped_at": "2027-01-02T11:06:00.095988+00:00",
         "assessment_count": 3,
         "lo_count": 7,
         "file": "profiles/7720/EDUC7008-20969-7720.json"
@@ -177800,7 +177800,7 @@
         "units": "2",
         "coordinating_unit": "Education School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/EDUC7019-20901-7720",
-        "scraped_at": "2026-12-26T11:06:14.505449+00:00",
+        "scraped_at": "2027-01-02T11:06:01.814168+00:00",
         "assessment_count": 3,
         "lo_count": 6,
         "file": "profiles/7720/EDUC7019-20901-7720.json"
@@ -177818,7 +177818,7 @@
         "units": "2",
         "coordinating_unit": "Education School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/EDUC7019-21520-7720",
-        "scraped_at": "2026-12-26T11:06:15.798476+00:00",
+        "scraped_at": "2027-01-02T11:06:03.530785+00:00",
         "assessment_count": 3,
         "lo_count": 6,
         "file": "profiles/7720/EDUC7019-21520-7720.json"
@@ -177836,7 +177836,7 @@
         "units": "4",
         "coordinating_unit": "Mech & Mine Engineering School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/ENGG7340-21256-7720",
-        "scraped_at": "2026-12-26T11:06:17.531122+00:00",
+        "scraped_at": "2027-01-02T11:06:04.869413+00:00",
         "assessment_count": 6,
         "lo_count": 9,
         "file": "profiles/7720/ENGG7340-21256-7720.json"
@@ -177854,10 +177854,100 @@
         "units": "2",
         "coordinating_unit": "Human Movement & Nutrition Sci",
         "url": "https://course-profiles.uq.edu.au/course-profiles/HMST4925-21055-7720",
-        "scraped_at": "2026-12-26T11:06:18.855227+00:00",
+        "scraped_at": "2027-01-02T11:06:06.475262+00:00",
         "assessment_count": 4,
         "lo_count": 3,
         "file": "profiles/7720/HMST4925-21055-7720.json"
+      },
+      {
+        "course_code": "MEDI7300",
+        "class_code": "20130",
+        "semester_code": "7720",
+        "full_course_code": "MEDI7300-20130-7720",
+        "course_title": "Clinical Immersion",
+        "study_period": "Semester 1, 2027 (04/01/2027 - 21/11/2027)",
+        "study_level": "Postgraduate Coursework",
+        "location": "St Lucia",
+        "attendance_mode": "In Person",
+        "units": "16",
+        "coordinating_unit": "UQ Medical School",
+        "url": "https://course-profiles.uq.edu.au/course-profiles/MEDI7300-20130-7720",
+        "scraped_at": "2027-01-02T11:06:07.825155+00:00",
+        "assessment_count": 10,
+        "lo_count": 43,
+        "file": "profiles/7720/MEDI7300-20130-7720.json"
+      },
+      {
+        "course_code": "MEDI7300",
+        "class_code": "20131",
+        "semester_code": "7720",
+        "full_course_code": "MEDI7300-20131-7720",
+        "course_title": "Clinical Immersion",
+        "study_period": "Semester 1, 2027 (04/01/2027 - 21/11/2027)",
+        "study_level": "Postgraduate Coursework",
+        "location": "Rockhampton",
+        "attendance_mode": "In Person",
+        "units": "16",
+        "coordinating_unit": "UQ Medical School",
+        "url": "https://course-profiles.uq.edu.au/course-profiles/MEDI7300-20131-7720",
+        "scraped_at": "2027-01-02T11:06:09.668840+00:00",
+        "assessment_count": 10,
+        "lo_count": 43,
+        "file": "profiles/7720/MEDI7300-20131-7720.json"
+      },
+      {
+        "course_code": "MEDI7300",
+        "class_code": "20132",
+        "semester_code": "7720",
+        "full_course_code": "MEDI7300-20132-7720",
+        "course_title": "Clinical Immersion",
+        "study_period": "Semester 1, 2027 (04/01/2027 - 21/11/2027)",
+        "study_level": "Postgraduate Coursework",
+        "location": "Bundaberg",
+        "attendance_mode": "In Person",
+        "units": "16",
+        "coordinating_unit": "UQ Medical School",
+        "url": "https://course-profiles.uq.edu.au/course-profiles/MEDI7300-20132-7720",
+        "scraped_at": "2027-01-02T11:06:11.033415+00:00",
+        "assessment_count": 10,
+        "lo_count": 43,
+        "file": "profiles/7720/MEDI7300-20132-7720.json"
+      },
+      {
+        "course_code": "MEDI7300",
+        "class_code": "20133",
+        "semester_code": "7720",
+        "full_course_code": "MEDI7300-20133-7720",
+        "course_title": "Clinical Immersion",
+        "study_period": "Semester 1, 2027 (04/01/2027 - 21/11/2027)",
+        "study_level": "Postgraduate Coursework",
+        "location": "Hervey Bay",
+        "attendance_mode": "In Person",
+        "units": "16",
+        "coordinating_unit": "UQ Medical School",
+        "url": "https://course-profiles.uq.edu.au/course-profiles/MEDI7300-20133-7720",
+        "scraped_at": "2027-01-02T11:06:12.434682+00:00",
+        "assessment_count": 10,
+        "lo_count": 43,
+        "file": "profiles/7720/MEDI7300-20133-7720.json"
+      },
+      {
+        "course_code": "MEDI7300",
+        "class_code": "22141",
+        "semester_code": "7720",
+        "full_course_code": "MEDI7300-22141-7720",
+        "course_title": "Clinical Immersion",
+        "study_period": "Semester 1, 2027 (04/01/2027 - 21/11/2027)",
+        "study_level": "Postgraduate Coursework",
+        "location": "Toowoomba",
+        "attendance_mode": "In Person",
+        "units": "16",
+        "coordinating_unit": "UQ Medical School",
+        "url": "https://course-profiles.uq.edu.au/course-profiles/MEDI7300-22141-7720",
+        "scraped_at": "2027-01-02T11:06:13.793915+00:00",
+        "assessment_count": 10,
+        "lo_count": 43,
+        "file": "profiles/7720/MEDI7300-22141-7720.json"
       },
       {
         "course_code": "MEDI7313",
@@ -177872,7 +177962,7 @@
         "units": "2",
         "coordinating_unit": "UQ Medical School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/MEDI7313-20486-7720",
-        "scraped_at": "2026-12-26T11:06:20.889280+00:00",
+        "scraped_at": "2027-01-02T11:06:15.560892+00:00",
         "assessment_count": 4,
         "lo_count": 9,
         "file": "profiles/7720/MEDI7313-20486-7720.json"
@@ -177890,7 +177980,7 @@
         "units": "2",
         "coordinating_unit": "UQ Medical School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/MEDI7321-20519-7720",
-        "scraped_at": "2026-12-26T11:06:22.602520+00:00",
+        "scraped_at": "2027-01-02T11:06:17.299959+00:00",
         "assessment_count": 4,
         "lo_count": 19,
         "file": "profiles/7720/MEDI7321-20519-7720.json"
@@ -177908,7 +177998,7 @@
         "units": "16",
         "coordinating_unit": "UQ Medical School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/MEDI7400-20005-7720",
-        "scraped_at": "2026-12-26T11:06:23.923582+00:00",
+        "scraped_at": "2027-01-02T11:06:18.629750+00:00",
         "assessment_count": 11,
         "lo_count": 43,
         "file": "profiles/7720/MEDI7400-20005-7720.json"
@@ -177926,7 +178016,7 @@
         "units": "16",
         "coordinating_unit": "UQ Medical School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/MEDI7400-20006-7720",
-        "scraped_at": "2026-12-26T11:06:25.313638+00:00",
+        "scraped_at": "2027-01-02T11:06:20.987922+00:00",
         "assessment_count": 11,
         "lo_count": 43,
         "file": "profiles/7720/MEDI7400-20006-7720.json"
@@ -177944,7 +178034,7 @@
         "units": "16",
         "coordinating_unit": "UQ Medical School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/MEDI7400-20007-7720",
-        "scraped_at": "2026-12-26T11:06:27.266567+00:00",
+        "scraped_at": "2027-01-02T11:06:22.370027+00:00",
         "assessment_count": 11,
         "lo_count": 43,
         "file": "profiles/7720/MEDI7400-20007-7720.json"
@@ -177962,7 +178052,7 @@
         "units": "16",
         "coordinating_unit": "UQ Medical School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/MEDI7400-20008-7720",
-        "scraped_at": "2026-12-26T11:06:29.203943+00:00",
+        "scraped_at": "2027-01-02T11:06:24.296082+00:00",
         "assessment_count": 11,
         "lo_count": 43,
         "file": "profiles/7720/MEDI7400-20008-7720.json"
@@ -177980,7 +178070,7 @@
         "units": "16",
         "coordinating_unit": "UQ Medical School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/MEDI7400-20009-7720",
-        "scraped_at": "2026-12-26T11:06:31.034824+00:00",
+        "scraped_at": "2027-01-02T11:06:26.546357+00:00",
         "assessment_count": 11,
         "lo_count": 43,
         "file": "profiles/7720/MEDI7400-20009-7720.json"
@@ -177998,7 +178088,7 @@
         "units": "2",
         "coordinating_unit": "UQ Medical School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/MEDI7413-20491-7720",
-        "scraped_at": "2026-12-26T11:06:32.369481+00:00",
+        "scraped_at": "2027-01-02T11:06:28.199815+00:00",
         "assessment_count": 4,
         "lo_count": 5,
         "file": "profiles/7720/MEDI7413-20491-7720.json"
@@ -178016,7 +178106,7 @@
         "units": "2",
         "coordinating_unit": "UQ Medical School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/MEDI7416-20494-7720",
-        "scraped_at": "2026-12-26T11:06:33.981337+00:00",
+        "scraped_at": "2027-01-02T11:06:29.871726+00:00",
         "assessment_count": 4,
         "lo_count": 5,
         "file": "profiles/7720/MEDI7416-20494-7720.json"
@@ -178034,7 +178124,7 @@
         "units": "4",
         "coordinating_unit": "Nursing, Midwifery & Social Wk",
         "url": "https://course-profiles.uq.edu.au/course-profiles/MIDW3102-20984-7720",
-        "scraped_at": "2026-12-26T11:06:35.303286+00:00",
+        "scraped_at": "2027-01-02T11:06:31.177367+00:00",
         "assessment_count": 3,
         "lo_count": 6,
         "file": "profiles/7720/MIDW3102-20984-7720.json"
@@ -178052,7 +178142,7 @@
         "units": "6",
         "coordinating_unit": "Nursing, Midwifery & Social Wk",
         "url": "https://course-profiles.uq.edu.au/course-profiles/NUMW3204-20196-7720",
-        "scraped_at": "2026-12-26T11:06:36.623117+00:00",
+        "scraped_at": "2027-01-02T11:06:32.850555+00:00",
         "assessment_count": 3,
         "lo_count": 6,
         "file": "profiles/7720/NUMW3204-20196-7720.json"
@@ -178070,10 +178160,28 @@
         "units": "8",
         "coordinating_unit": "Pharmacy and Pharmaceutical Sciences School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/PHIP7280-20979-7720",
-        "scraped_at": "2026-12-26T11:06:38.275491+00:00",
+        "scraped_at": "2027-01-02T11:06:34.195853+00:00",
         "assessment_count": 4,
         "lo_count": 6,
         "file": "profiles/7720/PHIP7280-20979-7720.json"
+      },
+      {
+        "course_code": "PHRM4080",
+        "class_code": "21054",
+        "semester_code": "7720",
+        "full_course_code": "PHRM4080-21054-7720",
+        "course_title": "Independent Research Project",
+        "study_period": "Semester 1, 2027 (30/11/2026 - 20/11/2027)",
+        "study_level": "Undergraduate",
+        "location": "Dutton Park",
+        "attendance_mode": "In Person",
+        "units": "6",
+        "coordinating_unit": "Pharmacy and Pharmaceutical Sciences School",
+        "url": "https://course-profiles.uq.edu.au/course-profiles/PHRM4080-21054-7720",
+        "scraped_at": "2027-01-02T11:06:35.845233+00:00",
+        "assessment_count": 4,
+        "lo_count": 7,
+        "file": "profiles/7720/PHRM4080-21054-7720.json"
       },
       {
         "course_code": "PHTY7965",
@@ -178088,7 +178196,7 @@
         "units": "2",
         "coordinating_unit": "Health & Rehab Sci School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/PHTY7965-20144-7720",
-        "scraped_at": "2026-12-26T11:06:39.599784+00:00",
+        "scraped_at": "2027-01-02T11:06:37.503108+00:00",
         "assessment_count": 3,
         "lo_count": 4,
         "file": "profiles/7720/PHTY7965-20144-7720.json"
@@ -178106,7 +178214,7 @@
         "units": "2",
         "coordinating_unit": "Health & Rehab Sci School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/PHTY7967-22226-7720",
-        "scraped_at": "2026-12-26T11:06:40.919358+00:00",
+        "scraped_at": "2027-01-02T11:06:38.812819+00:00",
         "assessment_count": 3,
         "lo_count": 4,
         "file": "profiles/7720/PHTY7967-22226-7720.json"
@@ -178124,7 +178232,7 @@
         "units": "2",
         "coordinating_unit": "Health & Rehab Sci School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/PHTY7968-20145-7720",
-        "scraped_at": "2026-12-26T11:06:42.241775+00:00",
+        "scraped_at": "2027-01-02T11:06:40.431052+00:00",
         "assessment_count": 3,
         "lo_count": 4,
         "file": "profiles/7720/PHTY7968-20145-7720.json"
@@ -178142,7 +178250,7 @@
         "units": "2",
         "coordinating_unit": "Politic Sc & Internat Studies",
         "url": "https://course-profiles.uq.edu.au/course-profiles/POLS1501-21410-7720",
-        "scraped_at": "2026-12-26T11:06:43.566758+00:00",
+        "scraped_at": "2027-01-02T11:06:42.046308+00:00",
         "assessment_count": 4,
         "lo_count": 8,
         "file": "profiles/7720/POLS1501-21410-7720.json"
@@ -178160,7 +178268,7 @@
         "units": "2",
         "coordinating_unit": "Politic Sc & Internat Studies",
         "url": "https://course-profiles.uq.edu.au/course-profiles/POLS3118-21418-7720",
-        "scraped_at": "2026-12-26T11:06:44.875077+00:00",
+        "scraped_at": "2027-01-02T11:06:43.361135+00:00",
         "assessment_count": 3,
         "lo_count": 3,
         "file": "profiles/7720/POLS3118-21418-7720.json"
@@ -178178,7 +178286,7 @@
         "units": "4",
         "coordinating_unit": "Veterinary Science School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/VETS2011-20638-7720",
-        "scraped_at": "2026-12-26T11:06:46.227915+00:00",
+        "scraped_at": "2027-01-02T11:06:44.742099+00:00",
         "assessment_count": 6,
         "lo_count": 10,
         "file": "profiles/7720/VETS2011-20638-7720.json"
@@ -178196,7 +178304,7 @@
         "units": "2",
         "coordinating_unit": "Veterinary Science School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/VETS3050-20729-7720",
-        "scraped_at": "2026-12-26T11:06:47.987706+00:00",
+        "scraped_at": "2027-01-02T11:06:46.454453+00:00",
         "assessment_count": 4,
         "lo_count": 10,
         "file": "profiles/7720/VETS3050-20729-7720.json"
@@ -178214,7 +178322,7 @@
         "units": "2",
         "coordinating_unit": "Veterinary Science School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/VETS5015-20642-7720",
-        "scraped_at": "2026-12-26T11:06:49.349930+00:00",
+        "scraped_at": "2027-01-02T11:06:48.480109+00:00",
         "assessment_count": 5,
         "lo_count": 16,
         "file": "profiles/7720/VETS5015-20642-7720.json"
@@ -178232,7 +178340,7 @@
         "units": "2",
         "coordinating_unit": "Veterinary Science School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/VETS5016-20643-7720",
-        "scraped_at": "2026-12-26T11:06:50.666628+00:00",
+        "scraped_at": "2027-01-02T11:06:49.826687+00:00",
         "assessment_count": 6,
         "lo_count": 6,
         "file": "profiles/7720/VETS5016-20643-7720.json"
@@ -178250,7 +178358,7 @@
         "units": "2",
         "coordinating_unit": "Veterinary Science School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/VETS5017-20644-7720",
-        "scraped_at": "2026-12-26T11:06:52.358483+00:00",
+        "scraped_at": "2027-01-02T11:06:51.543871+00:00",
         "assessment_count": 4,
         "lo_count": 6,
         "file": "profiles/7720/VETS5017-20644-7720.json"
@@ -178268,7 +178376,7 @@
         "units": "2",
         "coordinating_unit": "Veterinary Science School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/VETS5020-20744-7720",
-        "scraped_at": "2026-12-26T11:06:54.074934+00:00",
+        "scraped_at": "2027-01-02T11:06:53.288138+00:00",
         "assessment_count": 5,
         "lo_count": 4,
         "file": "profiles/7720/VETS5020-20744-7720.json"
@@ -178286,7 +178394,7 @@
         "units": "2",
         "coordinating_unit": "Veterinary Science School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/VETS5024-20681-7720",
-        "scraped_at": "2026-12-26T11:06:55.906811+00:00",
+        "scraped_at": "2027-01-02T11:06:54.594271+00:00",
         "assessment_count": 6,
         "lo_count": 4,
         "file": "profiles/7720/VETS5024-20681-7720.json"
@@ -178304,7 +178412,7 @@
         "units": "2",
         "coordinating_unit": "Veterinary Science School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/VETS5028-20682-7720",
-        "scraped_at": "2026-12-26T11:06:57.634857+00:00",
+        "scraped_at": "2027-01-02T11:06:55.934242+00:00",
         "assessment_count": 8,
         "lo_count": 4,
         "file": "profiles/7720/VETS5028-20682-7720.json"
@@ -178322,7 +178430,7 @@
         "units": "2",
         "coordinating_unit": "Veterinary Science School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/VETS5029-20701-7720",
-        "scraped_at": "2026-12-26T11:06:59.398266+00:00",
+        "scraped_at": "2027-01-02T11:06:57.701152+00:00",
         "assessment_count": 7,
         "lo_count": 8,
         "file": "profiles/7720/VETS5029-20701-7720.json"
@@ -178340,7 +178448,7 @@
         "units": "4",
         "coordinating_unit": "Veterinary Science School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/VETS5030-20702-7720",
-        "scraped_at": "2026-12-26T11:07:01.270542+00:00",
+        "scraped_at": "2027-01-02T11:06:59.008781+00:00",
         "assessment_count": 5,
         "lo_count": 4,
         "file": "profiles/7720/VETS5030-20702-7720.json"
@@ -178360,7 +178468,7 @@
         "units": "2",
         "coordinating_unit": "Education School",
         "url": "https://course-profiles.uq.edu.au/course-profiles/ABTS2030-62063-7760",
-        "scraped_at": "2026-12-26T11:07:02.559370+00:00",
+        "scraped_at": "2027-01-02T11:07:00.275263+00:00",
         "assessment_count": 3,
         "lo_count": 4,
         "file": "profiles/7760/ABTS2030-62063-7760.json"

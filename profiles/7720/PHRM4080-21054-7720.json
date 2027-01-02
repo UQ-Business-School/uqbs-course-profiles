@@ -1,0 +1,242 @@
+{
+  "url": "https://course-profiles.uq.edu.au/course-profiles/PHRM4080-21054-7720",
+  "scraped_at": "2027-01-02T11:06:35.845233+00:00",
+  "course_code": "PHRM4080",
+  "class_code": "21054",
+  "semester_code": "7720",
+  "full_course_code": "PHRM4080-21054-7720",
+  "course_title": "Independent Research Project",
+  "study_period": "Semester 1, 2027 (30/11/2026 - 20/11/2027)",
+  "study_level": "Undergraduate",
+  "location": "Dutton Park",
+  "attendance_mode": "In Person",
+  "units": "6",
+  "administrative_campus": "Dutton Park",
+  "coordinating_unit": "Pharmacy and Pharmaceutical Sciences School",
+  "course_description": "This is a supervised independent research project which requires reading relevant literature, writing a hypothesis and aims, involvement in experimental design, performing research, analysis and interpretation of data. The results obtained are used to prepare a research article following the style of a journal appropriate to the field of research, and an oral presentation to academics and peers.\n\nThis course is the independent research component within the Major in Clinical and Experimental Therapeutics of the Bachelor of Pharmacy (Honours) program.\n\nIn this course you will work on a research project under the supervision of an experienced researcher. Closely working with your research mentor, you will firstly explain the experimental design and significance of your project, you will review the literature relating to your project area and write a research plan, you will conduct your research project and analyse the data, and you will prepare a research paper in the format of a manuscript ready for submission to a journal. You will also evaluate two oral presentations by experienced researchers, and at the end of the year you will present your own project outcomes in an oral presentation to a group of your peers, researchers, and academics in the School.",
+  "requirements": {
+    "incompatible": [
+      "You can't enrol in this course if you've already completed the following:",
+      "PHRM4015",
+      "PHRM4025",
+      "PHRM4061",
+      "PHRM4021",
+      "PHRM4022"
+    ],
+    "restrictions": [
+      "Available to year 4 BPharm (Hons) students only. The maximum number will vary each year and be based on the number of available projects."
+    ]
+  },
+  "course_contacts": [
+    {
+      "role": "Course coordinator",
+      "name": "Associate Professor Marie-Odile Parat",
+      "email": "m.parat@pharmacy.uq.edu.au",
+      "phone": "+61 7 3346 1851"
+    }
+  ],
+  "course_staff": [
+    {
+      "role": "Lecturer",
+      "name": "Associate Professor Marie-Odile Parat"
+    }
+  ],
+  "timetable": "The timetable for this course is available on the\nUQ Public Timetable\n.",
+  "course_aims": "To provide students with the experience of conducting an independent research project over two semesters of the final year of their BPharm (Hons). This includes the common steps of a typical research study, including reviewing the relevant literature, developing a research aim (and, where relevant, hypotheses), collecting data, analysing and interpreting results, and preparing a manuscript for publication in a chosen journal format. This is completed with an oral presentation of the research outcomes.",
+  "learning_outcomes": [
+    {
+      "number": "LO1.",
+      "description": "Synthesise literature and critically evaluate the quality of evidence and reasoning in research"
+    },
+    {
+      "number": "LO2.",
+      "description": "Identify a research question and formulate testable hypotheses and aims"
+    },
+    {
+      "number": "LO3.",
+      "description": "Design and undertake a research study"
+    },
+    {
+      "number": "LO4.",
+      "description": "Develop or justify methods to address a research question"
+    },
+    {
+      "number": "LO5.",
+      "description": "Interpret research findings and contextualise them within the established literature"
+    },
+    {
+      "number": "LO6.",
+      "description": "Communicate research to an academic audience in written and oral forms"
+    },
+    {
+      "number": "LO7.",
+      "description": "Demonstrate appropriate research conduct, responsible data management, and accountable authorship throughout a research project."
+    }
+  ],
+  "assessment_summary": [
+    {
+      "category": "Written assessment",
+      "title": "Research Project Proposal",
+      "weight": "20%",
+      "due_date": "12/04/2027 - 24/05/2027; Submission is due Monday, at 2 pm, in either Week 7 or Week 13. Students will be advised individually regarding which due date applies to them via Learn.UQ."
+    },
+    {
+      "category": "Written assessment",
+      "title": "Seminar Evaluation",
+      "weight": "10%",
+      "due_date": "13/09/2027 2:00 pm"
+    },
+    {
+      "category": "Written assessment",
+      "title": "Publication-Style Research Paper",
+      "weight": "40%",
+      "due_date": "18/10/2027 2:00 pm"
+    },
+    {
+      "category": "Participation, Performance",
+      "title": "Project Engagement",
+      "weight": "30%",
+      "due_date": "Halfway milestone interview 10% 24/05/2027 - 30/07/2027; Supervisor report 5% 25/10/2027 - 29/10/2027; Final presentation interview 15% 25/10/2027 - 29/10/2027; Halfway milestone interview: The submission due date will be Monday at 2 pm, in either Week 13 of Semester 1 or in Week 1 of Semester 2. Students will be advised individually regarding which due date applies to them via learn.uq.",
+      "conditions": [
+        "Hurdle"
+      ]
+    }
+  ],
+  "assessment_details": [
+    {
+      "id": "assessment-detail-0",
+      "title": "Research Project Proposal",
+      "mode": "Online",
+      "category": "Written assessment",
+      "weight": "20%",
+      "due_date": "12/04/2027 - 24/05/2027 Submission is due Monday, at 2 pm, in either Week 7 or Week 13. Students will be advised individually regarding which due date applies to them via Learn.UQ.",
+      "learning_outcomes_assessed": "L01, L02, L03, L04",
+      "task_description": "In this assessment task you will provide a summary of your research project in a format commonly used in grant applications. Refer to the task description on the Learn.UQ course site. The references cited in the application must use the Vancouver reference style ( https://guides.library.uq.edu.au/referencing/vancouver ) with numerical in-text citations. Submit in Microsoft Word (.docx) format. The marking criteria/rubric for this assessment task is available on Learn.UQ. Read full task description Hide full task description",
+      "assessment_security": "Open assessment: In this assessment you can use resources such as your notes, course materials, and other tools, including AI, while completing the task. The focus is not on memorising information, but on understanding, applying judgement, and demonstrating your own thinking.",
+      "submission_guidelines": "Electronic submission via Blackboard\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 28 days. Extensions are given in multiples of 24 hours.\nLate submission\nA penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "A penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0."
+    },
+    {
+      "id": "assessment-detail-1",
+      "title": "Seminar Evaluation",
+      "mode": "Online",
+      "category": "Written assessment",
+      "weight": "10%",
+      "due_date": "13/09/2027 2:00 pm",
+      "task_description": "In this course, you will attend and evaluate TWO seminars presented prior to the assignment due date in person. Rubrics are available on learn.uq Read full task description Hide full task description",
+      "assessment_security": "Open assessment: In this assessment you can use resources such as your notes, course materials, and other tools, including AI, while completing the task. The focus is not on memorising information, but on understanding, applying judgement, and demonstrating your own thinking.",
+      "submission_guidelines": "Electronic submission via Blackboard\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 28 days. Extensions are given in multiples of 24 hours.\nLate submission\nA penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "A penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0."
+    },
+    {
+      "id": "assessment-detail-2",
+      "title": "Publication-Style Research Paper",
+      "mode": "Online",
+      "category": "Written assessment",
+      "weight": "40%",
+      "due_date": "18/10/2027 2:00 pm",
+      "other_conditions": "Secure. See the conditions definitions",
+      "task_description": "Following the year-long supervised independent research, you will prepare a journal article that describes the experiments and results that you obtained. Prepare the paper in the style of a manuscript ready for submission to a journal within your field of research, following the 'Instructions to Authors' for the chosen journal, including the style of reference citation. Submit in Microsoft Word (.docx) format. The marking criteria/rubric for this assessment task is available on Learn.UQ. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Electronic submission via Blackboard\nDeferral or extension\nYou may be able to apply for an extension .\nThe maximum extension allowed is 28 days. Extensions are given in multiples of 24 hours.\nLate submission\nA penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "A penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0."
+    },
+    {
+      "id": "assessment-detail-3",
+      "title": "Project Engagement",
+      "mode": "Online",
+      "category": "Participation, Performance",
+      "weight": "30%",
+      "due_date": "Halfway milestone interview 10% 24/05/2027 - 30/07/2027 Supervisor report 5% 25/10/2027 - 29/10/2027 Final presentation interview 15% 25/10/2027 - 29/10/2027 Halfway milestone interview: The submission due date will be Monday at 2 pm, in either Week 13 of Semester 1 or in Week 1 of Semester 2. Students will be advised individually regarding which due date applies to them via learn.uq.",
+      "other_conditions": "Secure. See the conditions definitions",
+      "task_description": "This assessment bundles 3 items that demonstrate independent and original thinking and engagement of the student with multiple aspects of the project: A half-way milestone interview with the project supervisor, An end-of-project supervisor report, The final oral presentation and interview. Rubrics are available on learn.uq. Read full task description Hide full task description",
+      "assessment_security": "Secure assessment: This assessment is designed to protect academic integrity and assess your understanding of course concepts. You must only use the approved materials and tools for this assessment task. Use of prohibited materials in this task may be investigated and treated as academic misconduct. See assessment instructions for more details.",
+      "submission_guidelines": "Supervisor report: Students will provide their supervisor with their data records, notes and materials, and the marking rubric. The supervisor will fill in the rubric and send it to the course coordinator\nDeferral or extension\nYou may be able to apply for an extension .\nDiscretionary extensions are not available for this task.\nThe maximum extension allowed is 7 days. Extensions are given in multiples of 24 hours.\nLate submission\nA penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "deferral_or_extension": "You may be able to apply for an extension .",
+      "late_submission": "A penalty of 10% of the maximum possible mark will be deducted per 24 hours from time submission is due for up to 7 days. After 7 days, you will receive a mark of 0.",
+      "special_indicators": [
+        "Hurdle"
+      ]
+    }
+  ],
+  "learning_resources": {
+    "library_resources": "Library resources are available on the UQ Library website ."
+  },
+  "learning_activities": [
+    {
+      "learning_period": "Not scheduled",
+      "activity_type": "Not Timetabled",
+      "topic": "Perform Research Studies The research project is a year-long activity that includes a focused block of full-time study during the first 4 weeks of either Semester 1 or Semester 2. Meet regularly throughout the year with an academic supervisor, who will mentor you through the research and advise on the written and oral presentations. Note that YOU must drive your project - you are responsible for arranging meetings with your supervisor, asking questions, and communicating with other members of the research team."
+    },
+    {
+      "learning_period": "Multiple weeks From O-Week (first semester) To Week 3 (15 Feb - 14 Mar)",
+      "activity_type": "Lecture",
+      "topic": "Safety Briefing Attendance in person is required by all students who are conducting their research within the School of Pharmacy & Pharmaceutical Sciences building and/or who require swipe card access to the doors. Students conducting projects in the lab will attend for longer than non-lab students due to additional safety requirements that need to be covered. For those missing the sessions offered during the Summer break, there will be additional sessions offered on Mondays, 2-3 pm. Learning outcomes: L03",
+      "learning_outcomes": [
+        "L03"
+      ]
+    },
+    {
+      "learning_period": "Week 1 (22 Feb - 28 Feb)",
+      "activity_type": "Lecture",
+      "topic": "Introduction A 2-hour session covering the expectations and assessments involved in this course and answering any questions you have about conducting your research project."
+    },
+    {
+      "learning_period": "Week 2 (01 Mar - 07 Mar)",
+      "activity_type": "Workshop",
+      "topic": "Research skill support from the library This 2-hour session will provide training on basics such as searching research databases and using Endnote to organise your bibliography, using word or excel to support your research. Learning outcomes: L01, L02, L04, L06",
+      "learning_outcomes": [
+        "L01",
+        "L02",
+        "L04",
+        "L06"
+      ]
+    },
+    {
+      "learning_period": "Week 3 (08 Mar - 14 Mar)",
+      "activity_type": "Workshop",
+      "topic": "Research skill support from the library This 2-hour session will provide training on basics such as searching research databases and using Endnote to organise your bibliography, using word or excel to support your research. Learning outcomes: L06",
+      "learning_outcomes": [
+        "L06"
+      ]
+    },
+    {
+      "learning_period": "Week 4 (15 Mar - 21 Mar)",
+      "activity_type": "Workshop",
+      "topic": "How to construct hypotheses and aims This 2-hour workshop is an interactive session to learn how to construct a research hypothesis and aims. Learning outcomes: L01, L02",
+      "learning_outcomes": [
+        "L01",
+        "L02"
+      ]
+    },
+    {
+      "learning_period": "Week 5 (22 Mar - 28 Mar)",
+      "activity_type": "Workshop",
+      "topic": "Research skill support from the library This 2-hour session will provide training on basics such as searching research databases and using Endnote to organise your bibliography, using word or excel to support your research. Learning outcomes: L03, L04, L06",
+      "learning_outcomes": [
+        "L03",
+        "L04",
+        "L06"
+      ]
+    },
+    {
+      "learning_period": "Multiple weeks From Week 6 To Week 13 (05 Apr - 30 May)",
+      "activity_type": "Seminar",
+      "topic": "Seminar attendance You are invited to attend the 1-hour research seminars organised for PHRM4080 students."
+    },
+    {
+      "learning_period": "Week 18 (23 Aug - 29 Aug)",
+      "activity_type": "Workshop",
+      "topic": "How to write a research paper This 2-hour workshop is an interactive session to answer questions you may have on how to present your research in a format that is suitable for submission to a journal."
+    },
+    {
+      "learning_period": "Week 23 (04 Oct - 10 Oct)",
+      "activity_type": "Workshop",
+      "topic": "How to do an oral presentation This 2-hour workshop is an interactive session to answer questions you may have on how to present your research to an audience with mixed expertise."
+    }
+  ],
+  "policies_and_procedures": "University policies and procedures apply to all aspects of student life. As a UQ student, you must comply with University-wide and program-specific requirements, including the: Student Code of Conduct Policy Student Integrity and Misconduct Policy and Procedure Assessment Procedure Examinations Procedure Reasonable Adjustments for Students Policy and Procedure Recording of Teaching Policy and Procedure Learn more about UQ policies on my.UQ and the Policy and Procedure Library . Use of AI in Teaching: The University is exploring careful and responsible ways to use approved AI tools to support learning and teaching at UQ. The course Blackboard site will have further information about how AI tools might be used in this course. Please be aware that it is possible that student work may be used with approved AI tools. If you have questions about this, please consult the AI Student Hub and your Blackboard site and contact your Course Coordinator if you have any further questions. You'll also need to be aware of the following policies and procedures while completing this course: Occupational Health and Safety in the Laboratory Guideline Vaccinations and Immunisation Procedure Learning activities"
+}
